@@ -1,0 +1,41 @@
+---
+title: "Technical trading rules after data-snooping correction: significant profits in 2 of 17 US futures (Park & Irwin 2010)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Data-snooping-adjusted tests of the best rules, as described in the paper (method details not recorded here)"
+Category: "Daily"
+Caveats: "Rule universe not confirmed to include channel breakouts; not the Turtle rules."
+Checked: "2026-11-17"
+Citation count: "1"
+Event definition: "Best-performing technical trading rules per market, tested with data-snooping-robust methods"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Last edited: "2026-11-17T21:32"
+Last touched by: "MOT"
+Market: "US futures"
+Missing evidence: "Sample size N; Session/timezone;"
+"Outcome / denominator": "17 US futures markets"
+Queue priority: "2"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "1985 to 2004; in-sample 1985-1994, out-of-sample 1995-2004"
+Sample end: "2004-12-31"
+Sample start: "1985-01-01"
+Source: "Park, C.-H. and Irwin, S. H. A reality check on technical trading rule profits in the U.S. futures markets. Journal of Futures Markets 30(7), 2010; 2005 NCR-134 working paper"
+Source audit date: "2026-11-17"
+Source audit status: "Primary source matched"
+Source link: "https://ideas.repec.org/a/wly/jfutmk/v30y2010i7p633-659.html"
+Source type: "Peer-reviewed paper"
+Timeframe: "Daily trading rules"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Used in posts:
+  - "[[The Turtle Traders Can Trading Be Taught]]"
+Value: "Best rules: statistically significant economic profits in only 2 of 17 markets, 1985-2004; best 1985-94 rules did not persist 1995-2004 (2005 working paper)"
+Verification: "Verified at source"
+notion_id: "41c0ab4c57238130a4e7dce1d4fdbe98"
+---
+
+# Technical trading rules after data-snooping correction: significant profits in 2 of 17 US futures (Park & Irwin 2010)
+
+

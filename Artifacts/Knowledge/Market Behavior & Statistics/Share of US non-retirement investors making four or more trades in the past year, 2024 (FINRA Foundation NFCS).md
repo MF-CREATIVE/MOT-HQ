@@ -1,0 +1,37 @@
+---
+title: "Share of US non-retirement investors making four or more trades in the past year, 2024 (FINRA Foundation NFCS)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "FINRA / retail and broker data"
+Calculation method: "Self-reported survey response; descriptive percentage of survey respondents."
+Category: "Behavioral"
+Caveats: "Self-reported trading counts. Respondents are investors with non-retirement investment accounts. The report states 'Overall, trading frequencies have not changed substantially compared to 2021.' Describes the past; never a prediction."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "FINRA Investor Education Foundation, 2024 National Financial Capability Study Investor Survey; 2,861 respondents."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the official FINRA Foundation 2024 NFCS Investor Survey report (December 2025), printed p. 11. It reports 36% with four or more trades in the prior 12 months, 31% with one to three trades, and 25% with none. Survey sample: 2,861 respondents with investments outside retirement accounts; not a census of US investors, not futures-only and not a measure of day trading. Self-reported. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:53"
+Last touched by: "Architect"
+Market: "US retail investors with investments outside retirement accounts"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "36% of 2,861 US investors with non-retirement investment accounts reported four or more purchases or sales of investments during the prior 12 months."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "2024 Investor Survey, administered between July and December 2024 (2,861 respondents)"
+Source: "FINRA Investor Education Foundation (2025), National Financial Capability Study 2024 Investor Survey report"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.finrafoundation.org/sites/finrafoundation/files/2025-11/NFCS_Investor_Survey_Report_White_Paper.pdf"
+Source type: "Industry report"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "Thirty-six percent of respondents report making four or more trades in the past year."
+Verification: "Verified at source"
+notion_id: "4080ab4c572381a5b4a4fb23aad92411"
+---
+
+# Share of US non-retirement investors making four or more trades in the past year, 2024 (FINRA Foundation NFCS)
+
+

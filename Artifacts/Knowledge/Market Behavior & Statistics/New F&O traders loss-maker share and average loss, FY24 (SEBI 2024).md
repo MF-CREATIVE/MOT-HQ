@@ -1,0 +1,35 @@
+---
+title: "New F&O traders: loss-maker share and average loss, FY24 (SEBI 2024)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "Net P&L = realized trading P&L incl. transaction costs per individual per fiscal year (exchange/broker data)"
+Category: "Behavioral"
+Caveats: "[limitations] India-specific; options-dominated retail market; do not generalize to US futures"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/sebi-fo-fy22-fy24.pdf"
+Event definition: "Loss-maker share among first-time-in-three-years F&O traders"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0100: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Indian equity derivatives (NSE/BSE equity F&O), individual traders"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "FY22-FY24 (Apr 2021-Mar 2024); SEBI Sept 2024 Section 2 select sample: top 15 brokers, individual category (Individuals, HUFs, NRIs); not the entire NSE population (Section 1 and Section 2 are \"not strictly comparable\" per SEBI)"
+"Session / timezone": "n/a (annual P&L, Indian fiscal years Apr-Mar)"
+Source: "SEBI Department of Economic and Policy Analysis, Analysis of Profits & Losses in the Equity Derivatives Segment (FY22-FY24), Sep 23, 2024"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1727085659479.pdf"
+Source type: "Official data"
+Value: "92.1%; about Rs 46,000 per person"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381fa917efdee9ec2a959"
+---
+
+# New F&O traders: loss-maker share and average loss, FY24 (SEBI 2024)
+
+

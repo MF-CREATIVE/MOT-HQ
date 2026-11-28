@@ -1,0 +1,35 @@
+---
+title: "Expected outperformance: men vs women (Barber & Odean 2001)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Monthly position statements; turnover and own-benchmark returns by gender"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] survey data cited within paper; outdated: trader-behavior sample ends before 2011 (pre zero-commission/mobile era); fix1 rule applied uniformly"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/barber-odean-boys.pdf"
+Event definition: "Survey: expected margin of outperformance"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0015: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:46"
+Market: "US common stocks, households at a large US discount broker"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "Feb 1991-Jan 1997; over 35,000 households (37,664 with gender identified)"
+"Session / timezone": "n/a"
+Source: "Barber & Odean (2001), Boys Will Be Boys: Gender, Overconfidence, and Common Stock Investment, Quarterly Journal of Economics 116(1)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/boyswillbeboys.pdf"
+Source type: "Peer-reviewed paper"
+Value: "2.8 percent vs 2.1 percent"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381f284a3c287e6c98ff0"
+---
+
+# Expected outperformance: men vs women (Barber & Odean 2001)
+
+

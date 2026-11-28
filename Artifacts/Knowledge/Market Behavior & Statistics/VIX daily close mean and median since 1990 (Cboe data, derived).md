@@ -1,0 +1,38 @@
+---
+title: "VIX daily close: mean and median since 1990 (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation from Cboe official CSV with pandas; script work/derive_http://vix.py | DERIVED: mean and median of CLOSE over all rows"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; VIX index is not tradable"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-vix-history.txt"
+Event definition: "Central tendency of VIX daily closing values"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:36"
+Market: "Cboe Volatility Index (VIX), spot index; not VIX futures or options"
+Missing evidence: "Timeframe;"
+"Observations (N)": "9312"
+"Outcome / denominator": "9312 trading days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_vix.py"
+Reproduction status: "Pending"
+Research class: "Probability / frequency"
+"Sample / period": "1990-01-02 to 2026-11-09; 9312 daily observations"
+"Session / timezone": "daily close as published by Cboe (US/Central exchange time)"
+Source: "Cboe VIX Index daily history (VIX_History.csv), official Cboe dataset"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+Source type: "Official data"
+Value: "mean 19.42; median 17.56"
+Verification: "Needs replication"
+notion_id: "4140ab4c57238116b76ffe771f3ea8db"
+---
+
+# VIX daily close: mean and median since 1990 (Cboe data, derived)
+
+

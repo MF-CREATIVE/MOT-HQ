@@ -1,0 +1,35 @@
+---
+title: "Aggressive order share: individuals vs institutions, Taiwan (BLLO 2009)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Daily trading profits by investor group from complete transaction data"
+Category: "Market structure"
+Caveats: "[outdated][limitations] outdated (1995-1999); Taiwan market structure differs from US"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/blo-just-how-much.pdf"
+Event definition: "Share of trades from aggressive orders"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0021: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:46"
+Market: "Taiwan Stock Exchange (TSE) ordinary common stocks, all investors"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "Jan 1, 1995-Dec 31, 1999; Complete transaction history of all TSE traders"
+"Session / timezone": "TSE trading day (Taiwan time)"
+Source: "Barber, Lee, Liu & Odean (2009), Just How Much Do Individual Investors Lose by Trading?, Review of Financial Studies 22(2)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/JustHowMuchDoIndividualInvestorsLose_RFS_2009.pdf"
+Source type: "Peer-reviewed paper"
+Value: "64.9% vs 64.2%"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381b1b5d9fc2039482b1d"
+---
+
+# Aggressive order share: individuals vs institutions, Taiwan (BLLO 2009)
+
+

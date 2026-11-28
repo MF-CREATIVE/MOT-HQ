@@ -1,0 +1,36 @@
+---
+title: "First 45 minutes show weekday-specific intraday return differences (Harris, 1986)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Transaction-data analysis of common-stock returns. Accessible abstract describes direction and timing but not sample dates, N, or exact magnitudes."
+Category: "Intraday"
+Caveats: "Publisher DOI and bibliographic record identified, but the full primary article was not accessible. The accessible secondary abstract reports weekday differences in common-stock intraday returns concentrated in the first 45 minutes: Monday prices tend to fall and other weekdays tend to rise. Sample dates, exact N, effect sizes and modern applicability remain unverified. Do not use as an ES/NQ probability or trading rule."
+Citation count: "0"
+Conditional factors: "Weekday; Monday morning differs from Tuesday–Friday. For large firms, negative Monday close-to-close returns accrue mainly from Friday close to Monday open; for smaller firms, they accrue primarily during Monday trading."
+Event definition: "Comparison of intraday returns by weekday, with focus on the first 45 minutes after the regular market open."
+Evidence states: "Source match: Primary source unavailable; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "ES/NQ transfer prohibited: this is a 1986 common-stock transaction-data study, not ES or NQ futures. Full primary text was not accessible in this audit; accessible secondary abstract supports the first-45-minute weekday pattern only."
+Last edited: "2026-10-30T08:03"
+Last touched by: "Research Lead"
+Market: "US common stocks; transaction-level data, with results discussed for large and small firms"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "Historical transaction-data study; sample period and exact N not stated in the accessible abstract"
+Source: "Harris (1986), “A Transaction Data Study of Weekly and Intradaily Patterns in Stock Returns,” Journal of Financial Economics 16(1), 99–117"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source unavailable"
+Source link: "https://doi.org/10.1016/0304-405X(86)90044-9"
+Source type: "Peer-reviewed paper"
+Use: "Context only"
+Use guidance: "Educational context"
+Value: "Significant weekday differences in intraday returns accrue during the first 45 minutes after the open. Monday morning prices tend to fall, while other weekday mornings tend to rise."
+Verification: "Seen in secondary source"
+notion_id: "4090ab4c57238134b2a8c95897b6e89b"
+---
+
+# First 45 minutes show weekday-specific intraday return differences (Harris, 1986)
+
+

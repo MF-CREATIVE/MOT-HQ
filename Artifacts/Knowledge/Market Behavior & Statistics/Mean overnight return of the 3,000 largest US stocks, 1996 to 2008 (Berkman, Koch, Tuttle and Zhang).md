@@ -1,0 +1,38 @@
+---
+title: "Mean overnight return of the 3,000 largest US stocks, 1996 to 2008 (Berkman, Koch, Tuttle and Zhang)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Compute daily cross-sectional mean overnight and open-to-close returns across available firms, then average those daily means through time; standard errors account for cross-sectional dependence by using the time series of daily cross-sectional means."
+Category: "Intraday"
+Caveats: "Primary article text confirms +10 bp mean overnight return and −7 bp mean open-to-close reversal per day for the 3,000-largest-US-stock sample, 1996–2008. The initial 3,000-stock universe yields 2,447–2,604 firms per day with valid quotes; N=3,268 trading days. This is an average return decomposition, not the probability of an up/down day, and not an index-futures statistic. Mean 24-hour return is not significantly different from zero."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "TAQ consolidated quotation file (inside-market bid/ask quotes); CRSP corporate-action adjustments. Auxiliary NASDAQ retail-identity data cover an abridged 1997–2001 sample."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "ES/NQ transfer prohibited: this is a broad US stock universe and quote-midpoint study. Do not treat +10 bp as an ES/NQ overnight expectancy."
+Last edited: "2026-10-30T08:03"
+Last touched by: "Research Lead"
+Market: "US equities (the 3,000 largest US stocks)"
+Missing evidence: "Session/timezone; Timeframe; Event definition;"
+"Observations (N)": "3268"
+"Outcome / denominator": "Daily cross-sectional mean returns across 2,447–2,604 firms per day; 3,268 trading-day observations. Overnight = prior close to first valid quote after 9:30 a.m.; trading day = first valid quote after 9:30 a.m. to last valid quote before 4:00 p.m."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "1996–2008; 3,268 trading days"
+Source: "Berkman, Koch, Tuttle & Zhang (2012), “Paying Attention: Overnight Returns and the Hidden Cost of Buying at the Open,” Journal of Financial and Quantitative Analysis 47(4), 715–741"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://doi.org/10.1017/S0022109012000270"
+Source type: "Peer-reviewed paper"
+Use: "Context only"
+Use guidance: "Educational context"
+Value: "Significant positive mean overnight returns of +10 basis points (bp) per day."
+Verification: "Verified at source"
+notion_id: "4080ab4c5723816d8490f96850341a64"
+---
+
+# Mean overnight return of the 3,000 largest US stocks, 1996 to 2008 (Berkman, Koch, Tuttle and Zhang)
+
+

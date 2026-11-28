@@ -1,0 +1,35 @@
+---
+title: "HFT and market-maker share of E-mini volume, normal days vs Flash Crash (Kirilenko et al.)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "CFTC / derivatives positioning"
+Calculation method: "CFTC account-level audit-trail data; trader classification by volume and inventory rules"
+Category: "Market structure"
+Caveats: "[limitations] single-event sample (May 3-6, 2010); ES-specific, do not transfer to SPX/SPY; later published J. Finance 2017"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cftc-sec-flash-crash.pdf"
+Event definition: "Share of total E-mini trading volume by trader category"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0138: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "CME E-mini S&P 500 futures (June 2010 contract)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Market structure"
+"Sample / period": "May 3-6, 2010; audit-trail transactions, all accounts trading the June 2010 E-mini"
+"Session / timezone": "CME regular session; times CT"
+Source: "Kirilenko, Kyle, Samadi & Tuzun, The Flash Crash: The Impact of High Frequency Trading on an Electronic Market (CFTC OCE-hosted version, rev. May 2014)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.cftc.gov/sites/default/files/idc/groups/public/@economicanalysis/documents/file/oce_flashcrash0314.pdf"
+Source type: "Peer-reviewed paper"
+Value: "HFT 34.22% and MM 10.49% (May 3-5); 28.57% and 9.00% (May 6)"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723818e9d65d098997c7f8b"
+---
+
+# HFT and market-maker share of E-mini volume, normal days vs Flash Crash (Kirilenko et al.)
+
+

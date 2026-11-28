@@ -1,0 +1,40 @@
+---
+title: "Turtle traders' average annual compound return as reported by the WSJ (1989)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Industry / fund data"
+Calculation method: "As reported; data from Barclay Trading Group Ltd."
+Category: "Long-term"
+Caveats: "Overstated: small or no commissions and no management fees through Q1 1988 (no interest credit either); survivors only (3 dropped); OCR of a hosted scan; reported records, not reproduced."
+Checked: "2026-11-17"
+Citation count: "1"
+Event definition: "Reported trading records of commodity trading advisers trained by Richard Dennis"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not applicable; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Created by daily blog run 2026-11-18 (Turtle Traders); figures checked against the scan by the run's fact-check agent."
+Last edited: "2026-11-17T21:32"
+Last touched by: "MOT"
+Market: "US futures (diversified)"
+Missing evidence: "Sample size N; Session/timezone;"
+"Outcome / denominator": "Average annual compound rate of return across the 14 listed advisers (table rows 13; one two-person firm)"
+Queue priority: "2"
+Reproduction status: "Not applicable"
+Research class: "Historical event"
+"Sample / period": "1984 to early/mid 1989, trainees still trading in 1989"
+Source: "Angrist, S. W. Winning Commodity Traders May Be Made, Not Born. The Wall Street Journal, 1989-09-05 (scan)"
+Source audit date: "2026-11-17"
+Source audit status: "Primary source matched"
+Source link: "https://www.turtletrader.com/images/wsj_turtle_article.pdf"
+Source type: "Industry report"
+Timeframe: "Annual compound, about 4.5 years to 1989"
+Use: "Cite in posts"
+Use guidance: "Historical only"
+Used in posts:
+  - "[[The Turtle Traders Can Trading Be Taught]]"
+Value: "80% average annual compound return over the prior 4.5 years; individual advisers 38.9% to 124.1%; Barclay CTA index 25.10%, S&P 500 19.20% in the same table"
+Verification: "Verified at source"
+notion_id: "41c0ab4c572381a095dde08edf5efa6f"
+---
+
+# Turtle traders' average annual compound return as reported by the WSJ (1989)
+
+

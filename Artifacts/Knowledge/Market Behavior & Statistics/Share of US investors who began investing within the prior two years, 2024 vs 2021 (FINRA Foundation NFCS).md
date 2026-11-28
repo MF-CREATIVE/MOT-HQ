@@ -1,0 +1,37 @@
+---
+title: "Share of US investors who began investing within the prior two years, 2024 vs 2021 (FINRA Foundation NFCS)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "FINRA / retail and broker data"
+Calculation method: "Descriptive self-reported survey percentage; separate survey samples, not a longitudinal panel."
+Category: "Behavioral"
+Caveats: "Read on the publisher's news-release page. Share is of surveyed investors with non-retirement accounts, not of the whole population, and the two waves have different samples. Self-reported. Describes the past; never a prediction."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "FINRA Investor Education Foundation, 2024 NFCS Investor Survey; 2,861 respondents in 2024. Cross-wave comparison with 2021 survey."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the official FINRA Foundation 2024 NFCS Investor Survey report (December 2025), highlights p. 1. It reports 8% began investing within the prior two years in 2024 versus 21% in 2021. The report explicitly says the NFCS is not longitudinal; do not imply these are the same individuals tracked over time. 2024 sample is 2,861 investors with non-retirement accounts. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:53"
+Last touched by: "Architect"
+Market: "US retail investors with non-retirement investment accounts"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Self-reported share of US investors with non-retirement investment accounts who began investing within the preceding two years: 8% in 2024 versus 21% in 2021."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "2024 NFCS compared with 2021 NFCS (2,861 respondents in 2024)"
+Source: "FINRA Foundation (2025), news release on the 2024 NFCS Investor Survey"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.finra.org/media-center/newsreleases/2025/new-finra-foundation-research-examines-shifting-investor-behaviors"
+Source type: "Website"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "In the 2024 NFCS, 8% of investors reported beginning to invest within the last two years, a sharp drop from the 21% who began investing in the two years preceding the 2021 NFCS."
+Verification: "Verified at source"
+notion_id: "4080ab4c572381b0b51ad42858b3453e"
+---
+
+# Share of US investors who began investing within the prior two years, 2024 vs 2021 (FINRA Foundation NFCS)
+
+

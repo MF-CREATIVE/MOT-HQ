@@ -1,0 +1,38 @@
+---
+title: "US stock market mean daily return by weekday, Jan 1990-Sep 2026, Mon-Fri (Ken French, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Author calculation; script work/derive_http://ff.py; total market return approximated as Mkt-RF + RF | DERIVED: mean daily Mkt-RF+RF grouped by weekday"
+Category: "Weekly"
+Caveats: "[author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; Saturday sessions in early sample; Monday effect weakened after 1980s"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/http://ff-factors-daily.zip"
+Event definition: "Day-of-week effect (weekend/Monday effect)"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:38"
+Market: "CRSP value-weighted US market (all NYSE/AMEX/NASDAQ firms) total return = Mkt-RF + RF; not SPX, not ES futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "9254"
+"Outcome / denominator": "9254 days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_ff.py"
+Reproduction status: "Pending"
+Research class: "Return anomaly"
+"Sample / period": "1990-01-01 to 2026-09-30; daily and monthly factor returns"
+"Session / timezone": "daily close-to-close (US/Eastern)"
+Source: "Kenneth R. French Data Library, Fama/French 3 Factors (daily and monthly), built from CRSP (file created from 202609 CRSP database)"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip"
+Source type: "Website"
+Value: "Mon 0.037%; Tue 0.063%; Wed 0.066%; Thu 0.033%; Fri 0.039%"
+Verification: "Needs replication"
+notion_id: "4140ab4c57238163a977dfd0314e5d9a"
+---
+
+# US stock market mean daily return by weekday, Jan 1990-Sep 2026, Mon-Fri (Ken French, derived)
+
+

@@ -1,0 +1,35 @@
+---
+title: "First half-hour return predicts last half-hour return, S&P 500 ETF (Gao, Han, Li & Zhou)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Category: "Intraday"
+Caveats: "The accessible abstract confirms that the first half-hour return, measured from the prior close, predicts the final half-hour return in high-frequency SPY data from 1993–2013, with stronger effects on high-volatility, high-volume, recession and major macro-news days. Exact coefficient, N, costs and out-of-sample performance were not verified from the primary full text. ETF evidence is not an ES futures probability."
+Checked: "2026-10-28"
+Citation count: "0"
+Evidence states: "Source match: Primary source unavailable; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "ES/NQ transfer prohibited: study universe is SPY and ten other ETFs, not ES/NQ futures. Primary publisher full text was inaccessible; abstract metadata was cross-checked against the journal citation."
+Last edited: "2026-10-30T08:03"
+Last touched by: "Research Lead"
+Market: "S&P 500 ETF (SPY) intraday data"
+Missing evidence: "Sample size N; Calculation method; Session/timezone; Timeframe; Event definition; Outcome/denominator;"
+Owner: "Fact-Checker"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "1993 to 2013"
+Source: "Gao, Han, Li & Zhou (2018), Market intraday momentum, Journal of Financial Economics 129(2), 394-414"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source unavailable"
+Source link: "https://doi.org/10.1016/j.jfineco.2018.05.009"
+Source type: "Peer-reviewed paper"
+Use: "Context only"
+Use guidance: "Educational context"
+Value: "The first half-hour return (from the prior close) positively predicts the last half-hour return, statistically and economically significantly; stronger on volatile, high-volume, recession and major macro-news days; also present in ten other actively traded ETFs."
+Verification: "Seen in secondary source"
+notion_id: "4080ab4c572381ef9538f282f0c49a4c"
+---
+
+# First half-hour return predicts last half-hour return, S&P 500 ETF (Gao, Han, Li & Zhou)
+
+

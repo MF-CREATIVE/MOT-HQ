@@ -1,0 +1,35 @@
+---
+title: "E-mini S&P 500 futures (June 2010 contract) buy-side depth at the May 6, 2010 low (CFTC/SEC)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "CFTC / derivatives positioning"
+Calculation method: "Regulator reconstruction from CME and equity exchange order-book and trade data"
+Category: "Volume and liquidity"
+Caveats: "[limitations] single historical event; 2010 market structure (pre-LULD, pre-stub-quote ban)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cftc-sec-flash-joint.pdf"
+Event definition: "Buy-side resting order depth in E-Mini at 2:45"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:36"
+Market: "CME June 2010 E-Mini S&P 500 futures and SPY (as stated per row)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Volume / liquidity"
+"Sample / period": "May 6, 2010; single event day"
+"Session / timezone": "US Eastern Time, May 6, 2010 afternoon"
+Source: "CFTC & SEC staff, Findings Regarding the Market Events of May 6, 2010 (Sept 30, 2010), hosted at http://cftc.gov"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/staff-findings050610.pdf"
+Source type: "Official data"
+Value: "about $58 million, less than 1% of morning depth"
+Verification: "Verified at source"
+notion_id: "4140ab4c57238113b70edb6c78c05815"
+---
+
+# E-mini S&P 500 futures (June 2010 contract) buy-side depth at the May 6, 2010 low (CFTC/SEC)
+
+

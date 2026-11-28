@@ -1,0 +1,35 @@
+---
+title: "EEA retail CFD and binary option accounts, 2015 vs 2017 (ESMA 2018/796)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "National competent authority (NCA) study as summarized by ESMA; realized+unrealized P&L per client/account over stated period"
+Category: "Market structure"
+Caveats: "[webfetch-excerpt][limitations] regulator summary of NCA studies; pre-2018 leverage regime (before ESMA limits); excerpt captured via WebFetch (EUR-Lex WAF blocked curl)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/esma-cfd-decision-2018-796.excerpt.txt"
+Event definition: "Number of retail client trading accounts at EEA-based CFD and binary option providers"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0043: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:48"
+Market: "Retail CFD client accounts (incl. rolling spot forex, spread bets) at providers in the named EU member state"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Market structure"
+"Sample / period": "2015-2017"
+"Session / timezone": "n/a"
+Source: "ESMA Decision (EU) 2018/796 of 22 May 2018 restricting CFDs, OJ L 136, 1.6.2018 (recitals citing national competent authority studies)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018X0601(02)"
+Source type: "Official data"
+Value: "1,5 million (2015) to approximately 2,2 million (2017)"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381c6911cf84ae7f14832"
+---
+
+# EEA retail CFD and binary option accounts, 2015 vs 2017 (ESMA 2018/796)
+
+

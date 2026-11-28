@@ -1,0 +1,38 @@
+---
+title: "Subsequent 10-year real stock return by starting CAPE quintile (Shiller data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Author calculation; script work/derive_http://shiller.py | DERIVED: quintiles of CAPE; mean of Shiller \"10 Year Annualized Stock Real Return\" column"
+Category: "Long-term"
+Caveats: "[outdated][author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; data vintage ends 2024-09; overlapping 10-year windows; in-sample relationship; not a timing signal; outdated: latest available Shiller file (ie_data.xls, fetched Nov 10, 2026) ends 2024-09"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/shiller-ie.xls"
+Event definition: "Valuation vs forward 10-year annualized real total return"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:39"
+Market: "S&P Composite (Cowles/S&P) monthly average prices, CPI-deflated; not ES futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "1605"
+"Outcome / denominator": "1605 months with forward data"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_shiller.py"
+Reproduction status: "Pending"
+Research class: "Conditional behavior"
+"Sample / period": "1871-01 to 2024-09; monthly"
+"Session / timezone": "monthly averages"
+Source: "Robert J. Shiller, Stock Market Data (ie_data.xls), Irrational Exuberance data"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/ie_data.xls"
+Source type: "Website"
+Value: "Q1 CAPE 4.8-11.1: 10.87%/yr; Q2 CAPE 11.1-14.4: 7.20%/yr; Q3 CAPE 14.4-17.4: 6.57%/yr; Q4 CAPE 17.4-21.1: 5.47%/yr; Q5 CAPE 21.1-44.2: 3.23%/yr"
+Verification: "Needs replication"
+notion_id: "4140ab4c5723812a999befc68451000a"
+---
+
+# Subsequent 10-year real stock return by starting CAPE quintile (Shiller data, derived)
+
+

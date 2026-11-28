@@ -1,0 +1,38 @@
+---
+title: "US stock market daily drops beyond 4 standard deviations: observed vs normal-model count, 1926-2026 (Ken French, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Author calculation; script work/derive_http://ff.py; total market return approximated as Mkt-RF + RF | DERIVED: observed count(z<=-s); expected N*Phi(-s) with full-sample mean/std"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; full-sample sigma; volatility clustering not modeled"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/http://ff-factors-daily.zip"
+Event definition: "Left-tail count of standardized daily returns <= -4 sigma vs Gaussian expectation"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:38"
+Market: "CRSP value-weighted US market (all NYSE/AMEX/NASDAQ firms) total return = Mkt-RF + RF; not SPX, not ES futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "26338"
+"Outcome / denominator": "26338 days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_ff.py"
+Reproduction status: "Pending"
+Research class: "Probability / frequency"
+"Sample / period": "1926-07-01 to 2026-09-30; daily and monthly factor returns"
+"Session / timezone": "daily close-to-close (US/Eastern)"
+Source: "Kenneth R. French Data Library, Fama/French 3 Factors (daily and monthly), built from CRSP (file created from 202609 CRSP database)"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip"
+Source type: "Website"
+Value: "observed 105 days; normal model expects 0.83"
+Verification: "Needs replication"
+notion_id: "4140ab4c572381a8a4f5cf7782c894e9"
+---
+
+# US stock market daily drops beyond 4 standard deviations: observed vs normal-model count, 1926-2026 (Ken French, derived)
+
+

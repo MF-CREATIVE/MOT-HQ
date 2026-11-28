@@ -1,0 +1,38 @@
+---
+title: "VVIX daily value: mean, median, max, min (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation with pandas; script work/derive_http://cboe2.py | DERIVED: mean/median/max/min of VVIX, 2007 onward"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] 2006 rows excluded: sparse and implausible values (e.g. 15.71 on 2006-03-15)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-vvix-history.txt"
+Event definition: "Distribution of VVIX (vol of VIX)"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:40"
+Market: "Cboe VVIX Index (volatility of VIX)"
+Missing evidence: "Timeframe;"
+"Observations (N)": "4993"
+"Outcome / denominator": "4993 days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_cboe2.py"
+Reproduction status: "Pending"
+Research class: "Probability / frequency"
+"Sample / period": "2007-01-03 to 2026-11-09; Cboe official daily history CSV"
+"Session / timezone": "daily close as published by Cboe"
+Source: "Cboe VVIX Index daily history (VVIX_History.csv), official Cboe dataset"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv"
+Source type: "Official data"
+Value: "mean 93.91; median 91.24; max 207.59 on 2020-03-16; min 59.74 on 2008-04-23"
+Verification: "Needs replication"
+notion_id: "4140ab4c572381a2bda2fb5fbf299901"
+---
+
+# VVIX daily value: mean, median, max, min (Cboe data, derived)
+
+

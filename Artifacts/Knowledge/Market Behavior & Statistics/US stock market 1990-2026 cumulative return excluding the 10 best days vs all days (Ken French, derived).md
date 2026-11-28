@@ -1,0 +1,38 @@
+---
+title: "US stock market 1990-2026: cumulative return excluding the 10 best days vs all days (Ken French, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Author calculation; script work/derive_http://ff.py; total market return approximated as Mkt-RF + RF | DERIVED: prod(1+r) over all days vs excluding top-k daily returns"
+Category: "Long-term"
+Caveats: "[author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; best days cluster near worst days; missing worst days has opposite effect"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/http://ff-factors-daily.zip"
+Event definition: "Sensitivity of buy-and-hold return to a few best days"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:38"
+Market: "CRSP value-weighted US market (all NYSE/AMEX/NASDAQ firms) total return = Mkt-RF + RF; not SPX, not ES futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "9254"
+"Outcome / denominator": "9254 days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_ff.py"
+Reproduction status: "Pending"
+Research class: "Probability / frequency"
+"Sample / period": "1990-01-02 to 2026-09-30; daily and monthly factor returns"
+"Session / timezone": "daily close-to-close (US/Eastern)"
+Source: "Kenneth R. French Data Library, Fama/French 3 Factors (daily and monthly), built from CRSP (file created from 202609 CRSP database)"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip"
+Source type: "Website"
+Value: "cumulative 4509% all days vs 1987% excluding best 10"
+Verification: "Needs replication"
+notion_id: "4140ab4c57238145b356c6e802e0a7d3"
+---
+
+# US stock market 1990-2026: cumulative return excluding the 10 best days vs all days (Ken French, derived)
+
+

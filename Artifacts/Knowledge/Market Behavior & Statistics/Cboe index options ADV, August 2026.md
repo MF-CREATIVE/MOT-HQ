@@ -1,0 +1,34 @@
+---
+title: "Cboe index options ADV, August 2026"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Category: "Volume and liquidity"
+Caveats: "Cboe's own monthly volume report; single month; re-check the latest release before publishing."
+Checked: "2026-10-29"
+Citation count: "0"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Independent source check 2026-10-30: Cboe's official August 2026 monthly volume release opened and matched the stored August 2026 figures. The report's table distinguishes options contracts, futures contracts, and matched equity shares; preserve those units. Its footnote states digital futures products entered Cboe Futures Exchange in Q2 2025, so earlier futures comparisons exclude them. This verifies the reported release, not an independent calculation from raw trades. Source: https://ir.cboe.com/news/news-details/2026/Cboe-Global-Markets-Reports-Trading-Volume-for-August-2026/default.aspx"
+Last edited: "2026-10-30T06:43"
+Last touched by: "Architect"
+Market: "Cboe index options"
+Missing evidence: "Sample size N; Calculation method; Session/timezone; Timeframe; Event definition; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Volume / liquidity"
+"Sample / period": "August 2026 (single month) and January to August 2026"
+Source: "Cboe Global Markets Reports Trading Volume for August 2026 (3 September 2026)"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://ir.cboe.com/news/news-details/2026/Cboe-Global-Markets-Reports-Trading-Volume-for-August-2026/default.aspx"
+Source type: "Official data"
+Use: "Cite in posts"
+Use guidance: "Market context"
+Value: "5,743 thousand contracts a day, up 17.4% from 4,893 thousand in August 2025 and down 4.1% from 5,990 thousand in July 2026; year-to-date ADV 6,094 thousand, up 29.3% from 4,714 thousand."
+Verification: "Verified at source"
+notion_id: "4080ab4c572381c381f2d743c6746fc9"
+---
+
+# Cboe index options ADV, August 2026
+
+

@@ -1,0 +1,37 @@
+---
+title: "Share of Taiwan day traders who predictably profit net of fees (Barber et al. 2014)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Rank traders on year-y returns and evaluate whether their year-y+1 abnormal returns remain reliably positive after transaction costs; compare the profitable subset with the full day-trader population."
+Category: "Behavioral"
+Caveats: "Taiwan only. Day trading means buying and selling the same stock on the same day. Traders are ranked on year-y returns and tested in year y+1. Describes the past; never a prediction."
+Checked: "2026-10-28"
+Citation count: "0"
+"Dataset / raw data source": "Complete Taiwan Stock Exchange transaction data for individual day traders, 1992–2006; author-hosted final paper and Journal of Financial Markets publication."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the authors' final paper and the Journal of Financial Markets 18 (2014), pp. 1–24, DOI 10.1016/j.finmar.2013.05.006. The authors estimate that fewer than 1% of the day-trader population (about 4,000 of roughly 450,000 in an average year) reliably earned positive abnormal returns net of fees in the subsequent year. This is not the same as the share that had a positive year: the paper says about 20% of a heavy-trading subset earned positive abnormal returns in a typical year, but persistence after prior-year ranking is much rarer. Taiwan equities, 1992–2006; not US futures or ES/NQ. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:55"
+Last touched by: "Architect"
+Market: "Taiwan equities, individual day traders"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Share of the Taiwan day-trader population that reliably earned positive abnormal returns net of transaction costs in the subsequent year after ranking on prior-year day-trading returns."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "1992 to 2006"
+Source: "Barber, Lee, Liu & Odean (2014), The cross-section of speculator skill: Evidence from day trading, Journal of Financial Markets 18, 1-24"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.escholarship.org/uc/item/7k75v0qx"
+Source type: "Peer-reviewed paper"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "Less than 1% of the day-trader population."
+Verification: "Verified at source"
+notion_id: "4080ab4c572381d494dbe97e22f8491d"
+---
+
+# Share of Taiwan day traders who predictably profit net of fees (Barber et al. 2014)
+
+

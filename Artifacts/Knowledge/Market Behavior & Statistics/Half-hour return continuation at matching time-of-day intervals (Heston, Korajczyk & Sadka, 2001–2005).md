@@ -1,0 +1,37 @@
+---
+title: "Half-hour return continuation at matching time-of-day intervals (Heston, Korajczyk & Sadka, 2001–2005)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Authors analyze intraday stock returns and compare recurring half-hour slots across days; abstract reports persistence of at least 40 trading days. Sample firm count is 1,715."
+Category: "Intraday"
+Caveats: "The version-of-record abstract confirms half-hour cross-sectional stock-return continuation at intervals that are exact multiples of a trading day, persisting at least 40 trading days; similar periodicity appears in volume, order imbalance, volatility and spreads. The paper also attributes short-horizon reversals to temporary liquidity imbalances and bid-ask bounce. Sample: 1,715 matched NYSE common-stock firms, January 2001–December 2005. This is not an ES/NQ futures probability."
+Citation count: "0"
+Conditional factors: "The continuation pattern is more pronounced, but not limited to, the first and last half-hour of the trading day. Short-term reversals under one hour are associated with temporary liquidity imbalances and bid-ask bounce."
+Event definition: "Cross-sectional return continuation when comparing the same half-hour interval across successive trading days, at intervals separated by exact multiples of one trading day."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "ES/NQ transfer prohibited: the study tests NYSE-listed common stocks, not ES/NQ futures. No standalone win rate is supplied by the abstract."
+Last edited: "2026-10-30T08:03"
+Last touched by: "Research Lead"
+Market: "NYSE-listed US stocks; 1,715 matched firms"
+Missing evidence: "Session/timezone; Timeframe; Outcome/denominator;"
+"Observations (N)": "1715"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "January 2001–December 2005"
+Source: "Heston, Korajczyk & Sadka (2010), “Intraday Patterns in the Cross-Section of Stock Returns,” Journal of Finance 65(4), 1369–1407"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://doi.org/10.1111/j.1540-6261.2010.01573.x"
+Source type: "Peer-reviewed paper"
+Use: "Context only"
+Use guidance: "Trade research"
+Value: "Cross-sectional stock returns exhibit continuation at half-hour intervals that are exact multiples of a trading day; the effect persists for at least 40 trading days. Similar periodic patterns appear in volume, order imbalance, volatility, and spreads."
+Verification: "Verified at source"
+notion_id: "4090ab4c5723812192efd2a6a98b2e1d"
+---
+
+# Half-hour return continuation at matching time-of-day intervals (Heston, Korajczyk & Sadka, 2001–2005)
+
+

@@ -1,0 +1,36 @@
+---
+title: "Four Level 1 market-wide circuit breaker halts in March 2020: trigger times and post-halt intraday lows (SPX, NYSE filing SR-NYSE-2021-40)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "SEC / US equities market structure"
+Category: "Market structure"
+Caveats: "SRO filing narrative; the filing cites http://finance.yahoo.com for its market index statistics (footnote 13) and does not give a reproducible dataset or the LULD start date used, so the 'only four' and 'only five days' comparisons are stored as source statements, not reproduced. The underlying Working Group Study (31 March 2021) was not opened. Describes the past; never a prediction. Do not transfer to ES/NQ: futures were limit-down overnight on several of these dates under different rules (see separate CME record)."
+Citation count: "0"
+Data validation status: "Not assessed"
+Event definition: "Level 1 MWCB halt: SPX declines 7% from prior day's close after 9:30 a.m. and before 3:25 p.m. ET; intraday loss measured from prior close to day's low per filing"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Added 2026-11-08 by DATA-BOT daily research run; fills the gap named in the existing 9 March 2020 record caveat (halts of 12, 16 and 18 March were not recorded). Primary source opened 2026-11-08; not independently reviewed."
+Last edited: "2026-11-15T04:12"
+Market: "US equities (S&P 500 Index, cash); not ES/NQ futures"
+Missing evidence: "Calculation method; Timeframe;"
+"Observations (N)": "4"
+"Outcome / denominator": "4 Level 1 halt days; denominator of LULD-era trading days not stated in filing"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Historical event"
+Review status: "Not assessed"
+"Sample / period": "9 to 18 March 2020; LULD-era comparison per filing (filing cites LULD Plan approval of 31 May 2012 but does not state the implementation date used for the comparison)"
+"Session / timezone": "US regular trading hours, Eastern Time (times as stated in the filing; Cboe/NYSE notices quoted in ET)"
+Source: "NYSE (2021), SR-NYSE-2021-40, SEC Release No. 34-92428 (notice dated 16 July 2021)"
+Source audit status: "Primary source matched"
+Source link: "https://www.sec.gov/files/rules/sro/nyse/2021/34-92428.pdf"
+Source type: "Official data"
+Use: "Context only"
+Use guidance: "Historical only"
+Value: "Level 1 (7%) market-wide circuit breaker halts were triggered four times in March 2020: 9 March at 9:34:13 a.m., 12 March at 9:35:44 a.m., 16 March at 9:30:01 a.m., and 18 March at 12:56:17 p.m. (ET). SPX kept falling after the reopenings on three of those days, to intraday lows of -8.01% (9 March), -9.58% (12 March) and -9.83% (18 March); on 16 March it reached -12.18% without hitting the 13% Level 2 trigger. The filing states that since the LULD Plan was implemented these were the only four days with an SPX intraday loss of 7% or more, and that only five days (all 9 to 18 March 2020) saw SPX down as much as 6% intraday (11 March reached -6.07%). The first market-wide circuit breaker halt under the 1988 rules was on 27 October 1997 (DJIA-point triggers)."
+notion_id: "4120ab4c57238187bf9ae15a0a4209ce"
+---
+
+# Four Level 1 market-wide circuit breaker halts in March 2020: trigger times and post-halt intraday lows (SPX, NYSE filing SR-NYSE-2021-40)
+
+[2026-11-15 DATA-BOT corroboration note; original properties unchanged] The Caveats say the underlying Working Group Study was not opened. It has now been opened: "Report of the Market-Wide Circuit Breaker (MWCB) Working Group Regarding the March 2020 MWCB Events", submitted 31 March 2021 (NYSE copy [https://www.nyse.com/publicdocs/nyse/markets/nyse/Report_of_the_Market-Wide_Circuit_Breaker_Working_Group.pdf](https://www.nyse.com/publicdocs/nyse/markets/nyse/Report_of_the_Market-Wide_Circuit_Breaker_Working_Group.pdf); also SEC Exhibit 3 to SR-NYSE-2021-40, [https://www.sec.gov/files/rules/sro/nyse/2021/34-92428-ex3.pdf](https://www.sec.gov/files/rules/sro/nyse/2021/34-92428-ex3.pdf); opened 2026-11-15). It matches this record: Level 1 triggers at 9:34:13 a.m. (9 Mar), 9:35:44 a.m. (12 Mar), 9:30:01 a.m. (16 Mar) and 12:56:17 p.m. (18 Mar) ET; post-halt intraday lows of -8.01%, -9.58% and -9.83% (9, 12, 18 Mar) and -12.18% (16 Mar, short of the 13% Level 2 trigger); only five LULD-era days with SPX down as much as 6% intraday, all 9 to 18 March 2020 (11 Mar low -6.07%). It adds: reopening auctions began 15 minutes after each trigger (9:49:13, 9:50:44, 9:45:01 a.m. and 1:11:17 p.m.); SPX closed -7.6%, -9.5%, about -12% and -5.2% on those days; and "Since 1962, intraday losses as large as 7% have been rare in SPX, occurring just 16 times from the prior day close to next day's low", with the four March 2020 dates the only ones since LULD began. The report gives no dataset or method for the 1962 count (source statement only, not reproduced). Its conclusions, which are the Working Group's own view and not proof: the halts "worked as intended", appear to have calmed volatility, and the evidence "does not support" a "magnet effect" pulling prices toward the 7% and 13% triggers; it draws no conclusion near the 20% Level 3 trigger, citing too little data. Follow-up: the SEC approved NYSE Rule 7.12 MWCBs on a permanent basis on 16 March 2022 (Release 34-94441, [https://www.sec.gov/files/rules/sro/nyse/2022/34-94441.pdf](https://www.sec.gov/files/rules/sro/nyse/2022/34-94441.pdf), opened 2026-11-15; the pilot was due to expire 18 March 2022). Time-bound flag: "only four days since LULD" is as of the 2021 filings; it has not been re-checked against SPX data after 2021. History only; not a trading signal. Not independently reviewed.

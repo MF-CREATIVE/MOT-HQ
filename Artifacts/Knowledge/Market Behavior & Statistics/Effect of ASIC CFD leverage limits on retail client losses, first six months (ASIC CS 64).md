@@ -1,0 +1,35 @@
+---
+title: "Effect of ASIC CFD leverage limits on retail client losses, first six months (ASIC CS 64)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "ASIC data collection comparing pre/post product intervention order"
+Category: "Behavioral"
+Caveats: "[limitations] regulator self-assessment of own intervention"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/asic-cs64.html"
+Event definition: "Change in quarterly retail harm metrics after CFD product intervention order"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0132: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Australian OTC CFDs, retail clients"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "first six months of CFD PIO (from 29 March 2021) vs prior; issuer data collected by ASIC in 2022"
+"Session / timezone": "n/a"
+Source: "ASIC Consultation CS 64, Protecting retail investors: Proposed extension and amendments to the CFD product intervention order"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-64-protecting-retail-investors-proposed-extension-and-amendments-to-the-cfd-product-intervention-order"
+Source type: "Official data"
+Value: "91% reduction in aggregate net client losses per quarter; 87% fewer margin close-outs; 88% fewer negative balances"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723816584bfd4df6a458763"
+---
+
+# Effect of ASIC CFD leverage limits on retail client losses, first six months (ASIC CS 64)
+
+

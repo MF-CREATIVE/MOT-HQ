@@ -1,0 +1,37 @@
+---
+title: "Retail herding measure in small trades (Barber, Odean & Zhu 2009)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Small trades as retail proxy; buy/sell imbalance portfolios"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] outdated (pre-decimalization trade-size proxy no longer valid)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/bllo-retail-move.pdf"
+Event definition: "Monthly herding measure, small trades"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0159: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US equities, small (retail-proxy) trades in TAQ/ISSM"
+Missing evidence: "Timeframe;"
+"Observations (N)": "216"
+"Outcome / denominator": "216 months"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "1983-2001; TAQ/ISSM trades, 216 months"
+"Session / timezone": "weekly/annual"
+Source: "Barber, Odean & Zhu, Do Retail Trades Move Markets?, Review of Financial Studies 22(1), 2009"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/DoRetailTradesMoveMarkets_RFS_2009.pdf"
+Source type: "Peer-reviewed paper"
+Value: "mean 7%; positive in 214 of 216 months"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381c59c56e44e96827470"
+---
+
+# Retail herding measure in small trades (Barber, Odean & Zhu 2009)
+
+

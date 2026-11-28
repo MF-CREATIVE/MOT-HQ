@@ -1,0 +1,35 @@
+---
+title: "Pre-FOMC returns before 1980 (Lucca & Moench)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Federal Reserve / rates and macro"
+Calculation method: "Mean excess returns in pre-FOMC 24-hour windows vs all other windows; Huber-White standard errors"
+Category: "Daily"
+Caveats: "[contested][limitations] contested/decayed: later studies report effect weakened after 2015 (see existing MBS row 255); in-sample"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/lucca-moench-fomc.pdf"
+Event definition: "Average pre-FOMC returns before 1980"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0047: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:48"
+Market: "S&P 500 index (SPX cash) excess returns; not ES futures"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "pre-1980; FOMC announcements before 1980 (per paper)"
+"Session / timezone": "2pm-to-2pm ET windows around scheduled FOMC announcements (2:15pm ET)"
+Source: "Lucca & Moench, The Pre-FOMC Announcement Drift, Federal Reserve Bank of New York Staff Report No. 512 (later Journal of Finance 2015)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr512.pdf"
+Source type: "Peer-reviewed paper"
+Value: "essentially zero"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381768589f115bae21797"
+---
+
+# Pre-FOMC returns before 1980 (Lucca & Moench)
+
+

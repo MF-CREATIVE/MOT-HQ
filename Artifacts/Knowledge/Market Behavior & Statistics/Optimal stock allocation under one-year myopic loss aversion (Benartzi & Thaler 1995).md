@@ -1,0 +1,35 @@
+---
+title: "Optimal stock allocation under one-year myopic loss aversion (Benartzi & Thaler 1995)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Simulated prospective utility by evaluation period"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] model-based; loss aversion ~2 is cited from Tversky & Kahneman (secondhand, omitted as standalone); outdated: calibrated on 1926-1990 US returns; fix1 rule (empirical sample ends before 2011) applied uniformly"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/benartzi-thaler-1995.pdf"
+Event definition: "Prospective-utility-maximizing stock/bond mix"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0157: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US stocks vs bonds/T-bills"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "1926-1990 returns; historical US asset returns; prospect-theory simulation"
+"Session / timezone": "n/a"
+Source: "Benartzi & Thaler, Myopic Loss Aversion and the Equity Premium Puzzle, Quarterly Journal of Economics 110(1), 1995 (NBER WP version)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.nber.org/system/files/working_papers/w4369/w4369.pdf"
+Source type: "Peer-reviewed paper"
+Value: "about 50 percent stocks"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381a4b1e4de08f6fb21ce"
+---
+
+# Optimal stock allocation under one-year myopic loss aversion (Benartzi & Thaler 1995)
+
+

@@ -1,0 +1,35 @@
+---
+title: "Time-series momentum alpha vs standard factors (Moskowitz, Ooi & Pedersen 2012)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "12-month lookback sign strategy, positions scaled to 40% ex-ante volatility"
+Category: "Momentum and anomalies"
+Caveats: "[outdated][limitations] in-sample backtest; strategy performance after 2009 weaker (not assessed here); position sizing scales the magnitude; outdated: empirical sample ends Dec 2009; coordinator decision (MOT, fix2)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/mop-tsmom.pdf"
+Event definition: "TSMOM intercept vs asset pricing factors"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0153: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "58 liquid futures and forwards: equity index, currency, commodity, bond"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "Jan 1985 - Dec 2009 (main sample; data from 1965); 58 instruments"
+"Session / timezone": "monthly returns"
+Source: "Moskowitz, Ooi & Pedersen, Time Series Momentum, Journal of Financial Economics 104 (2012)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://pages.stern.nyu.edu/~lpederse/papers/TimeSeriesMomentum.pdf"
+Source type: "Peer-reviewed paper"
+Value: "about 1.58% per month or 4.75% per quarter"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381b48132f237f8c377c2"
+---
+
+# Time-series momentum alpha vs standard factors (Moskowitz, Ooi & Pedersen 2012)
+
+

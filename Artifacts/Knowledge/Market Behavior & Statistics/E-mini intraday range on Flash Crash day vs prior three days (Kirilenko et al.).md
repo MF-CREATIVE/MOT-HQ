@@ -1,0 +1,35 @@
+---
+title: "E-mini intraday range on Flash Crash day vs prior three days (Kirilenko et al.)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "CFTC / derivatives positioning"
+Calculation method: "CFTC account-level audit-trail data; trader classification by volume and inventory rules"
+Category: "Market structure"
+Caveats: "[limitations] single-event sample (May 3-6, 2010); ES-specific, do not transfer to SPX/SPY; later published J. Finance 2017"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cftc-sec-flash-crash.pdf"
+Event definition: "Log high-low range of E-mini price"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0136: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "CME E-mini S&P 500 futures (June 2010 contract)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Historical event"
+"Sample / period": "May 3-6, 2010; audit-trail transactions, all accounts trading the June 2010 E-mini"
+"Session / timezone": "CME regular session; times CT"
+Source: "Kirilenko, Kyle, Samadi & Tuzun, The Flash Crash: The Impact of High Frequency Trading on an Electronic Market (CFTC OCE-hosted version, rev. May 2014)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.cftc.gov/sites/default/files/idc/groups/public/@economicanalysis/documents/file/oce_flashcrash0314.pdf"
+Source type: "Peer-reviewed paper"
+Value: "9.82% vs 1.54% average (nearly 6.4 times)"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381c2a940c29bccc30de1"
+---
+
+# E-mini intraday range on Flash Crash day vs prior three days (Kirilenko et al.)
+
+

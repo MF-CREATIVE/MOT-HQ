@@ -1,0 +1,37 @@
+---
+title: "Share of US investors willing to take substantial investment risk, 2024 vs 2021 (FINRA Foundation NFCS)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "FINRA / retail and broker data"
+Calculation method: "Self-reported risk-attitude survey response; cross-wave descriptive comparison."
+Category: "Behavioral"
+Caveats: "Read on the publisher's news-release page rather than the full report. Self-reported risk attitudes. The same release says over one-third of investors (34%) feel they need to take big risks to reach their financial goals. Describes the past; never a prediction."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "FINRA Investor Education Foundation, 2024 NFCS Investor Survey; 2,861 respondents in 2024."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the official FINRA Foundation 2024 NFCS Investor Survey report (December 2025), highlights p. 1 and Investing Attitudes section. Overall willingness to take substantial investment risk declined from 12% in 2021 to 8% in 2024; under-35 subgroup declined from 24% to 15%. The same survey says 34% of investors feel they need to take big risks to reach their goals (62% among under-35s), a distinct question and denominator. 2024 sample N=2,861; age subgroup exact N not shown in the executive summary. Self-reported; not a measure of realized trading risk. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:53"
+Last touched by: "Architect"
+Market: "US retail investors with non-retirement investment accounts"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Self-reported share of surveyed US investors willing to take substantial investment risk: 8% in 2024 versus 12% in 2021; among investors under 35, 15% versus 24%."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "2024 NFCS compared with 2021 NFCS (2,861 respondents in 2024)"
+Source: "FINRA Foundation (2025), news release on the 2024 NFCS Investor Survey"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.finra.org/media-center/newsreleases/2025/new-finra-foundation-research-examines-shifting-investor-behaviors"
+Source type: "Website"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "The share of investors willing to take substantial risks in their investment portfolios declined to 8% in 2024 from 12% in 2021; among investors under 35 it dropped to 15% from 24%."
+Verification: "Verified at source"
+notion_id: "4080ab4c5723814b8da2c573370ba3c7"
+---
+
+# Share of US investors willing to take substantial investment risk, 2024 vs 2021 (FINRA Foundation NFCS)
+
+

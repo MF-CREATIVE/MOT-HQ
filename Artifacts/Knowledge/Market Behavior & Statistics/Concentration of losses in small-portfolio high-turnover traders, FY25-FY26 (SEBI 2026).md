@@ -1,0 +1,35 @@
+---
+title: "Concentration of losses in small-portfolio high-turnover traders, FY25-FY26 (SEBI 2026)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "SEBI computations from exchange and broker data"
+Category: "Behavioral"
+Caveats: "[limitations] India-specific"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/sebi-fo-fy25-fy26.pdf"
+Event definition: "Traders with portfolio < Rs 1 lakh and turnover > Rs 1 crore: share of traders vs losses"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0110: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Indian equity derivatives segment (EDS), NSE/BSE"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "FY25-FY26 (Apr 2024-Mar 2026); entire EDS trader population (106.30 lakh FY25; 87.71 lakh FY26) for participation; top-15-broker sample for individual P&L sections"
+"Session / timezone": "n/a (Indian fiscal years)"
+Source: "SEBI Department of Economic and Policy Analysis, Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26), Aug 2026"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf"
+Source type: "Official data"
+Value: "13% of traders; 52% of aggregate losses"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723818b97c6c1f028787ab3"
+---
+
+# Concentration of losses in small-portfolio high-turnover traders, FY25-FY26 (SEBI 2026)
+
+

@@ -1,0 +1,35 @@
+---
+title: "Individuals share of turnover by Indian derivatives product (SEBI 2026)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "SEBI computations from exchange and broker data"
+Category: "Market structure"
+Caveats: "[limitations] India-specific"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/sebi-fo-fy25-fy26.pdf"
+Event definition: "Individuals share of turnover by sub-segment"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0115: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Indian equity derivatives segment (EDS), NSE/BSE"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Market structure"
+"Sample / period": "Q4 FY26 (Jan-Mar 2026), latest quarter in study; entire EDS trader population (106.30 lakh FY25; 87.71 lakh FY26) for participation; top-15-broker sample for individual P&L sections"
+"Session / timezone": "n/a (Indian fiscal years)"
+Source: "SEBI Department of Economic and Policy Analysis, Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26), Aug 2026"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf"
+Source type: "Official data"
+Value: "Index Options 38%; Index Futures 30%; Stock Options 26%; Stock Futures 13%"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381b691fcf312cbf1c02e"
+---
+
+# Individuals share of turnover by Indian derivatives product (SEBI 2026)
+
+

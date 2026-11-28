@@ -1,0 +1,38 @@
+---
+title: "September: mean US market return and hit rate since 1926 (Ken French, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Author calculation; script work/derive_http://ff.py; total market return approximated as Mkt-RF + RF | DERIVED: mean and share>0 of September monthly returns"
+Category: "Seasonality"
+Caveats: "[author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/http://ff-factors-daily.zip"
+Event definition: "September effect"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:38"
+Market: "CRSP value-weighted US market (all NYSE/AMEX/NASDAQ firms) total return = Mkt-RF + RF; not SPX, not ES futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "101"
+"Outcome / denominator": "101 Septembers"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_ff.py"
+Reproduction status: "Pending"
+Research class: "Return anomaly"
+"Sample / period": "1926-07 to 2026-09; daily and monthly factor returns"
+"Session / timezone": "daily close-to-close (US/Eastern)"
+Source: "Kenneth R. French Data Library, Fama/French 3 Factors (daily and monthly), built from CRSP (file created from 202609 CRSP database)"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip"
+Source type: "Website"
+Value: "mean -0.77%; positive 50.5% of 101 Septembers"
+Verification: "Needs replication"
+notion_id: "4140ab4c572381319b24d69a6a02ed57"
+---
+
+# September: mean US market return and hit rate since 1926 (Ken French, derived)
+
+

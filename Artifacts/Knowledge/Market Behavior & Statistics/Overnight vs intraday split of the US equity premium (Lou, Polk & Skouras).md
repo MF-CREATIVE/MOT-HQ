@@ -1,0 +1,35 @@
+---
+title: "Overnight vs intraday split of the US equity premium (Lou, Polk & Skouras)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Category: "Intraday"
+Caveats: "The authors' paper reports CRSP value-weighted index monthly excess returns of 0.55% overnight (t=3.62) and 0.38% intraday (t=1.87), with sample period 1993–2013. The US equity market is open about 27% of the 24-hour day; the paper estimates roughly 40% of the premium accrues intraday. These are stock-index return averages, not ES/NQ futures returns or session high/low probabilities."
+Checked: "2026-10-28"
+Citation count: "0"
+"Dataset / raw data source": "CRSP value-weighted US stock-market index; authors' research data and portfolio-return construction."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "ES/NQ transfer prohibited: CRSP is a US stock-market index, not ES/NQ futures. This is a monthly return decomposition, not an intraday event probability."
+Last edited: "2026-10-30T08:03"
+Last touched by: "Research Lead"
+Market: "US stocks, CRSP value-weight index"
+Missing evidence: "Sample size N; Calculation method; Session/timezone; Timeframe; Event definition; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "1993–2013"
+Source: "Lou, Polk & Skouras (2019), “A Tug of War: Overnight Versus Intraday Expected Returns,” Journal of Financial Economics 134(1), 192–213"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://personal.lse.ac.uk/polk/research/TugOfWar.pdf"
+Source type: "Peer-reviewed paper"
+Use: "Context only"
+Use guidance: "Educational context"
+Value: "CRSP value-weight index: overnight excess return 0.55% a month (t=3.62) vs intraday 0.38% (t=1.87). The US market is open about 27% of the 24-hour day and earns roughly 40% of the premium."
+Verification: "Verified at source"
+notion_id: "4080ab4c5723819a8536fe77861bcb42"
+---
+
+# Overnight vs intraday split of the US equity premium (Lou, Polk & Skouras)
+
+

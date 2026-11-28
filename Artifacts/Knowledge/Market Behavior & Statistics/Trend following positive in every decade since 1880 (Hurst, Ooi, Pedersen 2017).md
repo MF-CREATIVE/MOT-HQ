@@ -1,0 +1,41 @@
+---
+title: "Trend following positive in every decade since 1880 (Hurst, Ooi, Pedersen 2017)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Backtest with simulated fees and transaction costs"
+Category: "Long-term"
+Caveats: "Simulated, not actual results; best in low-correlation environments; correlations rose late 2008 to mid-2014; cost estimates uncertain."
+Checked: "2026-11-17"
+Citation count: "1"
+Event definition: "1, 3 and 12-month time-series momentum across 67 markets"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Last edited: "2026-11-17T21:32"
+Last touched by: "MOT"
+Market: "67 markets: commodities, equity indexes, bonds, currencies"
+Missing evidence: "Sample size N; Session/timezone;"
+"Outcome / denominator": "Decade returns of the simulated strategy"
+Queue priority: "2"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "January 1880 to December 2016"
+Sample end: "2016-12-31"
+Sample start: "1880-01-01"
+Source: "Hurst, Ooi, Pedersen. A Century of Evidence on Trend-Following Investing. Journal of Portfolio Management 44(1), 2017"
+Source audit date: "2026-11-17"
+Source audit status: "Primary source matched"
+Source link: "https://fairmodel.econ.yale.edu/ec439/hurst.pdf"
+Source type: "Peer-reviewed paper"
+Timeframe: "Monthly rebalanced; decade aggregation"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Used in posts:
+  - "[[The Turtle Traders Can Trading Be Taught]]"
+Value: "Simulated trend strategy profitable in each decade; net of assumed 2/20 fees and costs"
+Verification: "Verified at source"
+notion_id: "41c0ab4c5723815bb667e0259f9ef781"
+---
+
+# Trend following positive in every decade since 1880 (Hurst, Ooi, Pedersen 2017)
+
+

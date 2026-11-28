@@ -1,0 +1,36 @@
+---
+title: "Pre-FOMC S&P 500 return drift, 1994–2011, and subsequent disappearance (Lucca–Moench; Kurov et al.)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Federal Reserve / rates and macro"
+Calculation method: "Original NY Fed staff report: average cumulative intraday S&P 500 return over scheduled FOMC meeting windows; 131 announcements. Later study extends sample through 2019 and compares meeting types and post-2015 periods."
+Category: "Intraday"
+Caveats: "This is a historical anomaly, not a current trade signal. The original 49 bp result must always be paired with the later disappearance finding. The 131 count applies to the original sample only."
+Citation count: "0"
+Conditional factors: "Original paper reports larger pre-FOMC returns when the Treasury yield-curve slope is low, implied equity volatility is high, and prior pre-FOMC returns have been high. Later paper reports disappearance after 2015."
+Event definition: "Cumulative excess return from 14:00 ET on the day before a scheduled FOMC announcement to 14:00 ET on announcement day, before the 14:15 ET decision release."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Primary-source cross-check completed 2026-10-30. The New York Fed's original Staff Report 512 (Lucca & Moench) confirms the pre-FOMC equity-return anomaly; the authors' published Kurov, Wolfe & Gilbert paper in Finance Research Letters 40 (May 2021, 101781) extends the sample through December 2019 and finds the drift essentially disappeared after 2015. The original 49 bp / 131-meeting result is historical and must never be presented without the later disappearance finding. The original NY Fed abstract states no similar effect in US Treasury securities and money-market futures. This is an S&P 500 equity anomaly with an ES extension in later research, not a current ES/NQ signal. Source match only; no independent reproduction."
+Last edited: "2026-11-08T04:16"
+Market: "S&P 500 index; E-mini S&P 500 futures used in later extensions"
+Missing evidence: "Session/timezone; Timeframe; Outcome/denominator;"
+"Observations (N)": "131"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "Original sample: Sep 1994–Mar 2011, 131 scheduled FOMC announcements. Later extension examined through Dec 2019 and reports disappearance after 2015."
+Source: "Lucca & Moench (2015), Journal of Finance 70(1), 329–371; Kurov, Wolfe & Gilbert (2021), “The Disappearing Pre-FOMC Announcement Drift,” Finance Research Letters 40, 101781"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.newyorkfed.org/research/staff_reports/sr512.html"
+Source type: "Peer-reviewed paper"
+Use: "Context only"
+Use guidance: "Trade research"
+Value: "The original study found an average +49 bp excess return in the 24 hours before scheduled FOMC announcements across 131 meetings (Sep 1994–Mar 2011). Later research found the effect essentially disappeared after 2015."
+Verification: "Verified at source"
+notion_id: "4090ab4c572381638932cf39acab92ab"
+---
+
+# Pre-FOMC S&P 500 return drift, 1994–2011, and subsequent disappearance (Lucca–Moench; Kurov et al.)
+
+[2026-11-08 DATA-BOT additive note; original properties unchanged] Opened Kurov, Wolfe & Gilbert (2021, Finance Research Letters 40, 101781; PMC7525326) on 2026-11-08. Instrument: their returns use E-mini S&P 500 futures from 10 Sep 1997 (S&P 500 futures before), not SPX cash, so this disappearance evidence is futures-based while Lucca-Moench's 49 bp is SPX-based. Table 1: LM period (Sep 1994-Mar 2011) pre-FOMC mean log return 0.492% (SE 0.107, N=131) vs 0.009% on non-FOMC days; post-LM (Apr 2011-Dec 2019) 0.047% (SE 0.060, N=70) vs 0.038% on non-FOMC days. Table 2: meetings with press conferences averaged 0.445% (SE 0.133, N=20) in Apr 2011-Dec 2015 but 0.092% (SE 0.069, N=20) in Jan 2016-Dec 2019; the authors reject equal central tendency between halves (Wilcoxon, 1% level) and cannot reject equality between 2016-2019 press-conference pre-FOMC returns and non-announcement days. Limitations: small N (20 per half); the paper's text and table caption describe the Table 2 window differently (open of prior day vs 24 hours ending 15 minutes before announcement); authors' reduced-uncertainty explanation is a hypothesis. Historical association only; not a current ES/NQ signal. Also: the existing Handoff phrase 'the authors' published Kurov, Wolfe & Gilbert paper' should be read as a separate paper by different authors (wording only; no change made).

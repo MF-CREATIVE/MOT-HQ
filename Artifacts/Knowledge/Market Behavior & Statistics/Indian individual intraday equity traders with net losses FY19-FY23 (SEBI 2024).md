@@ -1,0 +1,35 @@
+---
+title: "Indian individual intraday equity traders with net losses FY19-FY23 (SEBI 2024)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "Annual net P&L per individual after trading costs (brokerage, fees, stamp duty, STT, GST)"
+Category: "Behavioral"
+Caveats: "[limitations] India-specific; cash equities intraday only"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/sebi-intraday-cash-2024.pdf"
+Event definition: "Share of individual intraday cash-segment traders with annual net loss"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0117: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Indian equity cash segment (listed shares and ETFs), individual intraday traders"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "FY19, FY22, FY23; individual clients of top 10 brokers (~86% of individuals count in NSE cash segment, FY23); 68.9 lakh traders FY23"
+"Session / timezone": "intraday (positions squared off same day), IST"
+Source: "SEBI Department of Economic and Policy Analysis, Analysis of Intraday trading by Individuals in Equity Cash Segment, July 2024"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2024/1721818140715.pdf"
+Source type: "Official data"
+Value: "71% FY23; 69% FY22; 65% FY19"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381c9b192da9df29da06b"
+---
+
+# Indian individual intraday equity traders with net losses FY19-FY23 (SEBI 2024)
+
+

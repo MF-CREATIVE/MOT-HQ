@@ -1,0 +1,36 @@
+---
+title: "Put-call parity for European options without dividends (Fortune 1996, Federal Reserve Bank of Boston)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Not applicable"
+Calculation method: "No-arbitrage identity, not a computed estimate. A European call bought and a put sold (same strike K and expiry T, no dividends) pay S_T - K at expiry, the same as owning the stock and borrowing the present value of K. So C - P = S - K*e^(-rT). Fortune (1996) gives C + X*e^(-r(T-t)) = P + e^(-q(T-t))*S; this row is the q = 0 case."
+Category: "Other"
+Caveats: "[verified at source (Boston Fed NEER 1996, printed p.20 / PDF p.4)][limitations] derived-math; exact arithmetic, no empirical claim; European options; dividends adjust S; Source gives C + Xe^{-r(T-t)} = P + e^{-q(T-t)}S (continuous dividend q); the row is the q = 0 case."
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "n/a (formula)"
+Event definition: "No-arbitrage relation between European call and put prices"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Reproduced; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:42"
+Market: "n/a (mathematics)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_math.py"
+Reproduction status: "Reproduced"
+Research class: "General market fact"
+"Sample / period": "n/a; n/a"
+"Session / timezone": "n/a"
+Source: "Peter Fortune, \"Anomalies in Option Pricing: The Black-Scholes Model Revisited,\" New England Economic Review, Federal Reserve Bank of Boston, March/April 1996"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.bostonfed.org/-/media/Documents/neer/neer296b.pdf"
+Source type: "Official data"
+Value: "C - P = S - K*exp(-rT) (European, no dividends)"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723812a9494f5bb0a61c99c"
+---
+
+# Put-call parity for European options without dividends (Fortune 1996, Federal Reserve Bank of Boston)
+
+

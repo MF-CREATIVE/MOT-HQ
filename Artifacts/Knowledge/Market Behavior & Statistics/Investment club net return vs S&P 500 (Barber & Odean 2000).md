@@ -1,0 +1,35 @@
+---
+title: "Investment club net return vs S&P 500 (Barber & Odean 2000)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Monthly portfolio returns from positions, net of commissions, spread and impact"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] outdated (1990s commission levels); single broker"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/barber-odean-faj2000.pdf"
+Event definition: "Average annual net return of clubs vs S&P 500"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0143: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US common stocks held by investment clubs"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "Feb 1991 - Jan 1997; 166 investment clubs at a large US discount broker"
+"Session / timezone": "n/a"
+Source: "Barber & Odean, Too Many Cooks Spoil the Profits: Investment Club Performance, Financial Analysts Journal (Jan/Feb 2000)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/FAJ%20JF00%20Barber%20and%20Odean.pdf"
+Source type: "Peer-reviewed paper"
+Value: "14.1 percent vs 18 percent"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381e2b5aad750ec6a99a2"
+---
+
+# Investment club net return vs S&P 500 (Barber & Odean 2000)
+
+

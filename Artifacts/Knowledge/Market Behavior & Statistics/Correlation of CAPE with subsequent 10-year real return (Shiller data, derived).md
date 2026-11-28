@@ -1,0 +1,38 @@
+---
+title: "Correlation of CAPE with subsequent 10-year real return (Shiller data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Author calculation; script work/derive_http://shiller.py | DERIVED: corr(CAPE, fwd10)"
+Category: "Long-term"
+Caveats: "[outdated][author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; data vintage ends 2024-09; overlapping observations inflate apparent precision; outdated: latest available Shiller file (ie_data.xls, fetched Nov 10, 2026) ends 2024-09"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/shiller-ie.xls"
+Event definition: "Pearson correlation of CAPE and forward 10-year annualized real return"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:39"
+Market: "S&P Composite (Cowles/S&P) monthly average prices, CPI-deflated; not ES futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "1605"
+"Outcome / denominator": "1605 months"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_shiller.py"
+Reproduction status: "Pending"
+Research class: "Conditional behavior"
+"Sample / period": "1871-01 to 2024-09; monthly"
+"Session / timezone": "monthly averages"
+Source: "Robert J. Shiller, Stock Market Data (ie_data.xls), Irrational Exuberance data"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/ie_data.xls"
+Source type: "Website"
+Value: "-0.510"
+Verification: "Needs replication"
+notion_id: "4140ab4c5723819c879edfa63051d43e"
+---
+
+# Correlation of CAPE with subsequent 10-year real return (Shiller data, derived)
+
+

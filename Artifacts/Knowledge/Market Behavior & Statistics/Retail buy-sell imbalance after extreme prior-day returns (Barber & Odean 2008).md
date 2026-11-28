@@ -1,0 +1,35 @@
+---
+title: "Retail buy-sell imbalance after extreme prior-day returns (Barber & Odean 2008)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Buy-sell imbalance sorted by prior-day abnormal volume and return deciles/vingtiles"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] outdated (1990s); single broker"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/barber-odean-glitters.pdf"
+Event definition: "Retail buy-sell imbalance by number of trades, by prior-day return rank"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0147: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US common stocks, individual investors at a large discount broker"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "Jan 1991 - Nov 1996 (large discount broker); discount-broker household trades (over 3 million trades in all securities)"
+"Session / timezone": "daily"
+Source: "Barber & Odean, All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors, Review of Financial Studies 21(2), 2008"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/AllThatGlitters_RFS_2008.pdf"
+Source type: "Peer-reviewed paper"
+Value: "29.4% (worst-return vingtile); 1.8% (eighth decile); 24% (best vingtile)"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723817cba31ed3646ed4742"
+---
+
+# Retail buy-sell imbalance after extreme prior-day returns (Barber & Odean 2008)
+
+

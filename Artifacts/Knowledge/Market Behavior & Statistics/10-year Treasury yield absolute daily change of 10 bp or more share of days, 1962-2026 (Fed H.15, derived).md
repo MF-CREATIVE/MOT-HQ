@@ -1,0 +1,38 @@
+---
+title: "10-year Treasury yield absolute daily change of 10 bp or more: share of days, 1962-2026 (Fed H.15, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Federal Reserve / rates and macro"
+Calculation method: "Author calculation from Fed H.15 official CSV with pandas; script work/derive_http://h15.py | DERIVED: count(|100*(y_t-y_t-1)| >= 10)/count"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] changes across ND/holiday gaps span more than one calendar day"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/fed-h15-treasury-cmt.txt"
+Event definition: "Frequency of |1-day 10y change| >= 10 bp"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:39"
+Market: "US Treasury constant-maturity yields (3m, 2y, 10y), investment basis; not Treasury futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "16197"
+"Outcome / denominator": "16197 changes"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_h15.py"
+Reproduction status: "Pending"
+Research class: "Probability / frequency"
+"Sample / period": "1962-01-02 to 2026-11-06; Fed H.15 daily observations; ND (no data) days dropped"
+"Session / timezone": "daily, business days"
+Source: "Federal Reserve Board, H.15 Selected Interest Rates, Treasury constant maturities (Data Download Program CSV)"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package"
+Source type: "Official data"
+Value: "10.48% (1697 of 16197 changes)"
+Verification: "Needs replication"
+notion_id: "4140ab4c572381ac8c0adf14b16a7915"
+---
+
+# 10-year Treasury yield absolute daily change of 10 bp or more: share of days, 1962-2026 (Fed H.15, derived)
+
+

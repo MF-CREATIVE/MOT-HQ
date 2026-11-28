@@ -1,0 +1,35 @@
+---
+title: "Loss-makers among intraday traders under 30, FY23 (SEBI 2024)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "as per SEBI intraday study"
+Category: "Behavioral"
+Caveats: "[limitations] India-specific"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/sebi-intraday-cash-pr-2024.pdf"
+Event definition: "Loss-maker share for traders aged under 30"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0121: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Indian equity cash segment intraday individual traders"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "FY19-FY23; top-10-broker sample (~86% of individuals count FY23)"
+"Session / timezone": "intraday IST"
+Source: "SEBI Press Release PR No.13/2024 (July 24, 2024): SEBI study finds that 7 out of 10 individual intraday traders in equity cash segment make losses"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2024/1721818619980.pdf"
+Source type: "Official data"
+Value: "76%"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381d89c98eb5989cb7526"
+---
+
+# Loss-makers among intraday traders under 30, FY23 (SEBI 2024)
+
+

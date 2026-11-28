@@ -1,0 +1,35 @@
+---
+title: "E-Mini buy-side liquidity decline by 2:30 p.m., May 6 2010 (CFTC/SEC)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "CFTC / derivatives positioning"
+Calculation method: "Regulator reconstruction from CME and equity exchange order-book and trade data"
+Category: "Volume and liquidity"
+Caveats: "[limitations] single historical event; 2010 market structure (pre-LULD, pre-stub-quote ban)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cftc-sec-flash-joint.pdf"
+Event definition: "Buy-side liquidity in E-Mini, early morning vs mid-afternoon"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0061: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "CME June 2010 E-Mini S&P 500 futures and SPY (as stated per row)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Volume / liquidity"
+"Sample / period": "May 6, 2010; single event day"
+"Session / timezone": "US Eastern Time, May 6, 2010 afternoon"
+Source: "CFTC & SEC staff, Findings Regarding the Market Events of May 6, 2010 (Sept 30, 2010), hosted at http://cftc.gov"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/staff-findings050610.pdf"
+Source type: "Official data"
+Value: "nearly $6 billion to $2.65 billion (55% decline)"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381619163c1658db3b280"
+---
+
+# E-Mini buy-side liquidity decline by 2:30 p.m., May 6 2010 (CFTC/SEC)
+
+

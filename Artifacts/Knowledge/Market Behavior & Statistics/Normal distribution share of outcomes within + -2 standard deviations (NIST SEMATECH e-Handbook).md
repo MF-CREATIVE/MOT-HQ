@@ -1,0 +1,36 @@
+---
+title: "Normal distribution: share of outcomes within +/-2 standard deviations (NIST/SEMATECH e-Handbook)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Not applicable"
+Calculation method: "Standard normal distribution: P(|Z| < 2) = 2*Phi(2) - 1 = erf(2/sqrt(2)) = 0.9544997361, shown as 95.45% (rounded to 2 decimals). Any normal-CDF table or spreadsheet NORM.S.DIST reproduces it."
+Category: "Other"
+Caveats: "[verified at source: NIST e-Handbook 6.5.1 (fetched 2026-11-10 16:01 ET)][limitations] derived-math; exact arithmetic, no empirical claim"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "n/a (formula)"
+Event definition: "Share of a normal distribution within +/-2 sigma"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Reproduced; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:41"
+Market: "n/a (mathematics)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_math.py"
+Reproduction status: "Reproduced"
+Research class: "General market fact"
+"Sample / period": "n/a; n/a"
+"Session / timezone": "n/a"
+Source: "NIST/SEMATECH e-Handbook of Statistical Methods, section 6.5.1 \"What do we mean by Normal data?\""
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://itl.nist.gov/div898/handbook/pmc/section5/pmc51.htm"
+Source type: "Official data"
+Value: "95.45%"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381ce9fadcff4d5975783"
+---
+
+# Normal distribution: share of outcomes within +/-2 standard deviations (NIST/SEMATECH e-Handbook)
+
+

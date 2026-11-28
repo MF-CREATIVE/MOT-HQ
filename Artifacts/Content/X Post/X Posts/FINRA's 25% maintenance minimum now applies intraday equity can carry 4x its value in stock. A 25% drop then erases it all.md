@@ -1,0 +1,20 @@
+---
+title: "FINRA's 25% maintenance minimum now applies intraday: equity can carry 4x its value in stock. A 25% drop then erases it all."
+type: "X Posts"
+notion_id: "4170ab4c57238154ab94fca853c74bc8"
+---
+
+# FINRA's 25% maintenance minimum now applies intraday: equity can carry 4x its value in stock. A 25% drop then erases it all.
+
+https://mindoverticks.com/posts/pdt-rule-intraday-margin/
+
+Affiliate: No
+Cycle: 2026-11-13-B #2
+Format: Insight post
+Handoff note: BLOG-SHARE | Claude scheduled task (MOT 8:10am blog share on X) | 2026-11-13 10:40 AM ET (task fired 10:20 AM ET, scheduled 8:10) | slug pdt-rule-intraday-margin | cycle 2026-11-13-B: #1=2 (batch run), remaining order drawn at random this run #2=4, #3=5, #4=1 | REJECTED 2026-11-13 ~10:55 AM ET, never scheduled or published: no clean PASS from both reviewers within the 2-round limit (r2: fact-check REVISE, editing REVISE). Unpublished, so it does not count; 2026-11-13-B #2 (Style 4) stays pending. Article not shared on X; MOT decides rework later or kill (Content, Ship rule).
+Last edited: November 13, 2026 10:29 AM
+Link placement: In post
+Notes: LIVE CHECKS (2026-11-13 ~10:25 AM ET): page 200 (Browser Rendering meta.status 200; WebFetch OK); title 'Life After the PDT Rule: Day Trading a Small Account'; canonical https://mindoverticks.com/posts/pdt-rule-intraday-margin/; og:image https://mindoverticks.com/img/covers/pdt-rule-intraday-margin-2026-v2.webp?v=d5d2cf51 (article-specific; 200, image/webp 1200x630 via Browser Rendering; KV assets/img/covers/pdt-rule-intraday-margin-2026-v2.webp 26,442 bytes WEBP 1200x630); twitter:card summary_large_image; twitter:image same cover. DUPLICATE CHECK: no X Posts row or Buffer post (scheduled/sending/sent/draft/error) with this URL or slug. SOURCES (accessed 2026-11-13): article https://mindoverticks.com/posts/pdt-rule-intraday-margin/ (25% maintenance floor applied intraday; $5,000 carries $20,000 intraday at 25%; house 30-40%; phase-in to 2027-10-20); FINRA RN 26-10 https://www.finra.org/rules-guidance/notices/26-10 (effective June 4, 2026; replaces day-trading/PDT rules incl. $25,000 minimum; supplements maintenance requirements; phase-in 18 months to Oct 20, 2027); http://Investor.gov margin bulletin https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-understanding-margin-accounts (FINRA maintenance at least 25%; many firms 30-40%; Reg T 50%; $2,000 minimum); reviewers also opened FR 2026-04-17 SEC order and FINRA Rule 4210 interps. DRAFTS AND REVIEWS (two independent fresh AI agents; no human review): r1 text 'At FINRA's 25% intraday margin minimum, $5,000 of equity can carry $20,000 of stock during the day. Many firms require more. <URL>' lint {pass:true,length:149,limit:150}. Fact-check r1 PASS (F1 low: no separate 'intraday' rate; F2 medium: phase-in omitted, judged not material). Editing r1 REVISE: wrong term; $5,000/$20,000 are the article's labeled hypothetical (Style 4: no hypothetical numbers as facts); B5 high: leverage size with no loss mechanic; A8/D5 medium. r2 text 'FINRA's 25% maintenance minimum now applies intraday: equity can carry 4x its value in stock. A 25% drop then erases it all. <URL>' lint {pass:true,length:149,limit:150,fail:[],warn:[]}. Fact-check r2 REVISE: F1 high (B5/B6) 4x reads as universal without the house-requirement hedge; F2 medium 'now applies' overstates while firms may phase in to 2027-10-20. Editing r2 REVISE: check 1 FAIL ('now applies' overstates given phase-in); checks 2-5 PASS; tier 1. Reviewers proposed conflicting r3 fixes ('is moving intraday ... at most 4x' vs 'intraday floor ... Many firms require more'); a third round is not allowed. CHECKS (final r2): 1 Accurate FAIL | 2 One style PASS | 3 Honest hook PASS | 4 Teaches PASS | 5 Lint PASS. Math recomputed in code: 5000/0.25=20000; 1/0.25=4; 20000*0.75-15000=0.
+Source post: Life After the PDT Rule: Day Trading a Small Account (../../Blog%20Post/Posts/Life%20After%20the%20PDT%20Rule%20Day%20Trading%20a%20Small%20Accoun%204120ab4c572381d4937bcb4d6a21b134.md)
+Status: Rejected
+Style: 4

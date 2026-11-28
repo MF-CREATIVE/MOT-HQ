@@ -1,0 +1,38 @@
+---
+title: "Average VIX close by calendar month since 1990 (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation from Cboe official CSV with pandas; script work/derive_http://vix.py | DERIVED: mean CLOSE grouped by calendar month"
+Category: "Seasonality"
+Caveats: "[author-calculated][limitations] dominated by crisis episodes (Oct 2008, Mar 2020); descriptive only"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-vix-history.txt"
+Event definition: "Seasonality of VIX level"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:37"
+Market: "Cboe Volatility Index (VIX), spot index; not VIX futures or options"
+Missing evidence: "Timeframe;"
+"Observations (N)": "9312"
+"Outcome / denominator": "9312 days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_vix.py"
+Reproduction status: "Pending"
+Research class: "Conditional behavior"
+"Sample / period": "1990-01-02 to 2026-11-09; 9312 daily observations"
+"Session / timezone": "daily close as published by Cboe (US/Central exchange time)"
+Source: "Cboe VIX Index daily history (VIX_History.csv), official Cboe dataset"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+Source type: "Official data"
+Value: "1:19.13; 2:19.56; 3:20.50; 4:19.31; 5:18.48; 6:18.34; 7:17.74; 8:18.99; 9:20.15; 10:21.52; 11:20.14; 12:19.17"
+Verification: "Needs replication"
+notion_id: "4140ab4c572381778f4ac59aa224077e"
+---
+
+# Average VIX close by calendar month since 1990 (Cboe data, derived)
+
+

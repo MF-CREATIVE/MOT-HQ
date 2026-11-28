@@ -1,0 +1,38 @@
+---
+title: "VIX close above 40, then lower 21 trading days later: share of cases, 1990-2026 (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation from Cboe official CSV with pandas; script work/derive_http://vix.py | DERIVED: among days with CLOSE>40: count(CLOSE_t+21 < CLOSE_t)/count"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] overlapping observations (clustered); not independent"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-vix-history.txt"
+Event definition: "Conditional probability VIX close is lower 21 trading days after a close > 40"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:37"
+Market: "Cboe Volatility Index (VIX), spot index; not VIX futures or options"
+Missing evidence: "Timeframe;"
+"Observations (N)": "207"
+"Outcome / denominator": "207 days with CLOSE>40"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_vix.py"
+Reproduction status: "Pending"
+Research class: "Conditional behavior"
+"Sample / period": "1990-01-02 to 2026-11-09; 9312 daily observations"
+"Session / timezone": "daily close as published by Cboe (US/Central exchange time)"
+Source: "Cboe VIX Index daily history (VIX_History.csv), official Cboe dataset"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+Source type: "Official data"
+Value: "81.16% (168 of 207 days)"
+Verification: "Needs replication"
+notion_id: "4140ab4c572381168a84c27819313022"
+---
+
+# VIX close above 40, then lower 21 trading days later: share of cases, 1990-2026 (Cboe data, derived)
+
+

@@ -1,0 +1,35 @@
+---
+title: "Cboe US equities on-exchange ADV, August 2026"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Category: "Volume and liquidity"
+Caveats: "Read on a wire-copy page of Cboe's release, not on http://ir.cboe.com. Single month; re-check before publishing."
+Checked: "2026-10-29"
+Citation count: "0"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Independent source check 2026-10-30: Cboe's official August 2026 monthly volume release opened and matched the stored August 2026 figures. The report's table distinguishes options contracts, futures contracts, and matched equity shares; preserve those units. Its footnote states digital futures products entered Cboe Futures Exchange in Q2 2025, so earlier futures comparisons exclude them. This verifies the reported release, not an independent calculation from raw trades. Source: https://ir.cboe.com/news/news-details/2026/Cboe-Global-Markets-Reports-Trading-Volume-for-August-2026/default.aspx"
+Last edited: "2026-10-30T06:43"
+Last touched by: "Architect"
+Market: "Cboe US equities exchanges (on-exchange matched shares)"
+Missing evidence: "Sample size N; Calculation method; Session/timezone; Timeframe; Event definition; Outcome/denominator;"
+Owner: "Fact-Checker"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Volume / liquidity"
+"Sample / period": "August 2026 (single month) and January to August 2026"
+Source: "Cboe Global Markets Reports Trading Volume for August 2026 (wire copy)"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://finviz.com/news/388925/cboe-global-markets-reports-trading-volume-for-august-2026"
+Source type: "Website"
+Use: "Context only"
+Use guidance: "Market context"
+Value: "1,481 million matched shares a day, down 10.0% from 1,646 million in August 2025 and down 5.6% from 1,569 million in July 2026; year-to-date ADV 1,825 million, up 3.3% from 1,767 million."
+Verification: "Seen in secondary source"
+notion_id: "4080ab4c572381fbb069c7373a2f5853"
+---
+
+# Cboe US equities on-exchange ADV, August 2026
+
+

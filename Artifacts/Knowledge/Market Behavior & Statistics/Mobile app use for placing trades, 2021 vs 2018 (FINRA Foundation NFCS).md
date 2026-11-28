@@ -1,0 +1,35 @@
+---
+title: "Mobile app use for placing trades, 2021 vs 2018 (FINRA Foundation NFCS)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "FINRA / retail and broker data"
+Calculation method: "Online survey, self-reported"
+Category: "Market structure"
+Caveats: "[outdated][limitations] outdated: 2024 NFCS supersedes some figures (existing MBS rows 175/178/180/183/185); self-reported survey"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/finra-nfcs-investors-2021.pdf"
+Event definition: "Trade placement method"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0083: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US adults with non-retirement investment accounts (survey)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "General market fact"
+"Sample / period": "2021 survey (fielded mid-2021 to early 2022); 2021 NFCS Investor Survey respondents (see report for N)"
+"Session / timezone": "n/a"
+Source: "FINRA Investor Education Foundation, Investors in the United States: The Changing Landscape (2021 NFCS Investor Survey, published Dec 2022)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.finrafoundation.org/sites/finrafoundation/files/NFCS-Investor-Report-Changing-Landscape.pdf"
+Source type: "Official data"
+Value: "44 percent (2021) vs 30 percent (2018); online website 62 percent"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723812abb9ccf4c745dfe11"
+---
+
+# Mobile app use for placing trades, 2021 vs 2018 (FINRA Foundation NFCS)
+
+

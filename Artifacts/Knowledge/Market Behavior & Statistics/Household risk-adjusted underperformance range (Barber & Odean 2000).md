@@ -1,0 +1,35 @@
+---
+title: "Household risk-adjusted underperformance range (Barber & Odean 2000)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Monthly position statements; gross and net (spread+commission) returns vs CRSP value-weighted index"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] outdated (1990s commissions); single broker sample"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/barber-odean-2000.pdf"
+Event definition: "Own-benchmark and Fama-French intercept underperformance of average household"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0007: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:46"
+Market: "US common stocks held by households at a large US discount broker"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "1991-1996; 66,465 households (78,000 sampled)"
+"Session / timezone": "n/a (monthly position statements)"
+Source: "Barber & Odean (2000), Trading Is Hazardous to Your Wealth, Journal of Finance 55(2), 773-806"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf"
+Source type: "Peer-reviewed paper"
+Value: "15 to 31 basis points per month (1.8 percent to 3.7 percent per year)"
+Verification: "Verified at source"
+notion_id: "4140ab4c57238143a5aecda77a2a84c5"
+---
+
+# Household risk-adjusted underperformance range (Barber & Odean 2000)
+
+

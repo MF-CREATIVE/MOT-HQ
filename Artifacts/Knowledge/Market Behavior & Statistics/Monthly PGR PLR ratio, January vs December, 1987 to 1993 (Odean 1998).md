@@ -1,0 +1,37 @@
+---
+title: "Monthly PGR/PLR ratio, January vs December, 1987 to 1993 (Odean 1998)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "PGR = realized gains / (realized gains + paper gains); PLR = realized losses / (realized losses + paper losses). Monthly PGR/PLR ratios aggregate observations over the 1987–1993 sample."
+Category: "Seasonality"
+Caveats: "Two months of a monthly series from one discount brokerage's accounts. The December drop sits alongside tax-motivated loss selling, which the source discusses; the figure does not separate motives. Describes the past; never a prediction."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "Odean (1998), Journal of Finance 53(5), brokerage transaction and position records from a nationwide discount broker; author-hosted paper PDF."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the original Journal of Finance paper, “Are Investors Reluctant to Realize Their Losses?” 53(5), October 1998, pp. 1775–1798. Figure 2 text confirms the monthly PGR/PLR ratio declines from 2.1 in January to 0.85 in December. The ratio is aggregated across all accounts and all sample years; it is not a per-investor probability or a month-of-year forecast for current markets. Sample: 10,000 randomly selected accounts active in 1987; transaction records Jan 1987–Dec 1993. Tax-loss selling near year-end is a proposed interpretation, not a causal identification. Accounts closed during the period were not replaced; potential survivorship bias. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:55"
+Last touched by: "Architect"
+Market: "US stocks (NYSE, AMEX and Nasdaq), 10,000 randomly selected accounts at a nationwide discount brokerage house"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Monthly ratio of aggregate Proportion of Gains Realized (PGR) to Proportion of Losses Realized (PLR), aggregated across 10,000 brokerage accounts and the 1987–1993 sample."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "January 1987 through December 1993"
+Source: "Odean (1998), Journal of Finance"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/papers/disposition/disposit.pdf"
+Source type: "Peer-reviewed paper"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "The monthly ratio of the proportion of gains realized to the proportion of losses realized declines from 2.1 in January to 0.85 in December."
+Verification: "Verified at source"
+notion_id: "4080ab4c57238187a89ddc8b664498ea"
+---
+
+# Monthly PGR/PLR ratio, January vs December, 1987 to 1993 (Odean 1998)
+
+

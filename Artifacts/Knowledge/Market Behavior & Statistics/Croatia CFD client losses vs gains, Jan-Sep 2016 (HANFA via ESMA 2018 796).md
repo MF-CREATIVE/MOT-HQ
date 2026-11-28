@@ -1,0 +1,35 @@
+---
+title: "Croatia CFD client losses vs gains, Jan-Sep 2016 (HANFA via ESMA 2018/796)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "National competent authority (NCA) study as summarized by ESMA; realized+unrealized P&L per client/account over stated period"
+Category: "Behavioral"
+Caveats: "[webfetch-excerpt][limitations] single firm; small sample"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/esma-cfd-decision-2018-796.excerpt.txt"
+Event definition: "Total client losses vs total client gains at one firm"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0041: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:48"
+Market: "Retail CFD client accounts (incl. rolling spot forex, spread bets) at providers in the named EU member state"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "Jan-Sep 2016; 267 retail clients, one firm"
+"Session / timezone": "n/a"
+Source: "ESMA Decision (EU) 2018/796 of 22 May 2018 restricting CFDs, OJ L 136, 1.6.2018 (recitals citing national competent authority studies)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018X0601(02)"
+Source type: "Official data"
+Value: "losses approximately EUR 1 017 900 vs gains approximately EUR 420 000"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381c086c1c0403d54bbfe"
+---
+
+# Croatia CFD client losses vs gains, Jan-Sep 2016 (HANFA via ESMA 2018/796)
+
+

@@ -1,0 +1,35 @@
+---
+title: "Spain retail CFD clients losing money, 2015-2016 (CNMV via ESMA 2018/796)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "National competent authority (NCA) study as summarized by ESMA; realized+unrealized P&L per client/account over stated period"
+Category: "Behavioral"
+Caveats: "[webfetch-excerpt][limitations] regulator summary of NCA studies; pre-2018 leverage regime (before ESMA limits); excerpt captured via WebFetch (EUR-Lex WAF blocked curl)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/esma-cfd-decision-2018-796.excerpt.txt"
+Event definition: "Share of retail CFD clients losing money and average loss"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:36"
+Market: "Retail CFD client accounts (incl. rolling spot forex, spread bets) at providers in the named EU member state"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "21 months, early 2015-late 2016"
+"Session / timezone": "n/a"
+Source: "ESMA Decision (EU) 2018/796 of 22 May 2018 restricting CFDs, OJ L 136, 1.6.2018 (recitals citing national competent authority studies)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018X0601(02)"
+Source type: "Official data"
+Value: "approximately 82 %; average loss EUR 4 700"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381e2aa29d2108257950b"
+---
+
+# Spain retail CFD clients losing money, 2015-2016 (CNMV via ESMA 2018/796)
+
+

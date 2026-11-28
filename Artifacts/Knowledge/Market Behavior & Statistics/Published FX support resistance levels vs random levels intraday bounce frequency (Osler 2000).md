@@ -1,0 +1,43 @@
+---
+title: "Published FX support/resistance levels vs random levels: intraday bounce frequency (Osler 2000)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Federal Reserve / rates and macro"
+Calculation method: "Bootstrap comparison of bounce frequency at published vs random levels per firm and month; binomial test on months outperforming. Significant at 5% for all but three of 16 firm-currency pairs."
+Category: "Intraday"
+Caveats: "FX published levels, not volume profiles or equities; descriptive frequency, not net tradable expectancy; firms' strength ratings not meaningful."
+Checked: "2026-11-17"
+Citation count: "1"
+Event definition: "Hit: bid (ask) falls (rises) to within 0.01% of a published support (resistance) level. Bounce: bid above support (ask below resistance) 15 minutes after the hit."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Created by daily blog run 2026-11-17 for Volume Profile post; primary source opened by writer and independently checked by the run's fact-check agent."
+Last edited: "2026-11-17T00:36"
+Last touched by: "MOT"
+Market: "Spot FX: USD/DEM, USD/JPY, USD/GBP"
+Missing evidence: "Sample size N;"
+"Outcome / denominator": "Share of hits followed by a bounce; denominator = hits at published levels vs hits at randomly generated levels (10,000 artificial sets per day)"
+Queue priority: "2"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "Six firms' daily published levels, January 1996 to March 1998"
+Sample end: "1998-03-31"
+Sample start: "1996-01-01"
+"Session / timezone": "9 a.m. to 4 p.m. New York time, minute data"
+Source: "Osler, C. Support for Resistance: Technical Analysis and Intraday Exchange Rates. FRBNY Economic Policy Review 6(2), 2000 (Table 8)"
+Source audit date: "2026-11-17"
+Source audit status: "Primary source matched"
+Source link: "https://www.newyorkfed.org/medialibrary/media/research/epr/00v06n2/0007osle.html"
+Source type: "Peer-reviewed paper"
+Timeframe: "Intraday, 15-minute outcome window"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Used in posts:
+  - "[[Volume Profile Where the Market Agreed on Price]]"
+Value: "Published levels 60.8%; random levels 56.2% (average bounce frequency)"
+Verification: "Verified at source"
+notion_id: "41b0ab4c5723811fbfd7c519f23c62be"
+---
+
+# Published FX support/resistance levels vs random levels: intraday bounce frequency (Osler 2000)
+
+

@@ -1,0 +1,38 @@
+---
+title: "Correlation of daily SKEW and VIX levels (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation with pandas; script work/derive_http://cboe2.py | DERIVED: corr(SKEW_t, VIX_close_t) on common dates"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] level correlation of non-stationary series; descriptive only"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-skew-history.txt"
+Event definition: "Pearson correlation of daily levels, SKEW vs VIX"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:39"
+Market: "Cboe SKEW Index (S&P 500 OTM option-implied tail risk)"
+Missing evidence: "Timeframe;"
+"Observations (N)": "9262"
+"Outcome / denominator": "9262 common days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_cboe2.py"
+Reproduction status: "Pending"
+Research class: "Conditional behavior"
+"Sample / period": "1990-01-02 to 2026-11-09; Cboe official daily history CSV"
+"Session / timezone": "daily close as published by Cboe"
+Source: "Cboe SKEW Index daily history (SKEW_History.csv), official Cboe dataset"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/SKEW_History.csv"
+Source type: "Official data"
+Value: "-0.17"
+Verification: "Needs replication"
+notion_id: "4140ab4c5723819c8e42c3f224abe78d"
+---
+
+# Correlation of daily SKEW and VIX levels (Cboe data, derived)
+
+

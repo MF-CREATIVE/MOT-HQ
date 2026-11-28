@@ -1,0 +1,37 @@
+---
+title: "Day-trader return persistence, top 500 vs bottom-ranked (Barber et al. 2014)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Sort traders by day-trading returns in year y and measure year y+1 returns, reporting gross and net abnormal returns per day after transaction costs."
+Category: "Behavioral"
+Caveats: "Top 500 is a tiny, selected group. bps per day on the day-trading portfolio. Taiwan only. Describes the past; never a prediction."
+Checked: "2026-10-28"
+Citation count: "0"
+"Dataset / raw data source": "Complete Taiwan Stock Exchange transaction data for individual day traders, 1992–2006; author-hosted final paper and Journal of Financial Markets publication."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the authors' final paper and the Journal of Financial Markets 18 (2014), pp. 1–24, DOI 10.1016/j.finmar.2013.05.006. It reports top-500 traders' next-year gross/net abnormal returns of 61.3/37.9 bps per day and bottom-ranked traders' -11.5/-28.9 bps per day. Ranking is based on prior-year performance; outcome is next-year performance. Taiwan equities only, not ES/NQ or US futures. Sample 1992–2006; about 450,000 Taiwanese day traders in an average year. These are group-level abnormal-return estimates under the study's cost assumptions, not a guaranteed persistence rate or a current retail-trading benchmark. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:55"
+Last touched by: "Architect"
+Market: "Taiwan equities, individual day traders"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Next-year daily abnormal returns for Taiwan Stock Exchange day traders ranked by their prior-year day-trading returns; top 500 versus bottom-ranked traders."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "1992 to 2006; rank in year y, performance in year y+1"
+Source: "Barber, Lee, Liu & Odean (2014), The cross-section of speculator skill: Evidence from day trading, Journal of Financial Markets 18, 1-24"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.escholarship.org/uc/item/7k75v0qx"
+Source type: "Peer-reviewed paper"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "Top-ranked 500 day traders earned 61.3 bps per day before fees (37.9 after fees) in the following year; bottom-ranked earned -11.5 bps before fees (-28.9 after)."
+Verification: "Verified at source"
+notion_id: "4080ab4c572381748d75ccb59b5b6ef7"
+---
+
+# Day-trader return persistence, top 500 vs bottom-ranked (Barber et al. 2014)
+
+

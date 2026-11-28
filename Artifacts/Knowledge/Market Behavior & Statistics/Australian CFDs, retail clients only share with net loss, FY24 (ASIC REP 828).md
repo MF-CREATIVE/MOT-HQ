@@ -1,0 +1,37 @@
+---
+title: "Australian CFDs, retail clients only: share with net loss, FY24 (ASIC REP 828)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "Issuer-reported client outcomes, realised P&L and fees, ASIC sector-wide review Oct 2024-Dec 2025"
+Category: "Behavioral"
+Caveats: "[limitations] under ASIC CFD product intervention order (leverage limited); Australia-specific"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/asic-rep828.pdf"
+Event definition: "Retail CFD clients with net loss after fees"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:36"
+Market: "Australian OTC CFDs, retail clients of 52 licensed CFD issuers"
+Missing evidence: "Timeframe;"
+"Observations (N)": "195386"
+"Outcome / denominator": "195,386 retail clients"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "FY 2023-24 (Jul 2023-Jun 2024); 195,386 retail clients; 11,960 wholesale clients (Table 4)"
+"Session / timezone": "n/a"
+Source: "ASIC Report REP 828, Risky business: Driving change in CFD issuers' distribution practices (published 20 January 2026)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://download.asic.gov.au/media/tq0he35c/rep828-published-20-january-2026.pdf"
+Source type: "Official data"
+Value: "133,674 clients (68.42%); total net loss $458.01m"
+Verification: "Verified at source"
+notion_id: "4140ab4c57238153bdc4c9a9aef0ecf6"
+---
+
+# Australian CFDs, retail clients only: share with net loss, FY24 (ASIC REP 828)
+
+

@@ -1,0 +1,35 @@
+---
+title: "Net underperformance of highest- vs lowest-turnover quintile, market-adjusted and Fama-French (Barber & Odean 2000, Table V Panel C)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Monthly position statements; gross and net (spread+commission) returns vs CRSP value-weighted index"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] outdated; t-statistics garbled in PDF text layer (\"t 5 21.56\" = t = -1.56); t = -1.56 market-adjusted (not significant); t = -4.59 Fama-French intercept. Q5-minus-Q1 spread, not Q5 vs market. The paper's conclusion (p.800) also uses 46 bp for Q5 vs the market; this row follows the Panel C text."
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/barber-odean-2000.pdf"
+Event definition: "Net underperformance of quintile 5 vs quintile 1 turnover"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:36"
+Market: "US common stocks held by households at a large US discount broker"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "1991-1996; 66,465 households (78,000 sampled)"
+"Session / timezone": "n/a (monthly position statements)"
+Source: "Barber & Odean (2000), Trading Is Hazardous to Your Wealth, Journal of Finance 55(2), 773-806"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf"
+Source type: "Peer-reviewed paper"
+Value: "46 basis points per month (5.5 percent per year) to 80 basis points per month (9.6 percent per year)"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723818db5c5c1f54383e1bc"
+---
+
+# Net underperformance of highest- vs lowest-turnover quintile, market-adjusted and Fama-French (Barber & Odean 2000, Table V Panel C)
+
+

@@ -1,0 +1,35 @@
+---
+title: "Norway retail CFD clients losing money and cost drag (Finanstilsynet via ESMA 2018/796)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "National competent authority (NCA) study as summarized by ESMA; realized+unrealized P&L per client/account over stated period"
+Category: "Behavioral"
+Caveats: "[webfetch-excerpt][limitations] regulator summary of NCA studies; pre-2018 leverage regime (before ESMA limits); excerpt captured via WebFetch (EUR-Lex WAF blocked curl)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/esma-cfd-decision-2018-796.excerpt.txt"
+Event definition: "Loss share, average loss and transaction costs relative to equity"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:36"
+Market: "Retail CFD client accounts (incl. rolling spot forex, spread bets) at providers in EEA (Norway)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "Jan 2014 to Dec 2014-Dec 2015 (avg 1,5 years); approximately 1 000 retail clients at 6 providers"
+"Session / timezone": "n/a"
+Source: "ESMA Decision (EU) 2018/796 of 22 May 2018 restricting CFDs, OJ L 136, 1.6.2018 (recitals citing national competent authority studies)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018X0601(02)"
+Source type: "Official data"
+Value: "82 % lost; average loss EUR 29 000; transaction costs 37 % of equity"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723817f954df668fbdc159a"
+---
+
+# Norway retail CFD clients losing money and cost drag (Finanstilsynet via ESMA 2018/796)
+
+

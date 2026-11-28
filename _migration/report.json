@@ -1,0 +1,78 @@
+{
+ "report": {
+  "pages": 69,
+  "rows": 3507,
+  "databases": 15,
+  "assets": 22,
+  "linked_views": 6,
+  "unresolved_views": 0
+ },
+ "dbs": {
+  "Image Reference Library": {
+   "export_rows": 14,
+   "notes": 14
+  },
+  "MOT \u2014 Affiliate Partnership Tracker": {
+   "export_rows": 100,
+   "notes": 100
+  },
+  "06 Resources & Affiliates": {
+   "export_rows": 1,
+   "notes": 1
+  },
+  "05 Glossary": {
+   "export_rows": 1194,
+   "notes": 1194
+  },
+  "Posts": {
+   "export_rows": 312,
+   "notes": 312
+  },
+  "Series": {
+   "export_rows": 93,
+   "notes": 93
+  },
+  "X Posts": {
+   "export_rows": 211,
+   "notes": 211
+  },
+  "Library Sources": {
+   "export_rows": 625,
+   "notes": 625
+  },
+  "Market Behavior & Statistics": {
+   "export_rows": 520,
+   "notes": 520
+  },
+  "Usage Events": {
+   "export_rows": 2,
+   "notes": 1
+  },
+  "Work Orders": {
+   "export_rows": 55,
+   "notes": 55
+  },
+  "16 Account Registry": {
+   "export_rows": 0,
+   "notes": 0
+  },
+  "Activity Log": {
+   "export_rows": 288,
+   "notes": 288
+  },
+  "12 Decision Log": {
+   "export_rows": 75,
+   "notes": 75
+  },
+  "Agent Roster": {
+   "export_rows": 18,
+   "notes": 18
+  }
+ },
+ "collections": {
+  "f24263a08a9b411c9865d03b9ce9a18a": "Posts",
+  "f1767dc91e0c4da69614e16fb04e59ec": "Activity Log",
+  "f7b1be2fea7a47d6822c4f6b86e67003": "Library Sources",
+  "06b6edda4a8e424fa3265e79af6b1e5c": "X Posts"
+ }
+}

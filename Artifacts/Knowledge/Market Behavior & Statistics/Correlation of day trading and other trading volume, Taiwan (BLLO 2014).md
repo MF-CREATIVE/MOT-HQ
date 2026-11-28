@@ -1,0 +1,35 @@
+---
+title: "Correlation of day trading and other trading volume, Taiwan (BLLO 2014)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Sort day traders by year-y returns, measure year y+1 abnormal returns net of 5 bps commission and 30 bps tax"
+Category: "Volume and liquidity"
+Caveats: "[outdated][limitations] Taiwan-specific; ends 2006; outdated: trader-behavior sample ends before 2011 (pre zero-commission/mobile era); fix1 rule applied uniformly"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/bllo-cross-section-skill.pdf"
+Event definition: "Monthly correlation of day-trading volume with other trading volume"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0029: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:48"
+Market: "Taiwan Stock Exchange stocks; individual day traders"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "1992-2006; Complete TSE transaction history; ~450,000 day traders in average year"
+"Session / timezone": "TSE trading day (Taiwan time)"
+Source: "Barber, Lee, Liu & Odean (2014), The cross-section of speculator skill: Evidence from day trading, Journal of Financial Markets 18, 1-24"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/papers/Day%20Traders/The%20Cross-Section%20of%20Speculator%20Skill.pdf"
+Source type: "Peer-reviewed paper"
+Value: "91% correlation at the monthly level"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381d9aed1d12b0057e145"
+---
+
+# Correlation of day trading and other trading volume, Taiwan (BLLO 2014)
+
+

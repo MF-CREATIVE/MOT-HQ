@@ -1,0 +1,38 @@
+---
+title: "Share of days VIX closes up vs prior close (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation from Cboe official CSV with pandas; script work/derive_http://vix.py | DERIVED: sign of CLOSE_t/CLOSE_t-1 - 1"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; VIX index is not tradable"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-vix-history.txt"
+Event definition: "Direction of daily VIX change"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:37"
+Market: "Cboe Volatility Index (VIX), spot index; not VIX futures or options"
+Missing evidence: "Timeframe;"
+"Observations (N)": "9311"
+"Outcome / denominator": "9311 daily changes"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_vix.py"
+Reproduction status: "Pending"
+Research class: "Probability / frequency"
+"Sample / period": "1990-01-02 to 2026-11-09; 9312 daily observations"
+"Session / timezone": "daily close as published by Cboe (US/Central exchange time)"
+Source: "Cboe VIX Index daily history (VIX_History.csv), official Cboe dataset"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+Source type: "Official data"
+Value: "46.51% up; 52.95% down; 0.54% unchanged"
+Verification: "Needs replication"
+notion_id: "4140ab4c5723817dbacdc6eacfda4f16"
+---
+
+# Share of days VIX closes up vs prior close (Cboe data, derived)
+
+

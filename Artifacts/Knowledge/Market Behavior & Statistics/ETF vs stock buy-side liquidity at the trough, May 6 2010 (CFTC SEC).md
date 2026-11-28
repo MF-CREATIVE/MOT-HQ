@@ -1,0 +1,35 @@
+---
+title: "ETF vs stock buy-side liquidity at the trough, May 6 2010 (CFTC/SEC)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "CFTC / derivatives positioning"
+Calculation method: "Regulator reconstruction from CME and equity exchange order-book and trade data"
+Category: "Volume and liquidity"
+Caveats: "[limitations] single historical event; 2010 market structure (pre-LULD, pre-stub-quote ban)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cftc-sec-flash-joint.pdf"
+Event definition: "Buy-side liquidity at peak of decline relative to mid-day, top 100 ETFs vs top 100 stocks"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0068: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Top 100 US ETFs and stocks"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Volume / liquidity"
+"Sample / period": "May 6, 2010; single event day"
+"Session / timezone": "US Eastern Time, May 6, 2010 afternoon"
+Source: "CFTC & SEC staff, Findings Regarding the Market Events of May 6, 2010 (Sept 30, 2010), hosted at http://cftc.gov"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/staff-findings050610.pdf"
+Source type: "Official data"
+Value: "ETFs 10% of mid-day value vs stocks 20%"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381789770ec24362dfc68"
+---
+
+# ETF vs stock buy-side liquidity at the trough, May 6 2010 (CFTC/SEC)
+
+

@@ -1,0 +1,38 @@
+---
+title: "Cboe SKEW Index: mean, median, max, min (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation with pandas; script work/derive_http://cboe2.py | DERIVED: mean/median/max/min of SKEW"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; index not directly tradable"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-skew-history.txt"
+Event definition: "Distribution of SKEW (SPX tail-risk index)"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:39"
+Market: "Cboe SKEW Index (S&P 500 OTM option-implied tail risk)"
+Missing evidence: "Timeframe;"
+"Observations (N)": "9266"
+"Outcome / denominator": "9266 days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_cboe2.py"
+Reproduction status: "Pending"
+Research class: "Probability / frequency"
+"Sample / period": "1990-01-02 to 2026-11-09; Cboe official daily history CSV"
+"Session / timezone": "daily close as published by Cboe"
+Source: "Cboe SKEW Index daily history (SKEW_History.csv), official Cboe dataset"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/SKEW_History.csv"
+Source type: "Official data"
+Value: "mean 123.31; median 119.95; max 183.12 on 2025-02-18; min 101.23 on 1991-03-19"
+Verification: "Needs replication"
+notion_id: "4140ab4c57238106a433ddff4030547d"
+---
+
+# Cboe SKEW Index: mean, median, max, min (Cboe data, derived)
+
+

@@ -1,0 +1,43 @@
+---
+title: "WIG20 reactions to prior session's volume-profile POC (Jóźwicki & Trippner 2025)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Manual classification of each session vs prior session POC from platform volume profile; descriptive frequencies only"
+Category: "Volume and liquidity"
+Caveats: "No random-level or control comparison; no significance test, out-of-sample test or costs; six months, one index; binning method not stated; the paper's ~90% figure is ambiguous in derivation and not used."
+Checked: "2026-11-17"
+Citation count: "1"
+Event definition: "Each session's behavior relative to the previous session's point of control, sorted into 7 categories (open outside prior range; did not reach POC; consolidation at POC; no response; rebound <20, 20-40, >40 points)"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Created by daily blog run 2026-11-17 for Volume Profile post; cited only as a no-baseline descriptive finding."
+Last edited: "2026-11-17T00:36"
+Last touched by: "MOT"
+Market: "WIG20 index (Warsaw)"
+"Observations (N)": "163"
+"Outcome / denominator": "Share of 163 classified reactions (some sessions in two categories)"
+Queue priority: "2"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "January to June 2024"
+Sample end: "2024-06-30"
+Sample start: "2024-01-01"
+"Session / timezone": "Regular session; 1-hour charts; Warsaw time"
+Source: "Jóźwicki, R. and Trippner, P. Use of the volume profile in making investment decisions on the stock market. Journal of Finance and Financial Law 4(48), 2025, pp. 87-98 (Table 1)"
+Source audit date: "2026-11-17"
+Source audit status: "Primary source matched"
+Source link: "https://czasopisma.uni.lodz.pl/fipf/article/view/28410"
+Source type: "Peer-reviewed paper"
+Timeframe: "Next session"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Used in posts:
+  - "[[Volume Profile Where the Market Agreed on Price]]"
+Value: "Rebounds 61% of 163 classified reactions (100/163); consolidation around POC 29% (48/163), usually with a rebound"
+Verification: "Verified at source"
+notion_id: "41b0ab4c572381ba8cbaf5a6b0eade80"
+---
+
+# WIG20 reactions to prior session's volume-profile POC (Jóźwicki & Trippner 2025)
+
+

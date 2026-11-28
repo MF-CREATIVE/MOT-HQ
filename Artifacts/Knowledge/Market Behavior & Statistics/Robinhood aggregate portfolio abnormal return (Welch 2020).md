@@ -1,0 +1,35 @@
+---
+title: "Robinhood aggregate portfolio abnormal return (Welch 2020)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Aggregate Robinhood holdings portfolio; factor-model alphas"
+Category: "Behavioral"
+Caveats: "[contested][conflicting-sources][limitations] working paper; very short sample; conflicts with other retail-underperformance evidence (contested)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/nber-w27866-welch.pdf"
+Event definition: "Monthly alpha of aggregated Robinhood holdings"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0148: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US equities held by Robinhood users (Robintrack aggregate holdings)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "mid-2018 to Aug 2020; Robintrack aggregate user counts per stock"
+"Session / timezone": "daily"
+Source: "Welch, The Wisdom of the Robinhood Crowd, NBER Working Paper 27866 (Sept 2020, rev. Dec 2020)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.nber.org/system/files/working_papers/w27866/w27866.pdf"
+Source type: "Peer-reviewed paper"
+Value: "1.3% per month (6-factor alpha)"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723814f99d0f1c8640e013a"
+---
+
+# Robinhood aggregate portfolio abnormal return (Welch 2020)
+
+

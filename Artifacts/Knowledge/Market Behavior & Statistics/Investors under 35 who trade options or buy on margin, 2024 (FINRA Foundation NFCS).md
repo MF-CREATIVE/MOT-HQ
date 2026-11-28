@@ -1,0 +1,37 @@
+---
+title: "Investors under 35 who trade options or buy on margin, 2024 (FINRA Foundation NFCS)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "FINRA / retail and broker data"
+Calculation method: "Self-reported survey responses; descriptive subgroup percentages."
+Category: "Behavioral"
+Caveats: "Self-reported and limited to investors under 35, a subsample of the 2,861 respondents. Do not confuse with the 43% on page 7 of the report, which is the overall share of investors with an options-enabled account. Describes the past; never a prediction."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "FINRA Investor Education Foundation, 2024 National Financial Capability Study Investor Survey; overall N=2,861. Age-subgroup exact N not shown in the executive summary; each subgroup reported has at least 100 respondents."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the official FINRA Foundation 2024 NFCS Investor Survey report (December 2025), executive summary p. 1. Under-35 investors: 43% report trading options versus 24% ages 35–54 and 10% ages 55+; 22% under 35 report margin purchases versus 11% ages 35–54 and 4% ages 55+. Overall survey N=2,861; age-subgroup exact N not published in the executive summary, but report footnote says each subgroup has at least 100 respondents. Self-reported; these are US retail-investor survey data, not futures-trader statistics. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:53"
+Last touched by: "Architect"
+Market: "US retail investors under 35 with non-retirement investment accounts"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Among surveyed US investors under age 35 with non-retirement investment accounts: 43% report trading options and 22% report making purchases on margin."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "2024 Investor Survey, administered between July and December 2024 (2,861 respondents)"
+Source: "FINRA Investor Education Foundation (2025), National Financial Capability Study 2024 Investor Survey report"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.finrafoundation.org/sites/finrafoundation/files/2025-11/NFCS_Investor_Survey_Report_White_Paper.pdf"
+Source type: "Industry report"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "Forty-three percent of investors under 35 report trading options, and twenty-two percent report making purchases on margin."
+Verification: "Verified at source"
+notion_id: "4080ab4c57238158a333d089bcbf8b21"
+---
+
+# Investors under 35 who trade options or buy on margin, 2024 (FINRA Foundation NFCS)
+
+

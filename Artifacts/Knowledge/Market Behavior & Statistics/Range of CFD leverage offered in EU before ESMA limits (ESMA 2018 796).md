@@ -1,0 +1,35 @@
+---
+title: "Range of CFD leverage offered in EU before ESMA limits (ESMA 2018/796)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "National competent authority (NCA) study as summarized by ESMA; realized+unrealized P&L per client/account over stated period"
+Category: "Market structure"
+Caveats: "[webfetch-excerpt][limitations] regulator summary of NCA studies; pre-2018 leverage regime (before ESMA limits); excerpt captured via WebFetch (EUR-Lex WAF blocked curl)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/esma-cfd-decision-2018-796.excerpt.txt"
+Event definition: "Leverage levels applied to CFDs across the Union"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0042: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:48"
+Market: "Retail CFD client accounts (incl. rolling spot forex, spread bets) at providers in the named EU member state"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Market structure"
+"Sample / period": "pre-2018 (as noted by NCAs in ESMA Decision 2018/796)"
+"Session / timezone": "n/a"
+Source: "ESMA Decision (EU) 2018/796 of 22 May 2018 restricting CFDs, OJ L 136, 1.6.2018 (recitals citing national competent authority studies)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018X0601(02)"
+Source type: "Official data"
+Value: "3:1 to 500:1"
+Verification: "Verified at source"
+notion_id: "4140ab4c57238146b731dd6723e24f8b"
+---
+
+# Range of CFD leverage offered in EU before ESMA limits (ESMA 2018/796)
+
+

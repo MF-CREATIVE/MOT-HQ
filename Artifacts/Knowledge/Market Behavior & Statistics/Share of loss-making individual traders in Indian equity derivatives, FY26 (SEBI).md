@@ -1,0 +1,37 @@
+---
+title: "Share of loss-making individual traders in Indian equity derivatives, FY26 (SEBI)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "Proportion of individual traders with net losses after transaction costs in each financial year."
+Category: "Behavioral"
+Caveats: "Regulator study of individuals in the derivatives segment, measured per financial year as defined in the report; the same report says the number of traders fell year on year. Not comparable to US or EU broker-reported shares. Describes the past; never a prediction."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "SEBI Department of Economic and Policy Analysis, broker-level data supplied by selected brokers, NSE, BSE, NSE Clearing and BSE Clearing."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to SEBI's official August 2026 91-page report, Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26), pp. 5 and 47–48. FY26 net-loss incidence is 87.7%, down from 90.9% FY25; gross-loss incidence before transaction costs is 82.1%. The detailed retail analysis covers the top 15 brokers, approximately 90% of traders. Individual Traders includes retail and HNI categories, HUFs, NRIs, PMS investors and sole proprietorships; it is not strictly a retail-only sample. In FY26, futures loss incidence was about 66% versus 87.7% for options. India-only exchange-traded equity derivatives; not comparable to US ES/NQ trader outcomes. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:53"
+Last touched by: "Architect"
+Market: "India, equity derivatives segment (individual traders)"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Net-loss incidence among individual traders in India's equity derivatives segment; sample covers approximately 90% of individual traders through the top 15 brokers."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "FY25–FY26 (report title); the 87.7% figure is for FY26"
+Source: "SEBI, Department of Economic and Policy Analysis, Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26), August 2026"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf"
+Source type: "Official data"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "The share of loss-making individuals declined 3.2 percentage points, to 87.7% in FY26."
+Verification: "Verified at source"
+notion_id: "4080ab4c57238153aae3fe09d8d7c64d"
+---
+
+# Share of loss-making individual traders in Indian equity derivatives, FY26 (SEBI)
+
+

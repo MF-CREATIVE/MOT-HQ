@@ -1,0 +1,35 @@
+---
+title: "Overnight share of ES volume over time (NY Fed SR917)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Federal Reserve / rates and macro"
+Calculation method: "Hourly quote returns on most liquid E-mini contract; annualized averages"
+Category: "Volume and liquidity"
+Caveats: "[limitations] working-paper revision; volume-share figure, not the drift return"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/nyfed-overnight-drift.pdf"
+Event definition: "Overnight session volume as share of total ES volume"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0052: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "CME E-mini S&P 500 futures (ES), front month"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Volume / liquidity"
+"Sample / period": "1998-2020 (full sample per paper); ES hourly returns over full sample"
+"Session / timezone": "US Eastern Time (ET); overnight (ON) session 16:15-9:30 ET"
+Source: "Boyarchenko, Larsen & Whelan, The Overnight Drift, Federal Reserve Bank of New York Staff Report No. 917 (Feb 2020, revised Aug 2022)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr917.pdf"
+Source type: "Peer-reviewed paper"
+Value: "around 2% until 2002; around 15% in 2010; around 20% in 2019-2020"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381e28cc2d6f26568322f"
+---
+
+# Overnight share of ES volume over time (NY Fed SR917)
+
+

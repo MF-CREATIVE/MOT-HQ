@@ -1,0 +1,35 @@
+---
+title: "New retail CFD clients acquired via paid online ads who lost money, FY24 (ASIC REP 828)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "Issuer-reported client outcomes, realised P&L and fees, ASIC sector-wide review Oct 2024-Dec 2025"
+Category: "Behavioral"
+Caveats: "[limitations] under ASIC CFD product intervention order (leverage limited); Australia-specific"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/asic-rep828.pdf"
+Event definition: "Loss share among new clients from paid online advertising"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0126: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Australian OTC CFDs, retail clients of 52 licensed CFD issuers"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "FY 2023-24 (Jul 2023-Jun 2024); 195,386 retail clients; 11,960 wholesale clients (Table 4)"
+"Session / timezone": "n/a"
+Source: "ASIC Report REP 828, Risky business: Driving change in CFD issuers' distribution practices (published 20 January 2026)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://download.asic.gov.au/media/tq0he35c/rep828-published-20-january-2026.pdf"
+Source type: "Official data"
+Value: "74%"
+Verification: "Verified at source"
+notion_id: "4140ab4c57238113bba8fe9605db9419"
+---
+
+# New retail CFD clients acquired via paid online ads who lost money, FY24 (ASIC REP 828)
+
+

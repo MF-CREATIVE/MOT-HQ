@@ -1,0 +1,35 @@
+---
+title: "First half-hour vs last half-hour SPY: R-squared and strategy return (CXO summary)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Category: "Intraday"
+Caveats: "This is a CXO summary of an early May 2014 working-paper draft, not the version of record. Its 6.3% gross annualized conditional strategy return and −0.5% unconditional comparison are draft-specific figures and are not established by the 2018 journal abstract. Superseded for substantive claims by Gao et al. (2018); do not cite the draft strategy figures."
+Checked: "2026-10-28"
+Citation count: "0"
+Evidence states: "Source match: Stale / superseded; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Retain only as a historical draft-comparison note. The 2014-draft R-squared/strategy figures are not the 2018 journal result and must not be quoted as the published study or transferred to ES/NQ."
+Last edited: "2026-10-30T08:03"
+Last touched by: "Research Lead"
+Market: "SPY (S&P 500 ETF)"
+Missing evidence: "Sample size N; Calculation method; Session/timezone; Timeframe; Event definition; Outcome/denominator;"
+Owner: "Anvil"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "Varies by draft: 1999 to 2012 in an earlier draft, 1993 to 2013 in later versions; the summary does not say which applies"
+Source: "CXO Advisory summary of the May 2014 draft of Gao, Han & Zhou, Intraday Momentum: The First Half-Hour Return Predicts the Last Half-Hour Return"
+Source audit date: "2026-10-30"
+Source audit status: "Stale / superseded"
+Source link: "https://www.cxoadvisory.com/?p=25481"
+Source type: "Website"
+Use: "Context only"
+Use guidance: "Hold pending review"
+Value: "First half-hour SPY return explains about 2% of last half-hour variance (R-squared 0.02). Holding SPY in the last half-hour only when the first half-hour was positive earned 6.3% gross annualized vs -0.5% for holding every last half-hour."
+Verification: "Seen in secondary source"
+notion_id: "4080ab4c5723816abd25e5c92d879562"
+---
+
+# First half-hour vs last half-hour SPY: R-squared and strategy return (CXO summary)
+
+

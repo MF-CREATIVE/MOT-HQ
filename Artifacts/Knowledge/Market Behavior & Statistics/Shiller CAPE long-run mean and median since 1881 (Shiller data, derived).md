@@ -1,0 +1,38 @@
+---
+title: "Shiller CAPE: long-run mean and median since 1881 (Shiller data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Author calculation; script work/derive_http://shiller.py | DERIVED: mean/median of CAPE column"
+Category: "Long-term"
+Caveats: "[outdated][author-calculated][limitations] author-calculated (derived-calc); needs independent reproduction; data vintage ends 2024-09; outdated: latest available Shiller file (ie_data.xls, fetched Nov 10, 2026) ends 2024-09"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/shiller-ie.xls"
+Event definition: "Distribution of cyclically adjusted P/E (P/E10) for S&P Composite"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:39"
+Market: "S&P Composite (Cowles/S&P) monthly average prices, CPI-deflated; not ES futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "1725"
+"Outcome / denominator": "1725 months (1881-01 to 2024-09)"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_shiller.py"
+Reproduction status: "Pending"
+Research class: "Macro / fundamental"
+"Sample / period": "1871-01 to 2024-09; monthly"
+"Session / timezone": "monthly averages"
+Source: "Robert J. Shiller, Stock Market Data (ie_data.xls), Irrational Exuberance data"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/ie_data.xls"
+Source type: "Website"
+Value: "mean 17.51; median 16.52; latest 35.23 (2024-09)"
+Verification: "Needs replication"
+notion_id: "4140ab4c57238177a322e18400dc630e"
+---
+
+# Shiller CAPE: long-run mean and median since 1881 (Shiller data, derived)
+
+

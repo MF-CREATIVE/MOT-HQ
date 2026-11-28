@@ -1,0 +1,35 @@
+---
+title: "S&P 500 E-mini closing order-imbalance dispersion declined after 2020 (New York Fed, 1999–2025)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Federal Reserve / rates and macro"
+Calculation method: "Authors calculate rolling 252-day standard deviation of final-hour RSV from LSEG DataScope Select and CME data, 1999–2025."
+Category: "Volume and liquidity"
+Caveats: "The article gives full-sample period means (6.5% and 2.9%) but does not state one pooled N for this comparison in the article text. Not itself a directional signal; it describes a proposed mechanism behind a regime change."
+Citation count: "0"
+Conditional factors: "The paper identifies lower closing-imbalance dispersion as the main contributor to the weakening of the 02:00–03:00 ET overnight drift; VIX and overnight volume share changed little."
+Event definition: "Dispersion of relative signed volume over the final U.S. trading hour, 15:15–16:15 ET. RSV is the net buyer-initiated share of volume, bounded between −1 and +1."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the New York Fed's July 1, 2026 article, The Disappearing Overnight Drift. The article describes the final-hour relative signed-volume dispersion as 6.5% in the earlier sample versus 2.9% in the later sample, using a rolling 252-trading-day standard deviation. This is a volatility/dispersion mechanism measure, not a directional probability or stand-alone trade signal. Sample split and method must be read with the article; do not infer an exact pooled N not stated there. Underlying LSEG tick data are not supplied with the article; CME DataMine is not a substitute for the original LSEG feed. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:53"
+Market: "CME E-mini S&P 500 futures (ES)"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Volume / liquidity"
+"Sample / period": "Rolling 252-day standard deviation of final-hour RSV, 1999–2025; comparison of original and post-publication samples"
+Source: "Boyarchenko, Larsen & Whelan (2026), “The Disappearing Overnight Drift,” Federal Reserve Bank of New York, July 1, 2026"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://libertystreeteconomics.newyorkfed.org/2026/07/the-disappearing-overnight-drift/"
+Source type: "Official data"
+Use: "Context only"
+Use guidance: "Market context"
+Value: "The standard deviation of final-hour relative signed volume (RSV) fell from 6.5% in the earlier sample to 2.9% in the post-publication sample, a compression of more than half."
+Verification: "Verified at source"
+notion_id: "4090ab4c572381e68776ee0cd8a77062"
+---
+
+# S&P 500 E-mini closing order-imbalance dispersion declined after 2020 (New York Fed, 1999–2025)
+
+

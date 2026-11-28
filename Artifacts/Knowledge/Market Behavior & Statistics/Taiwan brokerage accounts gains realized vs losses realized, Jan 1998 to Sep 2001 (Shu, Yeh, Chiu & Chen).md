@@ -1,0 +1,36 @@
+---
+title: "Taiwan brokerage accounts: gains realized vs losses realized, Jan 1998 to Sep 2001 (Shu, Yeh, Chiu & Chen)"
+type: "Market Behavior & Statistics"
+Calculation method: "Odean-style disposition-effect calculation. The paper compares PGR and PLR and tests whether PGR > PLR. It also reports PGR/PLR. This is a behavioral finance measure, not a directional market forecast."
+Category: "Behavioral"
+Caveats: "Publication venue and year are verified: peer-reviewed Pacific-Basin Finance Journal, vol. 13, issue 2, March 2005, pp. 201–223, DOI 10.1016/j.pacfin.2004.08.001. NTU repository abstract confirms 53,680 accounts and 10,883,473 transaction records; the archived working-paper PDF repeats 10,883,473 in abstract/introduction but Section II says the trade file has 1,088,473 records (tenfold discrepancy). The paper's PGR/PLR definitions and reported ratio are confirmed; ScienceDirect abstract reports PGR 0.35 and PLR 0.14, ratio 2.5. Data are Taiwanese individual stock investors, Jan 1998–Sep 2001, not futures traders or modern intraday market behavior. Sample is one brokerage house and partial portfolios; left censoring and accounts at other brokers are acknowledged. Do not treat 2.5 as a trading probability, edge, or expected return."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "Confidential Taiwanese brokerage-house customer, trade and monthly-position files. Random sample of 53,680 customer accounts active Jan 1998–Sep 2001. The working-paper PDF conflicts on trade-file record count: abstract/introduction state 10,883,473; Section II states 1,088,473. Do not resolve by assumption; preserve the discrepancy pending publisher-author clarification."
+Event definition: "Disposition effect measured using PGR and PLR. PGR = realized gains / (realized gains + paper gains). PLR = realized losses / (realized losses + paper losses). Gains/losses are classified relative to average purchase price between the two latest sale dates. The reported aggregate disposition effect is PGR > PLR; reported PGR/PLR is approximately 2.5."
+Evidence states: "Source match: Not assessed; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Independent fact-check 2026-10-30: publication identity resolved and confirmed against NTU scholarly record, publisher bibliographic metadata, and RePEc. The sample-size conflict is real within the archived working-paper PDF: 10,883,473 in abstract/introduction versus 1,088,473 in Section II. Keep this conflict explicit. The 2.5 PGR/PLR ratio is source-supported; it is a historical investor-behavior statistic, not a futures-trading probability. Independent numeric reproduction is not possible without the proprietary account/trade/position data."
+Last edited: "2026-10-30T06:26"
+Last touched by: "Architect"
+Market: "Taiwanese individual stock investors at one brokerage house"
+Missing evidence: "Sample size N; Session/timezone; Timeframe;"
+"Outcome / denominator": "PGR denominator = realized gains + paper gains; PLR denominator = realized losses + paper losses. These are separate proportions, not a trading win rate or probability of a market event. Publisher abstract reports PGR 0.35 and PLR 0.14 (ratio 2.5); full working-paper text reports the ratio and difference (0.21)."
+Owner: "Fact-Checker"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "January 1998–September 2001; 53,680 randomly selected customer accounts. Trade-file count disputed in working-paper text (10,883,473 vs 1,088,473)."
+Source: "Shu, Pei-Gi; Yeh, Yin-Hua; Chiu, Shean-Bii; Chen, Hsuan-Chi (2005), “Are Taiwanese individual investors reluctant to realize their losses?”, Pacific-Basin Finance Journal, 13(2), 201–223. DOI: 10.1016/j.pacfin.2004.08.001. Earlier working-paper version archived by National Taiwan University as “Who Are Reluctant to Realize Their Losses?”"
+Source link: "https://doi.org/10.1016/j.pacfin.2004.08.001"
+Source type: "Website"
+Use: "Context only"
+Use guidance: "Educational context"
+Value: "On average, investors' proportion of realizing gains is 2.5 times that of realizing losses."
+Verification: "Verified at source"
+notion_id: "4080ab4c572381b386eacd4616b53a6f"
+---
+
+# Taiwan brokerage accounts: gains realized vs losses realized, Jan 1998 to Sep 2001 (Shu, Yeh, Chiu & Chen)
+
+

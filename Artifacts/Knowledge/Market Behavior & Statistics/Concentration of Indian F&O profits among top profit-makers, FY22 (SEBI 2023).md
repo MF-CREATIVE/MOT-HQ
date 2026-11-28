@@ -1,0 +1,35 @@
+---
+title: "Concentration of Indian F&O profits among top profit-makers, FY22 (SEBI 2023)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "Broker-supplied client P&L incl. transaction costs"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] outdated: top-10 broker sample (SEBI Jan 2023), not full population; superseded by SEBI Sept 2024 study. The FY22 headline loss rate in this study (89%) was not added; it differs from SEBI Sept 2024 FY22 90.2%, which is itself a top-15-broker sample (different broker samples)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/sebi-fo-fy19-fy22.pdf"
+Event definition: "Share of total net profit earned by top active profit-makers"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0162: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Indian equity F&O (NSE/BSE), individual traders via top 10 brokers"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Probability / frequency"
+"Sample / period": "FY19 vs FY22 (Indian fiscal years, Apr-Mar); individual traders through a sample of top 10 brokers"
+"Session / timezone": "n/a"
+Source: "SEBI, Analysis of Profit and Loss of Individual Traders dealing in Equity F&O Segment (January 2023)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2023/1674645296493.pdf"
+Source type: "Official data"
+Value: "top 1%: nearly 51%; top 5%: 75% of total net profit"
+Verification: "Verified at source"
+notion_id: "4140ab4c57238131a34fd90b0db7b126"
+---
+
+# Concentration of Indian F&O profits among top profit-makers, FY22 (SEBI 2023)
+
+

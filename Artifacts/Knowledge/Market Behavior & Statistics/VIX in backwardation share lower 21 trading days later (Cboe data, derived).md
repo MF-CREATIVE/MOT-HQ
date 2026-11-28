@@ -1,0 +1,38 @@
+---
+title: "VIX in backwardation: share lower 21 trading days later (Cboe data, derived)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Cboe / options and volatility"
+Calculation method: "Author calculation with pandas; script work/derive_http://cboe2.py | DERIVED: among days VIX>VIX3M: count(VIX_t+21 < VIX_t)/count"
+Category: "Daily"
+Caveats: "[author-calculated][limitations] overlapping observations (clustered); not independent"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cboe-vix3m-history.txt"
+Event definition: "Conditional probability VIX lower 21 trading days after VIX>VIX3M"
+Evidence states: "Source match: Not applicable; Data validation: Not assessed; Reproduction: Pending; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Written to Notion Nov 10, 2026 after non-author QC (MOT) and DATA held-ruling 449531ce."
+Last edited: "2026-11-10T16:40"
+Market: "Cboe VIX vs VIX3M indexes (implied vol term structure); not VIX futures"
+Missing evidence: "Timeframe;"
+"Observations (N)": "324"
+"Outcome / denominator": "324 days"
+Queue priority: "3"
+Reproduction artifact: "MOT internal script (box): work/derive_cboe2.py"
+Reproduction status: "Pending"
+Research class: "Conditional behavior"
+"Sample / period": "2009-09-18 to 2026-11-09; Cboe official daily history CSV"
+"Session / timezone": "daily close as published by Cboe"
+Source: "Cboe VIX3M (3-month VIX) daily history with Cboe VIX history, official Cboe datasets"
+Source audit date: "2026-11-10"
+Source audit status: "Not applicable"
+Source link: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv"
+Source type: "Official data"
+Value: "81.17% (263 of 324 days)"
+Verification: "Needs replication"
+notion_id: "4140ab4c572381b6bc10c6d3af3f191d"
+---
+
+# VIX in backwardation: share lower 21 trading days later (Cboe data, derived)
+
+

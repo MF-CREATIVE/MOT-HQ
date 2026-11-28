@@ -1,0 +1,35 @@
+---
+title: "Bitcoin and ether price decline over 2022 (BIS Bulletin 69)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Other regulator / exchange"
+Calculation method: "Simulation: each new user buys $100 of bitcoin in first download month and each month after"
+Category: "Long-term"
+Caveats: "[limitations] simulation-based (assumed $100/month buying), not actual account P&L; BIS central-bank research"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/bis-bull69-pdf.pdf"
+Event definition: "Price decline of many crypto coins incl. bitcoin and ether in 2022"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0074: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "Retail users of major crypto trading apps across 95 economies; bitcoin"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Historical event"
+"Sample / period": "Aug 2015-Dec 2022; app download data, major crypto trading platforms"
+"Session / timezone": "monthly"
+Source: "Cornelli, Doerr, Frost & Gambacorta, Crypto shocks and retail losses, BIS Bulletin No 69 (Feb 2023)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.bis.org/publications/bulletin-69-crypto-shocks-and-retail-losses.pdf"
+Source type: "Official data"
+Value: "around 75%"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381b19afafb3666975e31"
+---
+
+# Bitcoin and ether price decline over 2022 (BIS Bulletin 69)
+
+

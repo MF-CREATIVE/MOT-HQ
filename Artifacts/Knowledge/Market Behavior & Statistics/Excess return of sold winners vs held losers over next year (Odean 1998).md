@@ -1,0 +1,35 @@
+---
+title: "Excess return of sold winners vs held losers over next year (Odean 1998)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Proportion of gains realized (PGR) vs proportion of losses realized (PLR) on days with a sale"
+Category: "Behavioral"
+Caveats: "[outdated][limitations] outdated (1987-1993); single broker"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/odean-1998-reluctant.pdf"
+Event definition: "Average excess return over following year, winners sold minus losers not sold"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0010: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:46"
+Market: "US stocks traded in 10,000 accounts at a large US discount broker"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "Jan 1987-Dec 1993; 10,000 accounts; 6,380 trading CRSP stocks; 97,483 transactions"
+"Session / timezone": "n/a (daily trade records)"
+Source: "Odean (1998), Are Investors Reluctant to Realize Their Losses?, Journal of Finance 53(5)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/areinvestorsreluctant.pdf"
+Source type: "Peer-reviewed paper"
+Value: "3.4 percent"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381198b07f2721620f59e"
+---
+
+# Excess return of sold winners vs held losers over next year (Odean 1998)
+
+

@@ -1,0 +1,37 @@
+---
+title: "Ratio of gains realized to losses realized (disposition effect), 1987 to 1993 (Odean 1998)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "PGR = realized gains / (realized gains + paper gains); PLR = realized losses / (realized losses + paper losses). Table I reports aggregate counts over the full 1987–1993 sample."
+Category: "Behavioral"
+Caveats: "One discount brokerage's retail accounts, not all US investors. The ratio covers all months pooled; the same paper shows it falls in December (tax-motivated selling). The source rounds to 'a little over 1.5'. Describes the past; never a prediction."
+Checked: "2026-10-29"
+Citation count: "0"
+"Dataset / raw data source": "Odean (1998), Journal of Finance 53(5), brokerage transaction and position records from a nationwide discount broker; author-hosted paper PDF."
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Matched to the original Journal of Finance paper, “Are Investors Reluctant to Realize Their Losses?” 53(5), October 1998, pp. 1775–1798. Table I reports 13,883 realized gains, 79,658 paper gains, 11,930 realized losses and 110,348 paper losses; PGR=0.148, PLR=0.098, ratio≈1.51. The paper notes that the aggregate ratio implies winning stocks were more than 50% more likely to be sold than losing stocks, conditional on sale opportunities. This is an aggregate disposition-effect measure, not a direct trading success rate or market return probability. Sample: 10,000 accounts, Jan 1987–Dec 1993; 6,380 accounts traded CRSP-covered stocks (97,483 transactions). Account closures were not replaced, and the independence assumption across sale/paper observations may overstate test statistics. Source matched, not independently reproduced."
+Last edited: "2026-10-30T06:55"
+Last touched by: "Architect"
+Market: "US stocks (NYSE, AMEX and Nasdaq), 10,000 randomly selected accounts at a nationwide discount brokerage house"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Event definition;"
+"Outcome / denominator": "Aggregate PGR divided by aggregate PLR for realized versus unrealized gains and losses across the brokerage sample, 1987–1993."
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Conditional behavior"
+"Sample / period": "January 1987 through December 1993"
+Source: "Odean (1998), Journal of Finance"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source matched"
+Source link: "https://faculty.haas.berkeley.edu/odean/papers/disposition/disposit.pdf"
+Source type: "Peer-reviewed paper"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Value: "The ratio of the proportion of gains realized (PGR) to the proportion of losses realized (PLR) for the entire year is a little over 1.5, meaning a stock that is up is more than 50 percent more likely to be sold from day to day than a stock that is down."
+Verification: "Verified at source"
+notion_id: "4080ab4c5723818eb8cde56f33039715"
+---
+
+# Ratio of gains realized to losses realized (disposition effect), 1987 to 1993 (Odean 1998)
+
+

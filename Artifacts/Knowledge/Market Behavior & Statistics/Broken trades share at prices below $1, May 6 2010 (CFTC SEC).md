@@ -1,0 +1,35 @@
+---
+title: "Broken trades: share at prices below $1, May 6 2010 (CFTC/SEC)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "CFTC / derivatives positioning"
+Calculation method: "Regulator reconstruction from CME and equity exchange order-book and trade data"
+Category: "Market structure"
+Caveats: "[limitations] single historical event; 2010 market structure (pre-LULD, pre-stub-quote ban)"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/cftc-sec-flash-joint.pdf"
+Event definition: "Price distribution of shares in cancelled trades"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0069: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US equities"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Market structure"
+"Sample / period": "May 6, 2010; single event day"
+"Session / timezone": "US Eastern Time, May 6, 2010 afternoon"
+Source: "CFTC & SEC staff, Findings Regarding the Market Events of May 6, 2010 (Sept 30, 2010), hosted at http://cftc.gov"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/staff-findings050610.pdf"
+Source type: "Official data"
+Value: "almost two-thirds below $1.00; about 5% above $100"
+Verification: "Verified at source"
+notion_id: "4140ab4c572381fab7f1ef2ab7d83801"
+---
+
+# Broken trades: share at prices below $1, May 6 2010 (CFTC/SEC)
+
+

@@ -1,0 +1,41 @@
+---
+title: "Time-series momentum present in all 58 liquid futures/forwards (Moskowitz, Ooi, Pedersen 2012)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "Time-series regressions and portfolio backtests in the paper"
+Category: "Momentum and anomalies"
+Caveats: "Backtest; not the Turtle rules; partial reversal at longer horizons; costs assumed."
+Checked: "2026-11-17"
+Citation count: "1"
+Event definition: "Past 12-month excess return predicts next-month return of the same instrument"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Last edited: "2026-11-17T21:32"
+Last touched by: "MOT"
+Market: "Futures and currency forwards"
+Missing evidence: "Sample size N; Session/timezone;"
+"Outcome / denominator": "58 instruments: 24 commodities, 12 currency pairs, 9 equity indexes, 13 bond futures"
+Queue priority: "2"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "January 1965 to December 2009"
+Sample end: "2009-12-31"
+Sample start: "1965-01-01"
+Source: "Moskowitz, Ooi, Pedersen. Time series momentum. Journal of Financial Economics 104(2), 2012"
+Source audit date: "2026-11-17"
+Source audit status: "Primary source matched"
+Source link: "https://econpapers.repec.org/RePEc:eee:jfinec:v:104:y:2012:i:2:p:228-250"
+Source type: "Peer-reviewed paper"
+Timeframe: "Monthly; 1 to 12 month lookbacks"
+Use: "Cite in posts"
+Use guidance: "Educational context"
+Used in posts:
+  - "[[The Turtle Traders Can Trading Be Taught]]"
+Value: "Significant time-series momentum in each of 58 instruments; diversified portfolio Sharpe ratio above 1"
+Verification: "Verified at source"
+notion_id: "41c0ab4c572381728cfaf0e62394585e"
+---
+
+# Time-series momentum present in all 58 liquid futures/forwards (Moskowitz, Ooi, Pedersen 2012)
+
+

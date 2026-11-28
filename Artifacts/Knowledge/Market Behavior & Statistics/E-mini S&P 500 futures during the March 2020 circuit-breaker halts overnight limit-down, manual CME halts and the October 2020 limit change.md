@@ -1,0 +1,35 @@
+---
+title: "E-mini S&P 500 futures during the March 2020 circuit-breaker halts: overnight limit-down, manual CME halts and the October 2020 limit change (SR-NYSE-2021-40)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "CME / exchange-traded futures"
+Category: "Market structure"
+Caveats: "Reported in an NYSE filing, not a CME data release; the CME rule filings cited in its footnote 21 (20-392) were not opened. The filing's overnight limit-down statement for 8-9 March cites a Bloomberg article; 12 and 16 March are stated directly. The 4,400 figure aggregates products and events. Historical only; current CME limits differ (see CME price-limit record). Not a signal or a probability."
+Citation count: "0"
+Data validation status: "Not assessed"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "Added 2026-11-08 by DATA-BOT daily research run; ES-specific historical context so ES/NQ content does not inherit SPX cash halt facts. CME-side corroboration (CME Submission 20-392) still to open."
+Last edited: "2026-11-10T13:08"
+Market: "CME E-mini S&P 500 futures and CME US equity index futures/options (aggregate contract count)"
+Missing evidence: "Calculation method; Timeframe; Event definition;"
+"Observations (N)": "4"
+"Outcome / denominator": "~4,400 contracts is an aggregate across the four events and all US equity index futures/options on CME, not per event or ES-only"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Historical event"
+Review status: "Not assessed"
+"Sample / period": "March 2020 (four MWCB days); rule change effective 12 October 2020"
+"Session / timezone": "Overnight Globex session before the 9:30 a.m. ET cash open; halt timing relative to cash breaches (ET)"
+Source: "NYSE (2021), SR-NYSE-2021-40, SEC Release No. 34-92428"
+Source audit status: "Primary source matched"
+Source link: "https://www.sec.gov/files/rules/sro/nyse/2021/34-92428.pdf"
+Source type: "Official data"
+Use: "Context only"
+Use guidance: "Historical only"
+Value: "Per the NYSE filing, E-mini S&P 500 futures reached their then 5% overnight limit-down state before the cash open ahead of the 9, 12 and 16 March 2020 halts. CME does not subscribe to the equity SIP feeds and halted affected equity index futures manually after the Intermarket Bridge call, about one minute after each breach; approximately 4,400 contracts (futures and options on futures on all US equity indices) traded on CME between the breach and the CME halt, and no CME trades were nullified. After review, CME moved the pre-market limit-down from 5% to 7%, effective 12 October 2020, and reopens E-mini five minutes before the end of a 15-minute Level 1 or Level 2 cash halt."
+notion_id: "4120ab4c57238101a1ebf807cada2633"
+---
+
+# E-mini S&P 500 futures during the March 2020 circuit-breaker halts: overnight limit-down, manual CME halts and the October 2020 limit change (SR-NYSE-2021-40)
+
+[2026-11-10 DATA-BOT corroboration note; original properties unchanged] The October 2020 change described here from SEC Release 34-92428 is confirmed in CME's own primary filing, CME Submission No. 20-392 to the CFTC ([https://www.cftc.gov/filings/ptc/ptc093020cmedcm001.pdf](https://www.cftc.gov/filings/ptc/ptc093020cmedcm001.pdf), opened 2026-11-10): overnight hard limits for ES and other listed equity index futures moved from ±5% to ±7%, effective trade date Monday 12 October 2020, and futures now resume 10 minutes after a Level 1 or Level 2 Regulatory Halt begins. The filing says the change followed an industry task force first convened in 2019. It does not restate the March 2020 contract counts or timings, which remain sourced to the NYSE/SEC filing only. Historical rule change; not a trading signal.

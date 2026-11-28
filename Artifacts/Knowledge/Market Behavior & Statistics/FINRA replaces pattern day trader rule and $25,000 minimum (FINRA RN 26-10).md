@@ -1,0 +1,35 @@
+---
+title: "FINRA replaces pattern day trader rule and $25,000 minimum (FINRA RN 26-10)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "FINRA / retail and broker data"
+Calculation method: "Rule text/notice"
+Category: "Market structure"
+Caveats: "[limitations] rule fact, not empirical; firms may apply old PDT rules during phase-in"
+Checked: "2026-11-10"
+Citation count: "0"
+"Dataset / raw data source": "raw/finra-rn-26-10.html"
+Event definition: "Change to US day-trading margin requirements"
+Evidence states: "Source match: Primary source matched; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "MOTS-20261110-0133: DATA-BOT candidate from stats-1000-20261110-fix1; NOT in Notion; needs non-author sample verification before any write"
+Last edited: "2026-11-10T15:50"
+Market: "US broker-dealer margin accounts (FINRA Rule 4210)"
+Missing evidence: "Sample size N; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Market structure"
+"Sample / period": "effective June 4, 2026; phase-in to October 20, 2027; n/a (rule)"
+"Session / timezone": "n/a"
+Source: "FINRA Regulatory Notice 26-10, FINRA Adopts New Intraday Margin Standards to Replace the Day Trading Margin Requirements (published April 20, 2026)"
+Source audit date: "2026-11-10"
+Source audit status: "Primary source matched"
+Source link: "https://www.finra.org/rules-guidance/notices/26-10"
+Source type: "Official data"
+Value: "$25,000 PDT minimum equity removed; effective June 4, 2026 (45 days from publication); 18-month phase-in ends October 20, 2027"
+Verification: "Verified at source"
+notion_id: "4140ab4c5723819f85fcceebead48b37"
+---
+
+# FINRA replaces pattern day trader rule and $25,000 minimum (FINRA RN 26-10)
+
+

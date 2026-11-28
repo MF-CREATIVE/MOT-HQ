@@ -1,0 +1,36 @@
+---
+title: "First-half-hour return predicts last-half-hour return in SPY (Gao et al., 1993–2013)"
+type: "Market Behavior & Statistics"
+Authoritative source family: "Peer-reviewed / proprietary study"
+Calculation method: "High-frequency ETF data; authors test predictive regressions and report statistical and economic significance. Exact coefficient and observation count are not provided in the accessible abstract."
+Category: "Intraday"
+Caveats: "The journal abstract, as reproduced in the accessible bibliographic record, supports the qualitative first-half-hour to final-half-hour SPY return predictability claim for 1993–2013 and stronger conditional effects on volatile, high-volume, recession and major macro-news days. Exact coefficient, N, transaction costs and current out-of-sample persistence remain unverified from the primary full text. This is not an ES/NQ futures statistic."
+Citation count: "0"
+Conditional factors: "Stronger on high-volatility days, high-volume days, recession days, and major macroeconomic news-release days."
+Event definition: "Predictive relation between the first 30-minute market return from the previous close and the last 30-minute return of the same regular session."
+Evidence states: "Source match: Primary source unavailable; Data validation: Not assessed; Reproduction: Not attempted; Review: Not assessed"
+Freshness flag: "Needs triage - review date unknown"
+Handoff note: "ES/NQ transfer prohibited: SPY ETF and other ETF results are not futures probabilities. Publisher full text was inaccessible; abstract-level claim only."
+Last edited: "2026-10-30T08:03"
+Last touched by: "Research Lead"
+Market: "SPY (S&P 500 ETF); study also reports the effect in ten other actively traded domestic and international ETFs"
+Missing evidence: "Sample size N; Session/timezone; Timeframe; Outcome/denominator;"
+Queue priority: "3"
+Reproduction status: "Not attempted"
+Research class: "Return anomaly"
+"Sample / period": "High-frequency SPY data, 1993–2013"
+Source: "Gao, Han, Li & Zhou (2018), “Market Intraday Momentum,” Journal of Financial Economics 129(2), 394–414"
+Source audit date: "2026-10-30"
+Source audit status: "Primary source unavailable"
+Source link: "https://doi.org/10.1016/j.jfineco.2018.05.009"
+Source type: "Peer-reviewed paper"
+Use: "Context only"
+Use guidance: "Educational context"
+Value: "The first half-hour return, measured from the previous day's market close, positively predicts the final half-hour return. The relationship is stronger on higher-volatility days, higher-volume days, recession days, and major macroeconomic announcement days."
+Verification: "Seen in secondary source"
+notion_id: "4090ab4c57238113b4a6d3279b1de4f2"
+---
+
+# First-half-hour return predicts last-half-hour return in SPY (Gao et al., 1993–2013)
+
+
