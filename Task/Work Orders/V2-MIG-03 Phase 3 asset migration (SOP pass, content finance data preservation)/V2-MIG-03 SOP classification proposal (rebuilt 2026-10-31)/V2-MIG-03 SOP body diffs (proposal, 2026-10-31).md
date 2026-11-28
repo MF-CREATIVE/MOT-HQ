@@ -29,7 +29,7 @@ Proposal only. MOT compared the live bodies on 2026-10-31. No SOP was edited. Pr
 
 - Under Separation of duties, the sentence "Only the Founder overrides a block" stays.
 - Under Legal and publication control, first bullet: no change needed. It already says do not claim human review that did not happen. The fix belongs in 10 Legal & Compliance (existing Proposed row).
-- Small fix: under GrokBots execution state, add that the Crew bots show Active on the Roster but are uncertified, so the gate remains NOT ACTIVE.
+- Small fix: under agent execution state, add that the Crew bots show Active on the Roster but are uncertified, so the gate remains NOT ACTIVE.
 
 ## 4. X Playbook (not protected)
 
@@ -46,7 +46,7 @@ Proposal only. MOT compared the live bodies on 2026-10-31. No SOP was edited. Pr
 ## 6. Account Standard (protected): conflicts with 2026-10-31 Founder decisions
 
 - Who does what, MOT row: says MOT may not "touch the vault or any account setting". This conflicts with Founder decision [[Founder authorization MOT may log into and use existing MOT accounts]], which lets MOT log into and use existing vault accounts. Proposed: MOT may sign in with existing vault logins for MOT operations; it may not change account settings, recovery, billing or ownership.
-- Bot access: "Owner logins stay with the Founder". Proposed: the Founder keeps an independent copy and stays the owner and recovery path; bots may use vault logins only where a Founder decision allows it; new automation uses scoped tokens (decision [[Credential isolation GrokBot bots share one vault and computer, so keep critical credentials out of it]]).
+- Bot access: "Owner logins stay with the Founder". Proposed: the Founder keeps an independent copy and stays the owner and recovery path; bots may use vault logins only where a Founder decision allows it; new automation uses scoped tokens (decision [[Credential isolation bots share one vault and computer, so keep critical credentials out of it]]).
 - Ownership and identity, rule 1: lists @MindOverTicks. Depends on the handle decision.
 - Open items: replace the Cloudflare line with "Founder decided access 2026-10-31 ([[Founder access confirm sign-in and recovery for Cloudflare and the domain registrar, then run the vault checklist]]); owner recovery checks still pending". Keep the other open items.
 - New Proposed Decision Log row created for this change.

@@ -4,7 +4,7 @@ type: "Posts"
 Affiliate links: false
 Categories: "Liquidity & Execution"
 Format: "Explainer"
-Handoff note: "ChatGPT | Published and independently live-verified with 3 loaded images; Gauge live review and Ledger revenue review reported PASS. GrokBot attempted X publication but connector requires user confirmation card unavailable in GrokBot chat. X not posted. Approved copy/error retained in linked X record [[BLOG-SHARE partial-fills-explained]]; style/cycle must be rechecked before a later post.; indexed 4:57 PM ET 2026-11-09"
+Handoff note: "ChatGPT | Published and independently live-verified with 3 loaded images; Gauge live review and Ledger revenue review reported PASS. The bot attempted X publication but connector requires user confirmation card unavailable in the bot chat. X not posted. Approved copy/error retained in linked X record [[BLOG-SHARE partial-fills-explained]]; style/cycle must be rechecked before a later post.; indexed 4:57 PM ET 2026-11-09"
 Last edited: "2026-11-12T07:23"
 Level: "Basics"
 Live URL: "https://mindoverticks.com/posts/partial-fills-explained/"
@@ -236,13 +236,13 @@ Published on November 3, 2026 7:10 AM at [the canonical article URL](https://min
 
 Gauge reported the final live check PASS on the Partial Fills release. ChatGPT independently verified canonical metadata, the cover and both body images loading at 1200×630, three native tables, one Harris affiliate link with sponsored/nofollow/noopener attributes, and no leaked editorial-handoff text.
 
-GrokBot attempted the X publication. Its connector returned: “Nothing was posted: an X post goes out only after the user confirms it on a draft card, and this conversation can’t show one.” No X post was created. The approved copy and pending style/cycle are retained in [[BLOG-SHARE partial-fills-explained]]. Do not report this article as shared to X or advance the published style cycle until an actual post URL is verified.
+The bot attempted the X publication. Its connector returned: “Nothing was posted: an X post goes out only after the user confirms it on a draft card, and this conversation can’t show one.” No X post was created. The approved copy and pending style/cycle are retained in [[BLOG-SHARE partial-fills-explained]]. Do not report this article as shared to X or advance the published style cycle until an actual post URL is verified.
 
 ## Subject-and-audience editorial revision
 
 Revision author: ChatGPT. Full revised manuscript: [[Partial Fills — editorial revision]]. Assessment and source checks: [[Existing articles — subject and audience editorial review — 2026-11-04]].
 
-Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision. GrokBot was not involved.
+Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision.
 
 ## Sources & claims
 

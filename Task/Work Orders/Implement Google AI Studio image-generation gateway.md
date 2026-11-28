@@ -8,10 +8,10 @@ Blocks:
 Cold archive: false
 Created: "2026-10-30T19:09"
 Last edited: "2026-11-03T21:05"
-Notes: "Do not start until the Founder account setup and secure handoff Work Order is Done. Follow the Google AI Studio — Visual Production & Cost Control SOP. Build an authenticated server-side gateway; keep the Google API credential out of bot-visible context, Notion, GitHub, and frontend code. Integrate gemini-nano-banana-2.1, implement 2K cover default and asset processing, request IDs/idempotency, per-request cost estimates/logging, monthly cap enforcement, 80% alert and 100% hard stop, retries/failure handling, and a kill switch. Do not activate paid production generation until the Founder approves after independent QA."
+Notes: "Cancelled 2026-11-28 (Founder): Fal replaces Google AI Studio for all image generation; see Image Provider. Do not start until the Founder account setup and secure handoff Work Order is Done. Follow the Google AI Studio — Visual Production & Cost Control SOP. Build an authenticated server-side gateway; keep the Google API credential out of bot-visible context, Notion, GitHub, and frontend code. Integrate gemini-nano-banana-2.1, implement 2K cover default and asset processing, request IDs/idempotency, per-request cost estimates/logging, monthly cap enforcement, 80% alert and 100% hard stop, retries/failure handling, and a kill switch. Do not activate paid production generation until the Founder approves after independent QA."
 Reopened: false
 Requested by: "Founder"
-Status: "Queued"
+Status: "Cancelled"
 Type: "Code"
 notion_id: "4090ab4c572381dfbc9ed25e197307b5"
 ---
@@ -24,17 +24,17 @@ Former assigned role: Web Developer. Current accountable triage: MOT. Functional
 
 ## Outcome
 
-A secure, tested server-side image-generation gateway allows authorized GrokBots to request MOT visuals through Google AI Studio without receiving the Google API key.
+A secure, tested server-side image-generation gateway allows authorized bots to request MOT visuals through Google AI Studio without receiving the Google API key.
 
 ## Inputs
 
 - [[Image Provider]]
 - Completed Founder handoff Work Order (dependency)
-- Existing MOT Cloudflare/GitHub architecture and current GrokBot platform capabilities
+- Existing MOT Cloudflare/GitHub architecture and current bot platform capabilities
 
 ## Steps
 
-1. Inspect GrokBot's supported API calling, secret-management, authentication, and network controls. Document any limitation before choosing an architecture.
+1. Inspect the bot's supported API calling, secret-management, authentication, and network controls. Document any limitation before choosing an architecture.
 2. Implement the gateway using a server-side secret binding. Do not expose the Google key to browser clients, bot prompts, shared files, or the repository.
 3. Integrate the supported Gemini API/SDK using model ID `gemini-nano-banana-2.1`.
 4. Enforce request validation, allowed models/resolutions, payload size, per-bot request authentication, rate limits, idempotency, timeouts, bounded retries, and a kill switch.
@@ -55,4 +55,4 @@ A secure, tested server-side image-generation gateway allows authorized GrokBots
 
 ## Stop conditions
 
-If GrokBot cannot securely call the gateway or the platform's shared environment would expose credentials, stop and propose a safer architecture. Do not paste the API key into a bot to work around this limitation.
+If the bot runtime cannot securely call the gateway or the platform's shared environment would expose credentials, stop and propose a safer architecture. Do not paste the API key into a bot to work around this limitation.

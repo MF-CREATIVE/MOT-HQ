@@ -46,7 +46,7 @@ Title field: `Event`. Rows in export: 2; notes written: 1.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Event", Bot
-FROM "MOT-HQ/Dormant/Usage Accounting/Usage Events"
+FROM "Dormant/Usage Accounting/Usage Events"
 WHERE type = "Usage Events"
 ```
 

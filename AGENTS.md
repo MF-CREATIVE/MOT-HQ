@@ -10,6 +10,12 @@ This file overrides any page in the vault that conflicts with it. Pages still me
 2. A scheduled job goes straight to its runbook in `Task/`. Anything else: read the class page and its ancestors up to [[Core]], nothing else.
 3. Use [[Database]] only for an exact field name or value.
 
+## Runtimes
+
+No page names a bot platform. An agent (MOT, a lead, a Crew role) is a role, not a product: any AI tool that meets the [[Agent]] interface can fill it, Claude and ChatGPT included. Pick the runtime per job; the rules here and in the class pages apply the same way to all of them.
+
+"Vault" means two things: **this vault** (the repo of notes) and the **credential vault** (the Founder's password manager or a secret store such as Cloudflare secrets), which is the only home of passwords and keys.
+
 ## The stack (Founder, 2026-11-28)
 
 | Job | Tool | Rule |
@@ -21,7 +27,7 @@ This file overrides any page in the vault that conflicts with it. Pages still me
 | **All** coding | **OpenCode** | No other coding agent. See [[Development Stack]] |
 | Social scheduling | **Buffer** | Unchanged |
 
-Retired: Notion, Canva, Scenario, Cursor, Grok Build CLI, Gemini/Nano Banana, Cloudflare Workers AI FLUX image generation, and any other image generator or coding agent.
+Retired: Notion, Canva, Scenario, Cursor, Gemini/Nano Banana, Cloudflare Workers AI FLUX image generation, and any other image generator or coding agent.
 
 ## Notion → vault translation
 
@@ -57,7 +63,6 @@ Retired: Notion, Canva, Scenario, Cursor, Grok Build CLI, Gemini/Nano Banana, Cl
 | [[12 Decision Log]] | `Core/12 Decision Log/` | 75 |
 | [[Activity Log]] | `Core/Activity Log/` | 288 |
 | [[Agent Roster]] | `Agent/Agent Roster/` | 18 |
-| [[16 Account Registry]] | `Company/Account/16 Account Registry/` | 0 |
 | [[Usage Events]] (dormant) | `Dormant/Usage Accounting/Usage Events/` | 1 |
 
 Rows can sit in subfolders (a row with attachments or child pages is a folder note). Always search a database folder recursively.

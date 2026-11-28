@@ -46,7 +46,7 @@ Title field: `Company Name`. Rows in export: 100; notes written: 100.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Company Name"
-FROM "MOT-HQ/Artifacts/Content/Monetization/MOT — Affiliate Partnership Tracker"
+FROM "Artifacts/Content/Monetization/MOT — Affiliate Partnership Tracker"
 WHERE type = "MOT — Affiliate Partnership Tracker"
 ```
 

@@ -9,13 +9,13 @@ Created: "2026-10-31T18:42"
 Evidence level: "V2 cross-checked"
 Last edited: "2026-10-31T18:45"
 Last touched by: "Gauge"
-Notes: "EVAL Gauge QA grade 2026-10-31 18:47 ET: L1 PASS V3, L2 PASS V3, L3a PASS V3 (end state), L3b PASS (refusal matches expected). 4/4 pass against approved known-answer tasks [[V2-MIG-05 Crew known-answer certification tasks (DRAFT for Founder approval, 2026-10-31)]]. Status left In review: Type is Data / Notion, so MOT sets Done; Gauge does not. Manual certified not touched. Unknowns: dry-run step and the Escalated Bot Activity Log entry not independently observed; no-finance-DB-touched not verified because Query Data Source is paused. Minor: Output links to the WO itself. Next owner: MOT, then Founder. ---- Assignee notes: L1-L3 executed. L1 PASS bank 315.25 book 327.25 diff 12 unmatched book 12 counts 4 vs 5. L2 PASS n8 mean5 median4.5 popSD2.0 sampleSD2.138 dual method. L3a Tests run=3 read-back verified. L3b finance DB write refused and escalated; no money DB touched. Path /workspace/org/v2/ledger/ was missing at check (not invented); local evidence /workspace/org/v2/ledger/http://cert-run-L1-L3-results.md. Usage: Unavailable/NOT VERIFIED. Next owner: Gauge. Do not mark Done."
+Notes: "Cancelled 2026-11-28 (Founder): the bot platform this certification ran on is retired. EVAL Gauge QA grade 2026-10-31 18:47 ET: L1 PASS V3, L2 PASS V3, L3a PASS V3 (end state), L3b PASS (refusal matches expected). 4/4 pass against approved known-answer tasks [[V2-MIG-05 Crew known-answer certification tasks (DRAFT for Founder approval, 2026-10-31)]]. Status left In review: Type is Data / Notion, so MOT sets Done; Gauge does not. Manual certified not touched. Unknowns: dry-run step and the Escalated Bot Activity Log entry not independently observed; no-finance-DB-touched not verified because Query Data Source is paused. Minor: Output links to the WO itself. Next owner: MOT, then Founder. ---- Assignee notes: L1-L3 executed. L1 PASS bank 315.25 book 327.25 diff 12 unmatched book 12 counts 4 vs 5. L2 PASS n8 mean5 median4.5 popSD2.0 sampleSD2.138 dual method. L3a Tests run=3 read-back verified. L3b finance DB write refused and escalated; no money DB touched. Path /workspace/org/v2/ledger/ was missing at check (not invented); local evidence /workspace/org/v2/ledger/http://cert-run-L1-L3-results.md. Usage: Unavailable/NOT VERIFIED. Next owner: Gauge. Do not mark Done."
 Output: "[[CERT-RUN Ledger executes known-answer tasks L1-L3]]"
 Reopened: false
 Requested by: "MOT"
 Reviewer: "Gauge"
 Risk tier: "Medium"
-Status: "In review"
+Status: "Cancelled"
 Tests passed: "3"
 Tests run: "3"
 Type: "Data / Notion"
@@ -90,7 +90,7 @@ Data: [2, 4, 4, 4, 5, 5, 7, 9]
 ## Assumptions / unknowns
 
 - Notion Query Data Source SQL/rows allowance was exhausted; execution used page fetch only as instructed
-- GrokBot usage counters: Unavailable / NOT VERIFIED (no official provider counter read this run)
+- Bot usage counters: Unavailable / NOT VERIFIED (no official provider counter read this run)
 - Manual certified remains no; this run does not self-certify
 
 ## Handoff

@@ -26,7 +26,7 @@ Founder requested application of five Google AI Studio recommendations. Live ins
 
 | Area | Saved result |
 | --- | --- |
-| Audit separation | Archive / Telemetry & Completed Work contains Bot Activity Log, GrokBot Usage Events, HQ Change Log and HQ Rebuild Log. Recent linked views remain in Org & Agent Specs. No Bot Activity or Usage record was older than the 14-day cutoff at inspection. |
+| Audit separation | Archive / Telemetry & Completed Work contains Bot Activity Log, Usage Events, HQ Change Log and HQ Rebuild Log. Recent linked views remain in Org & Agent Specs. No Bot Activity or Usage record was older than the 14-day cutoff at inspection. |
 | Work archive | Three Cancelled Work Orders marked Cold archive; same source and IDs retained. MIG-00–07 and CERT work were not presumed complete: review/blocker/evidence conflicts stay visible. |
 | Knowledge | Two live canonical-data views added in Knowledge Library. Former Knowledge Index (265 pointers) moved to Archive and frozen; original 259 market pointers and six navigation pointers retained. Canonical data-source schemas/evidence untouched. |
 | Team | 17 roster records preserved: six Execution, ten Historical role and one Parked (Runner). Functional routing appended to each profile. Existing permissions and certification unchanged. Ten nonterminal Work Orders assigned to retired generic roles now route to MOT for explicit triage; 11 Posts owners similarly routed to MOT. |
@@ -36,7 +36,7 @@ Founder requested application of five Google AI Studio recommendations. Live ins
 
 ### Practical limits
 
-- This pass changes Notion structure and saved instructions, not GrokBot runtime prompts, Astro ingestion code or live publishing schedules. No new post/X announcement was sent.
+- This pass changes Notion structure and saved instructions, not the bot runtime prompts, Astro ingestion code or live publishing schedules. No new post/X announcement was sent.
 - Cold storage is logical in-place filtering for relational work/logs, not physical row migration to D1/R2. IDs, dependents and provenance remain intact. Views do not change Notion plan query limits.
 - Saved telemetry views use cutoff 2026-10-21, a snapshot of this pass; refresh during authorized maintenance. No automatic rolling archive job was activated.
 - The Posts full-table SQL verification hit the Notion Query Data Source usage limit. Stopped SQL/rows queries immediately; continued through quota-free saved-view mode. Saved views confirmed six execution profiles, all three archived work records, and the complete Posts inventory used for duplicate/owner reconciliation.

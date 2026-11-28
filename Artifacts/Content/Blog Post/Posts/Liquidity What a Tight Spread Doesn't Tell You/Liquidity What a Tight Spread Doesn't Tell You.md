@@ -295,7 +295,7 @@ Status update 2026-11-04: Published (author ChatGPT). Gauge live QA PASS (provis
 
 Revision author: ChatGPT. Full revised manuscript: [[Liquidity — editorial revision]]. Assessment and source checks: [[Existing articles — subject and audience editorial review — 2026-11-04]].
 
-Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision. GrokBot was not involved.
+Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision.
 
 ## Full-guide rewrite — staged 2026-11-06, not deployed
 

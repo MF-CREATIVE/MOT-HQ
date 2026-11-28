@@ -30,7 +30,7 @@ Responsibility mapping supersedes earlier routing in this row. Existing grants, 
 
 ## Compliance gate — final editorial QA
 
-At Final QA, apply Legal and the GrokBots risk-tier gate to the assembled article, charts, title, metadata, images, excerpts and social adaptations. Require evidence-backed PASS before authorized release. Tier 1 may proceed after a complete PASS; Tier 2 needs enhanced source, calculation, rights and disclosure checks and must HOLD on material uncertainty; Tier 3 requires qualified counsel or an authorized responsible-person decision. Never describe a human review as completed unless it occurred. Do not approve a claim solely because its source URL exists or an AI confidence score is high.
+At Final QA, apply Legal and the risk-tier gate to the assembled article, charts, title, metadata, images, excerpts and social adaptations. Require evidence-backed PASS before authorized release. Tier 1 may proceed after a complete PASS; Tier 2 needs enhanced source, calculation, rights and disclosure checks and must HOLD on material uncertainty; Tier 3 requires qualified counsel or an authorized responsible-person decision. Never describe a human review as completed unless it occurred. Do not approve a claim solely because its source URL exists or an AI confidence score is high.
 
 ## Current retrieval protocol — controlling instruction
 

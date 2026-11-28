@@ -19,8 +19,8 @@ title: "Development Stack"
 
 - **Fal for all generation.** Covers, illustrations, X and Pinterest art, any video. No Gemini, Nano Banana, Workers AI FLUX, ChatGPT images, Canva generation, Scenario, Midjourney or anything else.
 - **Deterministic graphics are code, not generation.** Charts, data, numbers, labels, typography and the logo lockup are drawn in code (rule F1 in [[Content]]), and that code is written with OpenCode. Fal never draws data or the logo.
-- **OpenCode for all coding.** Any agent that writes or edits code runs it through OpenCode (terminal, desktop or `opencode run` in automation) with Claude or ChatGPT as the model. No Cursor, Grok Build CLI, Codex or other coding agent. The repo's `AGENTS.md` is OpenCode's project rules file.
-- **Retired:** Notion (replaced by this vault), Canva, Scenario, Cursor, Grok Build CLI, Google AI Studio / Gemini image models, Cloudflare Workers AI image generation (`mot-imagegen-staging`, FREE-GEN v1).
+- **OpenCode for all coding.** Any agent that writes or edits code runs it through OpenCode (terminal, desktop or `opencode run` in automation) with Claude or ChatGPT as the model. No Cursor, Codex or other coding agent. The repo's `AGENTS.md` is OpenCode's project rules file.
+- **Retired:** Notion (replaced by this vault), Canva, Scenario, Cursor, Google AI Studio / Gemini image models, Cloudflare Workers AI image generation (`mot-imagegen-staging`, FREE-GEN v1).
 
 ## Where older pages disagree
 

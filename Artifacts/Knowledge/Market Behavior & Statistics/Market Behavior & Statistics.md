@@ -63,7 +63,7 @@ Title field: `Statistic`. Rows in export: 520; notes written: 520.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Statistic"
-FROM "MOT-HQ/Artifacts/Knowledge/Market Behavior & Statistics"
+FROM "Artifacts/Knowledge/Market Behavior & Statistics"
 WHERE type = "Market Behavior & Statistics"
 ```
 

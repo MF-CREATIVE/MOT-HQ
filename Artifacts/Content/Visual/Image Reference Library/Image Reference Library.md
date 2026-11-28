@@ -35,7 +35,7 @@ Title field: `Name`. Rows in export: 14; notes written: 14.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Name", Date
-FROM "MOT-HQ/Artifacts/Content/Visual/Image Reference Library"
+FROM "Artifacts/Content/Visual/Image Reference Library"
 WHERE type = "Image Reference Library"
 ```
 

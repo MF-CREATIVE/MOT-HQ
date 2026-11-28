@@ -27,7 +27,7 @@ Title field: `Entry`. Rows in export: 288; notes written: 288.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Entry", Action, Bot, Logged
-FROM "MOT-HQ/Core/Activity Log"
+FROM "Core/Activity Log"
 WHERE type = "Activity Log"
 ```
 
@@ -135,7 +135,7 @@ WHERE type = "Activity Log"
 - [[Gauge grades recorded; Anvil CERT-RUN reopened; MIG-00 reviewer Gauge; R3 pack]]
 - [[Gauge QA follow-up CF ratify row, MIG-02 packet, MIG-03 reopened, MIG-05 grades]]
 - [[HQ Change Log entry for evening run edits; Library index reviewed]]
-- [[HQ cleanup Database Index and GrokBot roadmap]]
+- [[HQ cleanup Database Index and bot roadmap]]
 - [[Index new post run 1 index requested, 2 already indexed]]
 - [[Index new post run 2026-11-10 1 index requested, 2 already indexed]]
 - [[Index new post run 3 URLs inspected, all already on Google]]

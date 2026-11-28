@@ -44,7 +44,7 @@ Title field: `Work order`. Rows in export: 55; notes written: 55.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Work order", "Assigned to"
-FROM "MOT-HQ/Task/Work Orders"
+FROM "Task/Work Orders"
 WHERE type = "Work Orders"
 ```
 
@@ -64,7 +64,7 @@ WHERE type = "Work Orders"
 - [[CERT-RUN Ledger executes known-answer tasks L1-L3]]
 - [[CERT-RUN Pixel executes known-answer tasks P1-P3]]
 - [[CERT-RUN Runner executes known-answer tasks R1-R3]]
-- [[Connect ChatGPT Work to blog source and GrokBot deployment knowledge]]
+- [[Connect ChatGPT Work to blog source and deployment knowledge]]
 - [[Daily blog post develop at 12 00 AM (available for review), deploy at 8 00 AM ET (standing automation)]]
 - [[Daily social posts 6 X posts at 12 00 AM ET, blog share 8 10 AM, Pinterest pin 8 20 AM, image post 8 00 PM (standing automation)]]
 - [[Draft platform-specific affiliate, sponsorship and AI disclosure checks for Social Lead]]

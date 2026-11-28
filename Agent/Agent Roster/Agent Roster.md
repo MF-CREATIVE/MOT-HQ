@@ -37,7 +37,7 @@ Title field: `Bot`. Rows in export: 18; notes written: 18.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Bot"
-FROM "MOT-HQ/Agent/Agent Roster"
+FROM "Agent/Agent Roster"
 WHERE type = "Agent Roster"
 ```
 

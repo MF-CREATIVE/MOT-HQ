@@ -32,7 +32,7 @@ Title field: `Name`. Rows in export: 1; notes written: 1.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Name"
-FROM "MOT-HQ/Artifacts/Content/Monetization/06 Resources & Affiliates"
+FROM "Artifacts/Content/Monetization/06 Resources & Affiliates"
 WHERE type = "06 Resources & Affiliates"
 ```
 

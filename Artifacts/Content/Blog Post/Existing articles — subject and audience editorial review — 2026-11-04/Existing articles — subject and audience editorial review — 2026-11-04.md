@@ -5,7 +5,7 @@ notion_id: "40e0ab4c572381ad8915fa25af865ac5"
 
 # Existing articles — subject and audience editorial review — 2026-11-04
 
-Prepared by ChatGPT, November 4, 2026. **Eight published articles assessed and revised; staged, not deployed.** No GrokBot involvement.
+Prepared by ChatGPT, November 4, 2026. **Eight published articles assessed and revised; staged, not deployed.**
 
 The standard is subject- and audience-specific value. Seven current articles serve Basics readers; the disposition-effect article serves Core readers interpreting behavioral research. This collection does not need artificial Advanced labels or a forced historical format.
 

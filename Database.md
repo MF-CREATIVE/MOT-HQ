@@ -21,7 +21,7 @@ The live schema is authoritative for writes. If a required name is missing or a 
 
 ## Registry
 
-13 data sources: 12 operating, 1 telemetry. Nothing else is live: GLOBEX, 13 Dashboard Feeds, the finance databases (14, 15, 17, 18), Usage Events, Daily Usage Reviews, Agent Certification Registry, Knowledge Index and the parked accounting databases are deleted. Reconstructed schemas are flagged in Traps.
+13 data sources at the 2026-11-08 count (16 Account Registry deleted 2026-11-28). Nothing else is live: GLOBEX, 13 Dashboard Feeds, the finance databases (14, 15, 17, 18), Usage Events, Daily Usage Reviews, Agent Certification Registry, Knowledge Index and the parked accounting databases are deleted. Reconstructed schemas are flagged in Traps.
 
 ### Content
 
@@ -50,12 +50,6 @@ Article text and images are not in Notion: each post is one file, `posts/&lt;slu
 | Work Orders | `3a635e9e-e87c-4968-ba86-b95a8059ef2d` | Work order | Queued → In progress → In review → Done. Side: Blocked, Cancelled | Done, Cancelled, or Cold archive | Task |
 | 12 Decision Log | `838cf203-f11d-4feb-9d22-80ea8b0c8f46` | Decision | Open or Proposed → Decided. Side: Superseded. Agents create Proposed or Open only; Founder or MOT decides | Decided, Superseded | Core |
 | Agent Roster | `02300f5e-4bde-455a-9c3a-ba3df50aa8c0` | Bot | Spec drafted → Approved → Deployed → Active. Side: Paused. Profile class: Execution, Parked, Historical role | Not a queue; read your own row | Agent |
-
-### Accounts
-
-| Database | Data source ID | Title property | Flow | Leaves queue at | Class |
-| --- | --- | --- | --- | --- | --- |
-| 16 Account Registry | `2974eb63-1bf3-494a-9501-31962cb3b2b8` | Service | Planned → Active → Needs attention → Retired. Provisioning checks: Not started → Partly checked → Complete | Retired | Account |
 
 ### Telemetry
 
@@ -98,12 +92,11 @@ Dual relations update both sides; one-way relations do not create a back-link.
 - **"Series" means two things.** The Series title property, and the Posts relation.
 - **No Status** on Market Statistics or 06 Resources & Affiliates. Use Verification and Affiliate status.
 - **Books have one record:** a Library Sources row. 06 holds no book rows.
-- **Dates differ.** Posts: Publish date. X Posts: Scheduled for. Work Orders: Due. Decision Log: Date. Market Statistics: Checked. Library Sources: Last checked. Agent Roster: Certified on. 16: Owner access last verified, Last security review, Renewal date, Trial ends, Cancel by.
+- **Dates differ.** Posts: Publish date. X Posts: Scheduled for. Work Orders: Due. Decision Log: Date. Market Statistics: Checked. Library Sources: Last checked. Agent Roster: Certified on.
 - **Never write automatic fields:** Last edited, Created (Work Orders), Logged (Activity Log).
 - **No dashboard.** The Founder dashboard app and 13 Dashboard Feeds were deleted 2026-11-08.
 - **Requested by** has no Crew agents but includes Architect. **Last touched by, Proposed by, Bot** include Architect. **Owner, Assigned to** never do.
 - **Retired options.** The Activity Log Database field keeps options for deleted databases (13 Dashboard Feeds, 14, 15, 17, 18, the MOT | set) for old rows. Do not use them.
-- **Unverified is a value, not a blank,** on Account holder, MFA, Owner recovery and Export status (16). Write it when a fact is unchecked.
 - **Select options cannot contain commas.** Forsburg Holdings, LLC is written Forsburg Holdings LLC.
 - **Reconstructed schemas: verify before writes.** Library Sources, Market Statistics, 06 and 16.
 - **Historical names remain** on old records and in Owner, Assigned to and Bot options: retired role names and Runner. Do not assign new work to them.
@@ -134,18 +127,7 @@ Case-sensitive. For any select not listed (Glossary Category, Library Sources To
 | Risk tier | Work Orders | Low · Medium · High · Protected |
 | Area | 12 Decision Log | Brand · Content · Site · Social · Revenue · Legal · Ops · Org |
 | Action | Activity Log | Created · Status change · Handoff · Bulk write · Blocked · Escalated · Error · Drill |
-| Database | Activity Log | Posts · Series · X Posts · 05 Glossary · 06 Resources & Affiliates · Library Sources · Market Statistics · Work Orders · 12 Decision Log · Agent Roster · 16 Account Registry · Page (non-database). Other options are retired |
-| Status | 16 | Planned · Active · Needs attention · Retired |
-| Provisioning checks | 16 | Not started · Partly checked · Complete (Founder only) |
-| MFA | 16 | Unverified · Off · App · SMS · Passkey or key |
-| Owner recovery | 16 | Unverified · Owner-controlled and tested · Owner-controlled untested · Not owner-controlled |
-| Account holder | 16 | Unverified · Founder personally · Forsburg Holdings LLC · New LLC (when formed) |
-| Category | 16 | Domain and DNS · Hosting and build · Email · Social · Analytics and SEO · Affiliate and monetization · Payments and banking · Dev and repo · AI and bots · Productivity |
-| Billing interval | 16 | Monthly · Yearly · Usage-based · One-time · Free |
-| Spend authorization | 16 | None · Founder approves each · Standing limit set by Founder |
-| Criticality | 16 | Critical · Important · Minor |
-| Export status | 16 | Unverified · Exported and restore-tested · Not possible |
-| Responsible bot | 16 | The agent names above, without Founder |
+| Database | Activity Log | Posts · Series · X Posts · 05 Glossary · 06 Resources & Affiliates · Library Sources · Market Statistics · Work Orders · 12 Decision Log · Agent Roster · Page (non-database). Other options are retired |
 
 ## Common queries
 
@@ -159,8 +141,6 @@ Case-sensitive. For any select not listed (Glossary Category, Library Sources To
 | One post's full context | Posts | The row, its body, then each page in Series, Sources, Statistics used, Glossary terms, Work orders |  |
 | Is this number verified | Market Statistics | Statistic contains the keyword. Read Verification, Value, Sample / period, Source link, Caveats |  |
 | Find a row by name | That data source | Its title property equals the name |  |
-| Accounts needing attention | 16 | Needs attention, or Owner recovery = Unverified on a Critical row | Last edited, oldest first |
-| Renewals, next 30 days | 16 | Renewal date, Trial ends or Cancel by within 30 days | Renewal date |
 
 ## Market Statistics fields and views
 

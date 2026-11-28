@@ -60,7 +60,6 @@ Core                      base class of everything
 | Glossary Term | 05 Glossary |
 | Monetization | 06 Resources & Affiliates, MOT — Affiliate Partnership Tracker |
 | Knowledge | Library Sources, Market Behavior & Statistics |
-| Account | 16 Account Registry |
 
 Every change: [[HQ Change Log]].
 

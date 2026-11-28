@@ -33,7 +33,7 @@ Title field: `Term`. Rows in export: 1194; notes written: 1194.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Term", Level
-FROM "MOT-HQ/Artifacts/Content/Glossary Term/05 Glossary"
+FROM "Artifacts/Content/Glossary Term/05 Glossary"
 WHERE type = "05 Glossary"
 ```
 

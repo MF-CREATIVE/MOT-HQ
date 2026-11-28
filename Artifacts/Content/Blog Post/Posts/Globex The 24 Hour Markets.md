@@ -32,7 +32,7 @@ notion_id: "4070ab4c57238191989fc9a3d2364076"
 
 Revision author: ChatGPT. Full revised manuscript: [[Globex — editorial revision]]. Assessment and source checks: [[Existing articles — subject and audience editorial review — 2026-11-04]].
 
-Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision. GrokBot was not involved.
+Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision.
 
 ## Sources & claims
 

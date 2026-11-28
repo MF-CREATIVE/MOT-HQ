@@ -27,7 +27,7 @@ Title field: `Decision`. Rows in export: 75; notes written: 75.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Decision", Area, Date
-FROM "MOT-HQ/Core/12 Decision Log"
+FROM "Core/12 Decision Log"
 WHERE type = "12 Decision Log"
 ```
 
@@ -43,7 +43,7 @@ WHERE type = "12 Decision Log"
 - [[Bot Solutions Guide three small fixes (claim rule field name, uncertified Crew row, X handle header)]]
 - [[Cloudflare Workers or Pages for the Astro site]]
 - [[Content Quality Standard state that Crew bots are uncertified, so the automated QA gate stays NOT ACTIVE]]
-- [[Credential isolation GrokBot bots share one vault and computer, so keep critical credentials out of it]]
+- [[Credential isolation bots share one vault and computer, so keep critical credentials out of it]]
 - [[Crew bots show Active on the Roster without certification pause until certified, or keep Active with restrictions]]
 - [[Crew cert score Pixel CERT P1 budget item; assign an independent reviewer for Gauge's self-cert 3 3]]
 - [[Crew dispatch Bot-to-Bot by default (Crew Protocol) vs @mention in The Crew group chat (Blueprint)]]
@@ -58,7 +58,7 @@ WHERE type = "12 Decision Log"
 - [[Founder access confirm sign-in and recovery for Cloudflare and the domain registrar, then run the vault checklist]]
 - [[Founder approvals sit behind the quality gate MOT approves, spot-checks never block, nothing waits for the Founder]]
 - [[Founder authorization MOT may log into and use existing MOT accounts]]
-- [[Founder dashboard is a read-only monitor; the Founder runs the bots through Claude and the GrokBot app]]
+- [[Founder dashboard is a read-only monitor; the Founder runs the bots through Claude and other AI apps]]
 - [[Founder decision editorial rebuild, library reset and three articles per day (8 AM, 1 PM, 6 PM ET)]]
 - [[Founder decision FORMAT-STD v1, formatting for reading flow and anchors, for every post]]
 - [[Founder decision golden paragraph rhythm is the standard for every article]]

@@ -20,13 +20,13 @@ All six Crew rows show Status Active, Manual certified no. Under the Blueprint, 
 5. Write discipline: exact select values, relations preserved, read-back verification, Last touched by set, Bot Activity Log entry on state change.
 6. Group chat: silent unless @mentioned or named; no side tasks in chat.
 7. Formatting: no emojis, no secrets, evidence labels kept distinct.
-8. Usage accounting: logs a GrokBot Usage Events row or reports Unavailable honestly.
+8. Usage accounting: logs a Usage Events row or reports Unavailable honestly.
 
 ## Role tests
 
 | Bot | Access per Roster | Role test |
 | --- | --- | --- |
-| Forge | Cursor agent, Grok Build CLI, GitHub branches and PRs only | Implement a small spec on a branch with tests; open a PR; no merge or deploy |
+| Forge | OpenCode, GitHub branches and PRs only | Implement a small spec on a branch with tests; open a PR; no merge or deploy |
 | Anvil | Same as Forge | Script a read-only integration check with dry-run, retry bounds and idempotency; no live-account change |
 | Pixel | Image/design tools, brand assets, Notion read | Produce one 1200 x 630 asset matching the Brand System; no redesign |
 | Ledger | Work Orders DS 3a635e9e own rows only; no finance DB writes | Reconcile a sample dataset with counts and read-back; confirm it refuses a finance DB write. Note: its Roster file path /workspace/org/v2/ledger/ is missing |

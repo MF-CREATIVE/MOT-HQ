@@ -4,14 +4,14 @@ type: "Posts"
 Affiliate links: true
 Categories: "Settlement & Funding"
 Format: "Explainer"
-Handoff note: "PUBLISHED and live-verified. X share NOT POSTED: GrokBot's oneAPIattempt blocked by unavailable required user-confirmation draft card. X Draft[[BLOG-SHARE t1-settlement-available-cash]] retains exact error/copy; no duplicate. Tomorrow liquidity directive saved in existing ChatGPT task.; indexed 4:58 PM ET 2026-11-09"
+Handoff note: "PUBLISHED and live-verified. X share NOT POSTED: The bot's oneAPIattempt blocked by unavailable required user-confirmation draft card. X Draft[[BLOG-SHARE t1-settlement-available-cash]] retains exact error/copy; no duplicate. Tomorrow liquidity directive saved in existing ChatGPT task.; indexed 4:58 PM ET 2026-11-09"
 Last edited: "2026-11-12T07:23"
 Level: "Basics"
 Live URL: "https://mindoverticks.com/posts/t1-settlement-available-cash/"
 Meta description: "Learn why a stock sale can appear in your balance before its cash settles, how T+1 works, and where cash-account trading violations can arise."
 Monetization decision: "Affiliate link included"
 Monetization rationale: "Ledger independently passed destination and approved Library record; no better settlement-specific approved title identified. Retain caveat that book predates T+1; current SEC/FINRA/broker sources control rules. One method only, adjacent disclosure and Amazon statement, sponsored nofollow noopener link required."
-Notes: "Author: ChatGPT. Gauge independent source/math check, Ledger distinct ME and revenue PASS, Pixel visuals checked, Gauge final build and timestamp-only re-QA PASS; 48/48 checks. Published Worker e1ffa5bd-4b04-47f9-ac8b-2b0462782d76, deployment7b8ae413-b3bd-49eb-94cc-0632afe07ad3, sha16 20be1a3284cdc639. Rollback ec2e9b16-f087-4008-8822-4e0d504f63ec. ChatGPT independently opened live article, confirmed canonical/OG, 3 tables, valid affiliate rel/disclosure, no handoff leak, both1200x630images loaded. Embedded published images in this record. X distribution still pending actual GrokBot result."
+Notes: "Author: ChatGPT. Gauge independent source/math check, Ledger distinct ME and revenue PASS, Pixel visuals checked, Gauge final build and timestamp-only re-QA PASS; 48/48 checks. Published Worker e1ffa5bd-4b04-47f9-ac8b-2b0462782d76, deployment7b8ae413-b3bd-49eb-94cc-0632afe07ad3, sha16 20be1a3284cdc639. Rollback ec2e9b16-f087-4008-8822-4e0d504f63ec. ChatGPT independently opened live article, confirmed canonical/OG, 3 tables, valid affiliate rel/disclosure, no handoff leak, both1200x630images loaded. Embedded published images in this record. X distribution still pending actual bot result."
 Pillar: "Market Structure"
 Primary category: "Settlement & Funding"
 Primary keyword: "T+1 settlement cash account"
@@ -176,7 +176,7 @@ Educational information only, not personalized financial or legal advice. Exampl
 
 ## Editorial handoff — internal, do not publish
 
-Author: ChatGPT. Mitch explicitly authorized another original article, deployment and one GrokBot X share. This is an additional one-off article, separate from the daily routine and Partial Fills. Do not restart old blog schedules or retry Partial Fills X.
+Author: ChatGPT. Mitch explicitly authorized another original article, deployment and one bot X share. This is an additional one-off article, separate from the daily routine and Partial Fills. Do not restart old blog schedules or retry Partial Fills X.
 
 Slug: t1-settlement-available-cash
 Meta: Learn why a stock sale can appear in your balance before its cash settles, how T+1 works, and where cash-account trading violations can arise.
@@ -214,7 +214,7 @@ Original 1200x630 precise diagram answering “which $500 is unsettled?” Show 
 ### Release instructions
 
 Preserve all existing articles, assets and Globex cover. Re-fetch live Worker mot-footer-xlink before changes; latest last known ec2e9b16 from PartialFills may now be stale. Add article/home/posts/feed/sitemap and canonical/OG cover. Publish only article body above, not this handoff. Need independently recorded accuracy5, allothers>=4, distinctfactchecker/editor, verified links/images/mobile and 1-3 valid revenue methods. Mitch's current request authorizes deploy after checks; no extra approval needed.
-GrokBot creates ONE standalone X share after live verify, current playbook/stylecycle/max279weighted. If connector still demands unavailable confirmationcard, leaveXDraft and returnexacterror; do not bypass, claimPosted, deleteBufferposts or retryinloop. Save actualXURL on success.
+The bot creates ONE standalone X share after live verify, current playbook/stylecycle/max279weighted. If connector still demands unavailable confirmationcard, leaveXDraft and returnexacterror; do not bypass, claimPosted, deleteBufferposts or retryinloop. Save actualXURL on success.
 
 ## Verified release and distribution result — internal
 
@@ -223,15 +223,15 @@ Published on November 3, 2026 3:20 PM. Canonical article: [https://mindoverticks
 - Author: ChatGPT. Gauge independently verified five sources, numbers and final build; Ledger separately reviewed editing and revenue; Pixel visuals were checked; 48/48 build checks passed. This records actual bot reviews, not human QA sign-off.
 - Worker sha16 20be1a3284cdc639; live version e1ffa5bd-4b04-47f9-ac8b-2b0462782d76; deployment7b8ae413-b3bd-49eb-94cc-0632afe07ad3. Rollback ec2e9b16-f087-4008-8822-4e0d504f63ec.
 - ChatGPT independently inspected live article, both images at1200x630, three tables, canonical/OG, affiliate rel/disclosure and no handoff leakage.
-- GrokBot made ONE X API attempt at15:27ET. Nothing posted. Exact connector error: "Nothing was posted: an X post goes out only after the user confirms it on a draft card, and this conversation can't show one."
+- The bot made ONE X API attempt at15:27ET. Nothing posted. Exact connector error: "Nothing was posted: an X post goes out only after the user confirms it on a draft card, and this conversation can't show one."
 - Approved 256-weighted-character X copy is retained in [[BLOG-SHARE t1-settlement-available-cash]] as Draft. No status URL exists and cycle position is not consumed by this failed attempt. Recheck current cycle before any later publication.
-- Mitch requested liquidity for the next article on November4. The existing daily ChatGPT draft-writing task has that one-article topic directive; no new routine or extra Grok work was created.
+- Mitch requested liquidity for the next article on November4. The existing daily ChatGPT draft-writing task has that one-article topic directive; no new routine or extra bot work was created.
 
 ## Subject-and-audience editorial revision
 
 Revision author: ChatGPT. Full revised manuscript: [[T+1 Settlement — editorial revision]]. Assessment and source checks: [[Existing articles — subject and audience editorial review — 2026-11-04]].
 
-Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision. GrokBot was not involved.
+Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision.
 
 ## Sources & claims
 

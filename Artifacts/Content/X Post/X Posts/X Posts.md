@@ -38,7 +38,7 @@ Title field: `Post`. Rows in export: 211; notes written: 211.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Post", Format
-FROM "MOT-HQ/Artifacts/Content/X Post/X Posts"
+FROM "Artifacts/Content/X Post/X Posts"
 WHERE type = "X Posts"
 ```
 

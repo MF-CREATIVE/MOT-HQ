@@ -47,7 +47,7 @@ Title field: `Source`. Rows in export: 625; notes written: 625.
 
 ```dataview
 TABLE WITHOUT ID file.link AS "Source"
-FROM "MOT-HQ/Artifacts/Knowledge/Library Sources"
+FROM "Artifacts/Knowledge/Library Sources"
 WHERE type = "Library Sources"
 ```
 

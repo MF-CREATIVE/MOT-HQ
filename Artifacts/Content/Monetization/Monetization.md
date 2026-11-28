@@ -57,7 +57,7 @@ Methods: Amazon Associates book or resource link; approved software affiliate; p
 
 ## Attributes: programs
 
-- Amazon Associates: live posts use tag mindovertic0e-20; never use the older mindovertic0a-20. Account status lives in 16 Account Registry.
+- Amazon Associates: live posts use tag mindovertic0e-20; never use the older mindovertic0a-20.
 - No approved display-ad program is live, so in practice a post needs an approved book, affiliate or tip to meet the 1 to 3 rule.
 - TradingView Partner Program: held pending Founder and counsel review. Whether free widgets may run on a monetized site is unresolved (Legal; Decision Log). Never put referral links in widget attribution or HTML.
 

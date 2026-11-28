@@ -27,7 +27,7 @@ Rebuilt by MOT on 2026-10-31 at about 6:30 PM ET from live Notion and connector 
 
 - Account-use authorization for existing vault accounts: [[Founder authorization MOT may log into and use existing MOT accounts|Founder authorization: MOT may log into and use existing MOT accounts]]
 - Cloudflare and domain access (recovery checks still Founder-only): [[Founder access confirm sign-in and recovery for Cloudflare and the domain registrar, then run the vault checklist|Founder access: confirm sign-in and recovery for Cloudflare and the domain registrar, then run the vault checklist]]
-- Credential isolation, hybrid vault plus scoped tokens: [[Credential isolation GrokBot bots share one vault and computer, so keep critical credentials out of it|Credential isolation: GrokBot bots share one vault and computer, so keep critical credentials out of it]]
+- Credential isolation, hybrid vault plus scoped tokens: [[Credential isolation bots share one vault and computer, so keep critical credentials out of it|Credential isolation: bots share one vault and computer, so keep critical credentials out of it]]
 - Founder declined for now (2026-10-31): Email Routing destination changes, a scoped Cloudflare token, and registrar lookup.
 - 13 other Decision Log items remain Proposed or Open.
 
@@ -53,4 +53,4 @@ Rebuilt by MOT on 2026-10-31 at about 6:30 PM ET from live Notion and connector 
 
 - GitHub repo baseline: not checked this pass; previously the connector could not reach the repo.
 - Original snapshot contents, patch diffs and Runner and Ledger audit files are lost; only their Work Order summaries survive.
-- GrokBot usage counters: no measurable source, so no Usage Events rows were logged.
+- Bot usage counters: no measurable source, so no Usage Events rows were logged.

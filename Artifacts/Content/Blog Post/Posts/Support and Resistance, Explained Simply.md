@@ -4,7 +4,7 @@ type: "Posts"
 Affiliate links: true
 Categories: "Support & Resistance"
 Format: "Explainer"
-Handoff note: "CURRENT COVER v4 — ChatGPT directly improved/deployed on2026-11-03 at Mitch's request, no GrokBot used. Hero/card/OG/Twitter/JSON-LD: /img/covers/support-and-resistance-2026-v4.webp?v=9cff1a5e ; SHA2569cff1a5e16fa2c4524f14ac304f2efb0798358df6d101c6e542067c74a340ba9. All article copy/body images and27 oldassets retained. ChatGPT self-check only; do not label Founder-approved reference or independent QA. Rollback Worker e1ffa5bd-4b04-47f9-ac8b-2b0462782d76."
+Handoff note: "CURRENT COVER v4 — ChatGPT directly improved/deployed on2026-11-03 at Mitch's request. Hero/card/OG/Twitter/JSON-LD: /img/covers/support-and-resistance-2026-v4.webp?v=9cff1a5e ; SHA2569cff1a5e16fa2c4524f14ac304f2efb0798358df6d101c6e542067c74a340ba9. All article copy/body images and27 oldassets retained. ChatGPT self-check only; do not label Founder-approved reference or independent QA. Rollback Worker e1ffa5bd-4b04-47f9-ac8b-2b0462782d76."
 notion_id: "40b0ab4c57238105a968feb36144a0a7"
 ---
 
@@ -33,7 +33,7 @@ Takeaway: Support and resistance mark where traders made decisions before; draw 
 
 ## Cover revision — ChatGPT, November 3, 2026
 
-Mitch requested that ChatGPT improve this cover directly, without GrokBot. The new1200×630cover replaces the schematic zigzag with a frameless61-candle hypothetical chart, varied candles/wicks, overlapping swings, a blue support zone and red resistance zone. Original logo44px, Inter800wordmark22px, fixed64/56margins;410:662 usable text/graphic width; blackbackground, no gradients. Candles were code-rendered from explicit fictional OHLC with checked high/open/close/low constraints. This is a technical illustration, not observed prices or a forecast.
+Mitch requested that ChatGPT improve this cover directly. The new1200×630cover replaces the schematic zigzag with a frameless61-candle hypothetical chart, varied candles/wicks, overlapping swings, a blue support zone and red resistance zone. Original logo44px, Inter800wordmark22px, fixed64/56margins;410:662 usable text/graphic width; blackbackground, no gradients. Candles were code-rendered from explicit fictional OHLC with checked high/open/close/low constraints. This is a technical illustration, not observed prices or a forecast.
 
 ![Cover v4: hypothetical candlestick chart with blue support and red resistance zones.](https://mindoverticks.com/img/covers/support-and-resistance-2026-v4.webp?v=9cff1a5e)
 
@@ -41,13 +41,13 @@ Cover v4: hypothetical candlestick chart with blue support and red resistance zo
 
 Live hero/card/OG/Twitter/structured-data image all point to this cover. Live downloaded image SHA256 matched9cff1a5e16fa2c4524f14ac304f2efb0798358df6d101c6e542067c74a340ba9. Worker source882e846d97cdc8e25768a1e75bfc2b42a2c433427bca3311f7d9a5a9da2f4ad8. Rollback versione1ffa5bd-4b04-47f9-ac8b-2b0462782d76 retains the prior complete site.
 
-Only this cover, its references and alt text changed. Article prose, other post covers and body diagrams remain as before. ChatGPT inspected the image and live page. No GrokBot review, independent QA or Founder design approval is claimed. This image must not be added to approved design references unless Mitch approves it.
+Only this cover, its references and alt text changed. Article prose, other post covers and body diagrams remain as before. ChatGPT inspected the image and live page. No independent QA or Founder design approval is claimed. This image must not be added to approved design references unless Mitch approves it.
 
 ## Subject-and-audience editorial revision
 
 Revision author: ChatGPT. Full revised manuscript: [[Support & Resistance — editorial revision]]. Assessment and source checks: [[Existing articles — subject and audience editorial review — 2026-11-04]].
 
-Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision. GrokBot was not involved.
+Status: staged revision, not deployed. Existing Published status describes the current live version. Independent fact-check and managing-editor sign-off are not recorded for this revision.
 
 ## Sources & claims
 
