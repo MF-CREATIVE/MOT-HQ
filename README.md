@@ -1,19 +1,7 @@
 # MOT-HQ
 
-The MindOverTicks operating system and second brain: every rule, runbook, decision and record, as an Obsidian vault. Migrated from Notion on 2026-11-28; this repo is now the single source of truth.
+The MindOverTicks knowledge base, as an Obsidian vault: information, knowledge and references. Migrated from Notion on 2026-11-28. Restarted on 2026-12-20, when the old rules and runbooks were removed (they remain in git history).
 
-- **Bots:** read [`AGENTS.md`](AGENTS.md) first.
-- **Humans:** clone the repo and open the folder in Obsidian. Start at [`MOT-HQ.md`](MOT-HQ.md).
-- **Stack:** [`Core/Development Stack.md`](Core/Development%20Stack.md): GitHub, Cloudflare, Claude, ChatGPT, Fal (all image and video), OpenCode (all code), Buffer.
+Open the folder in Obsidian and start at [`MOT-HQ.md`](MOT-HQ.md). `AGENTS.md` describes the layout.
 
-| Folder | Holds |
-| --- | --- |
-| `Core/` | Base rules, Decision Log, Activity Log, HQ Change Log, Development Stack |
-| `Task/` | Task lifecycle, runbooks, exceptions, lint, Work Orders |
-| `Company/` | Mission, brand, legal, revenue, accounts |
-| `Agent/` | Agent interface, roles, Agent Roster |
-| `Artifacts/` | Content (posts, X posts, glossary, visuals, monetization), knowledge, software and site |
-| `Dormant/` | Retired databases kept for history |
-| `_migration/` | Conversion script and counts from the Notion export |
-
-Private. Never commit keys, tokens or passwords.
+Private. Passwords, keys and tokens are not kept here.
