@@ -5,76 +5,31 @@ notion_id: "4070ab4c572381f1b39dd3765c13a820"
 
 # MOT-HQ
 
-The MindOverTicks operating system. The single source of truth for how the company runs: this GitHub repository (Notion retired 2026-11-28). If memory conflicts with this vault, this vault wins. Every bot reads `AGENTS.md` first, then [[Development Stack]].
+The MindOverTicks knowledge base. Restarted on 2026-12-20: rules and runbooks removed, information kept.
 
-## How it works
+## Start here
 
-The page tree is a class tree. A child page extends its parent and adds only what differs, so each rule lives once. A database row is an instance.
+- [[Company]]: what MindOverTicks is and where it is going
+- [[Mot and Tick]]: the two characters and their relationship
+- [[Brand]]: name, logo, colors, type
+- [[Development Stack]]: the tools
 
-1. Start at [[Task]]. A scheduled job goes straight to its runbook there; anything else is dispatched to a class.
-2. Read that class and its ancestors, up to [[Core]]. Nothing else.
-3. Use [[Database]] only for an exact ID, field or value.
+## Knowledge
 
-Any runtime can do the work, provided it meets the [[Agent]] interface.
+- [[05 Glossary]]: trading terms
+- [[Library Sources]]: books, papers and sites
+- [[Market Behavior & Statistics]]: sourced statistics
+- [[Source Directory]]: where to find official data
 
-## Class map
+## Reference
 
-```markdown
-Core                      base class of everything
-├─ Task                   lifecycle and dispatch
-│  ├─ Exceptions          what to do when something goes wrong
-│  ├─ Runbooks            one page per scheduled job: steps only, standards by link
-│  └─ Lint                post and X checks run by the jobs
-├─ Database               every data source, field and value
-├─ Company                mission, audience, non-negotiables
-│  ├─ Brand
-│  ├─ Legal               + Source Register, Outside Counsel Brief
-│  ├─ Revenue
-│  └─ Account
-├─ Agent                  interface, roles, Orchestrator, Worker
-│  └─ Memory Card
-├─ Artifacts              formats, metadata, evidence states
-│  ├─ Review              independent QA and release
-│  ├─ Content             the quality bar, ship gate, every rule ID A to H
-│  │  ├─ Blog Post        topic, depth, pipeline, finalQA
-│  │  ├─ X Post           cadence, styles, checks
-│  │  ├─ Glossary Term
-│  │  ├─ Visual           covers and images; + Image Provider, Cover Design Examples
-│  │  └─ Monetization     mixin
-│  ├─ Knowledge
-│  │  └─ Market Statistic + Source Directory
-│  └─ Software            protection, release, security audit
-│     └─ Site
-└─ Automations            base rules, then one section per platform
-```
+- [[Image Reference Library]] and [[Cover Design Examples]]: past visuals
+- [[Legal]], [[Outside Counsel Brief — MindOverTicks]], [[Source Register]]
+- [[Revenue]], [[06 Resources & Affiliates]], [[MOT — Affiliate Partnership Tracker]]
+- [[Account]]
+- [[Site]] and [[Content Store]]: how the old site was built
+- [[Database]]: field names used in the folders above
 
-## Instances
+## History
 
-| Class | Database |
-| --- | --- |
-| Task | Work Orders |
-| Core | 12 Decision Log, Activity Log |
-| Agent | Agent Roster |
-| Blog Post | Posts, Series |
-| X Post | X Posts |
-| Glossary Term | 05 Glossary |
-| Monetization | 06 Resources & Affiliates, MOT — Affiliate Partnership Tracker |
-| Knowledge | Library Sources, Market Behavior & Statistics |
-
-Every change: [[HQ Change Log]].
-
-## Classes
-
-[[Core]]
-
-[[Task]]
-
-[[Database]]
-
-[[Company]]
-
-[[Agent]]
-
-[[Artifacts]]
-
-[[Automations]]
+- [[HQ Change Log]], [[12 Decision Log]], [[Activity Log]], [[Work Orders]], [[X Posts]]
