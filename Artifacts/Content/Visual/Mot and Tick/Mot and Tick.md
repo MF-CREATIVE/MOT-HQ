@@ -39,7 +39,10 @@ Look: compact human silhouette, jagged black hair, blue-gray shadow across the b
 
 ### Tick's voice (chosen 2026-12-20)
 
-The Founder picked the Higgsfield preset voice **Dylan** (voice id `b847bc29-f184-583a-8ad9-d1f1e16d1a60`) from five auditions, and asked for it to sound slightly younger. Recorded on Eleven v4 with a frantic, excitable read that flips from greed to panic. The exact amount of pitch-up is still being chosen.
+The Founder picked the Higgsfield preset voice **Dylan** (voice id `b847bc29-f184-583a-8ad9-d1f1e16d1a60`) from five auditions, and asked for it to sound slightly younger. Recorded on Eleven v4 with a frantic, excitable read that flips from greed to panic. The Founder approved it raised by **one semitone** ("Dylan plus 1 is perfect. Lock it in.").
+
+- **How the pitch is applied:** each Tick line is recorded at Dylan's normal pitch, then raised one semitone with the speed unchanged (ffmpeg: `asetrate=44100*1.059463,aresample=44100,atempo=0.943874`), and the result is uploaded to Higgsfield as the audio for the video.
+- **Approved sample in Higgsfield:** uploaded media `08b788bf-a19b-4c67-add7-b1b77f11c349`; the unshifted recording is job `fd177089-9a10-4e6c-ac7d-66ffb1840f53`.
 
 - **Audition line:** "Mot! MOT! It's going up! It's going UP! We have to buy right now, all of it, everything! ...Wait. Why is it going down? No no no no no! Sell! SELL!"
 
