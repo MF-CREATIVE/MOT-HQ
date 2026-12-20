@@ -14,6 +14,19 @@ Look: dark, short textured quiff with a modest side sweep and tapered sides; war
 
 ![MOT-character-turnaround.png](MOT-character-turnaround.png)
 
+### Mot's personality and voice (approved 2026-12-20)
+
+The Founder approved an audition video and said to lock this personality in.
+
+- **Energy:** upbeat, energetic and warm, like a charismatic YouTuber mid-conversation. A calmer first read was passed over as not energetic enough.
+- **Acting:** natural and fluid, never stiff. His expression keeps changing with the words: a rueful wince at his old mistakes, a sly sideways smirk when Tick comes up, an open warm grin to finish. Loose body, casual gestures that flow into each other. Fixed pose-to-pose gestures (finger counting, fist pump) read as robotic and were rejected.
+- **Voice:** Higgsfield preset voice **Callan** (voice id `d8061b90-ff25-5882-8384-7a6a28806f30`), recorded on Eleven v4 with an energetic, friendly read.
+- **Audition line:** "Hey! I'm Mot! I've blown accounts, chased candles, and broken every single rule I ever wrote. So when Tick grabs the mouse? Oh, I know exactly what he's thinking. Come on, let's fix it together!"
+- **How it was made:** speaker still on Nano Banana 3, then the talking video on Higgsfield Intone at 720p. Two earlier takes on Wan 2.7 were judged too robotic.
+- **In Higgsfield (MindOverTicks project):** approved video job `acd7b9dc-b820-4fd6-9b6e-5d094da325d4`, voice line job `bc81b478-fea4-419b-a114-08976f70f925`, speaker still job `465be30f-95ba-49b7-a128-dc56874f795b`. Saved characters: Mot `652c5969-4ec9-4fc4-966b-8aa7169c1b8b`, Tick `bf7e995e-1604-4606-916d-aa3574e50377`.
+
+![Mot-approved-speaker-still-2026-12-20.png](Mot-approved-speaker-still-2026-12-20.png)
+
 ## Tick
 
 Tick is a small, mischievous character. He is highly emotional, struggles with discipline and is clumsy. Tick represents the poor habits and psychology that Mot had to overcome. In illustrations he is usually the one causing chaos: stirring up trouble, acting irrationally, being impulsive, making mistakes.
