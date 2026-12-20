@@ -8,6 +8,8 @@ MindOverTicks content is centered on two characters and their relationship. This
 
 ## Mot
 
+**Pronunciation:** "Mot" is said M-ah-t, rhyming with "hot" (Founder, 2026-12-20). In text sent to a speech model, spell it "Mott" so it is read that way.
+
 Mot is our friendly trader in the blue hoodie. He can relate to viewers, their struggles and their interests, because he has been through the whole journey himself and is now a profitable trader. He is the one who explains, steadies and fixes.
 
 Look: dark, short textured quiff with a modest side sweep and tapered sides; warm skin tone; bright blue hoodie with white cords; navy trousers; blue-and-white sneakers.
@@ -34,6 +36,12 @@ Tick is a small, mischievous character. He is highly emotional, struggles with d
 Look: compact human silhouette, jagged black hair, blue-gray shadow across the brow, warm face and hands, black hoodie, dark trousers and shoes. His reference sheet shows four emotions: fear (fists drawn to his chest), greed (hands together, eager grin), impulse (lunging forward) and fear of missing out (reaching anxiously after the action).
 
 ![Tick-four-emotions.png](Tick-four-emotions.png)
+
+### Tick's voice (chosen 2026-12-20)
+
+The Founder picked the Higgsfield preset voice **Dylan** (voice id `b847bc29-f184-583a-8ad9-d1f1e16d1a60`) from five auditions, and asked for it to sound slightly younger. Recorded on Eleven v4 with a frantic, excitable read that flips from greed to panic. The exact amount of pitch-up is still being chosen.
+
+- **Audition line:** "Mot! MOT! It's going up! It's going UP! We have to buy right now, all of it, everything! ...Wait. Why is it going down? No no no no no! Sell! SELL!"
 
 ## Their relationship
 
