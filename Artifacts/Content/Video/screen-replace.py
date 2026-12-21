@@ -3,9 +3,19 @@ Per shot, the screen shape is the union of green seen in that shot; the chart is
 to that shape (so it follows a curved screen); per frame, only pixels that are green right now take the chart,
 so characters in front stay in front."""
 import cv2, numpy as np, subprocess, sys
+KEY="green"
 def green(f):
+    """Mask of the key colour (name kept for history): pure green, or magenta when KEY == 'magenta'."""
     b,g,r=[f[:,:,i].astype(np.int16) for i in range(3)]
+    if KEY=="magenta": return ((r>110)&(b>110)&(g*1.6+12<np.minimum(r,b))).astype(np.uint8)
     return ((g>80)&(g>r*1.45+10)&(g>b*1.45+10)).astype(np.uint8)
+def despill(g,spill):
+    if KEY=="magenta":
+        lim=g[:,:,1].astype(np.int16)+28
+        for c in (0,2):
+            ch=g[:,:,c]; sel=spill&(ch>lim)&(g[:,:,2-c]>lim); ch[sel]=np.clip(lim[sel],0,255).astype(np.uint8)
+    else:
+        gg=g[:,:,1]; lim=np.maximum(g[:,:,0],g[:,:,2]); sel=spill&(gg>lim); gg[sel]=lim[sel]
 def read(path):
     cap=cv2.VideoCapture(path); fr=[]
     while True:
@@ -48,7 +58,14 @@ def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print):
         vis_h=float(np.median(bot-top))+1
         full_h=vis_h*(1.0 if not (cut_top or cut_bot) else 1.35)       # part of the screen is out of frame: it is bigger than what we see
         mag=max(1.0,full_h/ref_h); mag=min(mag,w/230.0) if w/230.0>=1 else 1.0
-        ch=make_chart(w/mag,vis_h/mag,mag); log('shot',a,b,'screen',w,int(vis_h),'mag',round(mag,2),'cut',cut_top,cut_bot)
+        # Where can the newest candle sit so nobody stands in front of it? Find the right-most stretch of
+        # screen columns that stay clear for the whole shot.
+        hgt=np.maximum(bot-top+1,1); vis=np.zeros(len(cols))
+        for m in ms: vis+=np.array([m[int(top[i]):int(bot[i])+1,x].sum() for i,x in enumerate(cols)])/hgt
+        clear=(vis/len(ms))>0.80; need=int(46*mag); live_x=None
+        for i in range(len(cols)-int(8*mag)-1,need,-1):
+            if clear[i-need:i+int(8*mag)].all(): live_x=(i)/mag; break
+        ch=make_chart(w/mag,vis_h/mag,mag,live_x); log('shot',a,b,'screen',w,int(vis_h),'mag',round(mag,2),'cut',cut_top,cut_bot,'live_x',None if live_x is None else round(live_x))
         probe=ch.frame(0); ch_h,ch_w=probe.shape[:2]
         mapx=np.zeros((H,W),np.float32); mapy=np.zeros((H,W),np.float32); ys=np.arange(H)[:,None]
         mapx[:,x0:x0+w]=((cols-x0+0.5)/w*ch_w-0.5)[None,:]
@@ -60,7 +77,7 @@ def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print):
             m=cv2.dilate(ms[j],np.ones((3,3),np.uint8)); stray=(m>0)&(inside==0); m=m&inside
             al=cv2.GaussianBlur(m.astype(np.float32),(0,0),0.8)[:,:,None]
             g=f.copy(); spill=cv2.dilate(m,np.ones((7,7),np.uint8))>0          # take green fringe off whatever stands in front
-            gg=g[:,:,1]; lim=np.maximum(g[:,:,0],g[:,:,2]); sel=spill&(gg>lim); gg[sel]=lim[sel]
+            despill(g,spill)
             g[stray]=(22,12,8)                                           # any green outside the screen becomes dark bezel
             res.append((warped*al+g*(1-al)).astype(np.uint8))
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-c:v','libx264','-crf','14','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)

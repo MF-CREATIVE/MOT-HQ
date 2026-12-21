@@ -111,3 +111,18 @@ The Founder wants the monitor visible in the room, with an accurate chart on it.
 Cost: the Seedance edits ran on the account's unmetered allowance (720p and 1080p, up to 30 seconds a clip, until 2026-12-27), one job at a time, roughly 9 to 18 minutes each. No credits.
 
 Limits: in close-ups part of the screen is out of frame, so how much the chart is magnified there is an estimate. Where a character hides the screen edge all shot, the chart is fitted to the visible part.
+
+## First short, v7 (2026-12-21): the full pipeline
+
+Founder's changes for this video: the Buy button is never clicked; the Buy button is green; Mot says "Hands off the buy button" (not "the mouse"); the end card has no handle and no disclaimer line.
+
+Pipeline that produced v7:
+
+1. **One line, one shot, one action** on Intone at 480p (`prompts.py` builds each prompt from shared blocks). Anything that must not be touched is kept out of frame or the characters are kept a step away from it.
+2. **Tighten** (`tighten.py`): trim each shot to its speech and play long pauses faster. Intone stretches single-line renders by about a third; without this the short ran about 70 seconds.
+3. **Key the screen** with Seedance 2.6 video edit: flat magenta on the monitor, nothing else changed. Magenta, not green, once the button is green. Clips must be 30 seconds or less.
+4. **Re-align** (`retime.py`): Seedance returns clips about 1% short with cuts a few frames early, so each shot is stretched back to its original frame count before audio is added.
+5. **Lay the chart on** (`screen-replace.py` + `tvchart.py`): the newest candle is placed in the right-most part of the screen that nobody stands in front of.
+6. **Assemble** (`build.py`): coded lesson chips (1 Entry, 2 Stop, 3 Target, "No plan, no click."), the journal page insert, logo, end card, and the rebuilt "Mot" for Tick's first word.
+
+Things Intone still did despite the prompt: staged two close shots with the characters behind the desk (cropped out in the edit), and made the green button glow in the last shot.
