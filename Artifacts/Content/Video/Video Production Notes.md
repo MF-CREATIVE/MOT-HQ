@@ -150,3 +150,18 @@ What was learned:
 - **Delivery directions work in Eleven v4:** bracketed directions such as "[frantic, shouting]" change the performance and are not spoken. Stability near 0 gives the most expressive takes. Send the Founder several takes to pick by ear.
 - **Pointing:** state the direction explicitly (up and to the right, at the tall candle on the monitor behind him) and forbid the wrong ones.
 - **Full resolution:** the Seedance keying pass can output 1080p on the unmetered allowance, so the 480p Intone shots are keyed and enlarged in one free step. The chart, chips, logo and end card are then drawn natively at 1080 by 1920. Process one shot at a time at this size to stay within memory (`split.py`).
+
+## First short, refinement pass r2 (2026-12-21)
+
+Founder's notes on the 1080p final: the desk disappears, a red border around Tick's hair, lip sync off, the chart fitted to the monitor oddly in some moments. Fix what is there, change little.
+
+What was wrong and what fixed it:
+
+- **Lip sync (lines 3, 5, 7).** A bug in the phrase detector (`bursts`): a phrase still open at the end of the file was dropped, so the last phrase of those three lines had no timing anchor. The picture for that phrase was never shown; the mouth idled while the voice spoke. `rewarp.py` closes the open phrase, and also snaps each phrase start to where the rendered mouth starts (the envelope match alone started two lines up to 0.6 s early). The audio is unchanged.
+- **Desk missing (shots 2 and 7).** They were rendered with the desk-free room. Seedance video edit added the desk back (text only for shot 7; a desk reference frame for shot 2). Giving a close-up frame as reference made it copy that frame's monitor size too, so describe the desk in words instead.
+- **Red border.** Key-colour fringe. Despill now covers a wider band and catches dark red, not only bright magenta.
+- **Chart fit.** The chart was fitted to the biggest visible piece of screen, so when Mot split the screen it was squeezed into one side and the rest stayed blank. It now spans every piece of the monitor, and the newest candle sits at the right end of the widest clear stretch.
+- **Lighting.** Tell Seedance the key colour is paint, not light, and that rim light, desk and floor stay blue. Without that line one pass tinted the whole room purple.
+- Pass exact cut counts to the compositor for single shots; motion inside a shot can be read as a cut.
+
+All Seedance passes were on the unmetered allowance. No credits used.
