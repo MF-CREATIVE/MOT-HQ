@@ -88,3 +88,14 @@ After five revisions of the first short, the Founder asked for outputs that are 
 A room image with the monitor painted flat green was given to Intone for one 9-second beat (27 credits). The model did not keep the green: it turned the screen into a dark opening and staged the characters inside the monitor frame. A green screen inside the location image is not usable with Intone.
 
 Alternative mocked up for free from the same footage: the coded chart sits in its own panel above the characters, so nothing can cover it or redraw it. Awaiting the Founder's decision on that layout.
+
+## TradingView-accurate coded chart (2026-12-21)
+
+`tvchart.py` (drawing) with `livechart2.py` (price path) replaces the earlier chart scripts. The Founder asked for a chart nearly identical to TradingView: sharp candles, thin borders, correct spacing and proportions.
+
+- Geometry follows the published TradingView Lightweight Charts rules: 6 px bar spacing, body width from its candle-width formula, 1 px wick and border per device pixel, wick and body kept the same parity, everything snapped to whole pixels, autoscale on the visible bars.
+- Checked against the Founder's 5-minute screenshot: at his zoom the bodies are 3 px with 1 px borders and wicks, falling candles are hollow with the wick outside the body.
+- Colours sampled from that screenshot: up `41,98,255`; down `219,219,219`; volume `36,86,223` and `83,13,37`; axis text about `4,62,136`; axis line `6,48,108`; price tag `255,152,0` with near-black text; background `0,1,2` at the top to `9,19,45` at the bottom.
+- Rendered directly at the output pixel size (never scaled afterwards), so it stays sharp.
+- For the first short the Founder asked for no green or red dashed horizontal lines on the chart.
+- Text is Inter; TradingView's own font is not available here.
