@@ -68,18 +68,17 @@ class TVChart:
         fmt=lambda p: f"{p:,.2f}"; pad=int(8*pr); asc=self.f.getbbox("0")[3]
         last=cs[-1][3]; yl=round(Y(last)*pr)
         nxt=min([c for c in self.live.closes if c>t+1e-9]+[self.live.closes[-1]+self.iv]); left=max(0,math.ceil(nxt-t-1e-6))
-        th=int(34*pr); t0=yl-int(10*pr)
+        th=int(17*pr); t0=yl-th//2                              # one-line tag, the same height as an axis label
         step=nice_step((hi-lo)/usable,26); p=math.ceil((lo-(hi-lo)*self.mb/(1-self.mt-self.mb))/step)*step
         while True:
             y=Y(p)
             if y<8: break
             yy=round(y*pr)
-            if y<ph-8 and not (t0-int(9*pr)<yy<t0+th+int(9*pr)):
+            if y<ph-8 and not (t0-int(7*pr)<yy<t0+th+int(7*pr)):
                 d.text((self.pw+b+pad,yy),fmt(p),font=self.f,fill=TXT,anchor="lm")
             p+=step
         d.rectangle([self.pw+b,t0,self.W-1,t0+th-1],fill=TAG)
-        d.text((self.pw+b+pad,yl),fmt(last),font=self.fb,fill=TAGTXT,anchor="lm")
-        d.text((self.pw+b+pad,yl+int(14*pr)),f"00:{left:02d}",font=self.fs,fill=TAGTXT,anchor="lm")
+        d.text((self.pw+b+pad,yl),fmt(last),font=self.f,fill=TAGTXT,anchor="lm")
         # time axis: a label on every whole minute
         H0,M0,S0=self.clock; base_s=H0*3600+M0*60+S0
         for i in vis:

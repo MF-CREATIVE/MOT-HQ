@@ -29,10 +29,12 @@ def shots(fr,thr=28):
         a=cv2.resize(fr[i-1],(64,114)).astype(np.int16); b=cv2.resize(fr[i],(64,114)).astype(np.int16)
         if np.abs(a-b).mean()>thr: cuts.append(i)
     return list(zip(cuts,cuts[1:]+[len(fr)]))
-def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print):
+def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print,cuts=None):
     """make_chart(css_w, css_h, pr) -> object with .frame(t) returning an RGB image of about (css_w*pr, css_h*pr)."""
     fr,_=read(src); H,W=fr[0].shape[:2]; res=[]
-    for a,b in shots(fr):
+    sh=shots(fr) if not cuts else list(zip([0]+list(np.cumsum(cuts)[:-1]),list(np.cumsum(cuts))))
+    for a,b in sh:
+        a,b=int(a),int(b)
         ms=[green(f) for f in fr[a:b]]; U=np.zeros((H,W),np.uint8)
         for m in ms: U|=m
         U=cv2.morphologyEx(U,cv2.MORPH_OPEN,np.ones((5,5),np.uint8))

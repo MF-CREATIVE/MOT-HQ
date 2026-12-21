@@ -1,6 +1,6 @@
 """Final assembly: composited scenes + coded inserts + branding, streamed frame by frame."""
 import sys, cv2, numpy as np, subprocess, soundfile as sf
-sys.path.insert(0,'/home/claude/short8'); sys.path.insert(0,'/home/claude/short4')
+sys.path.insert(0,'/home/claude/short9'); sys.path.insert(0,'/home/claude/short4')
 import full2
 from PIL import Image, ImageDraw, ImageFont
 FPS=24; W,H=720,1280; SR=44100; OUTRO=1.95; CUT=0.25
@@ -50,16 +50,14 @@ def frames(path):
         ok,f=cap.read()
         if not ok: break
         yield f if f.shape[:2]==(H,W) else cv2.resize(f,(W,H),interpolation=cv2.INTER_LANCZOS4)
-def main(KA,C5,KB,out):
+def main(H1,H2,out):
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-crf','15','-pix_fmt','yuv420p','video_only.mp4'],stdin=subprocess.PIPE)
     i=0; last=None; total=int(round((full2.END-CUT)*FPS)); VEND=full2.END-CUT
-    for src,kind in ((KA,'A'),(C5,'5'),(KB,'B')):
+    for src,kind in ((H1,'A'),(H2,'B')):
         for f in frames(src):
             if i>=total: break
             t=i/FPS; f=f.copy()
-            if kind=='5': recolor_button(f)
             if S[6]<=t<S[7]: chips(f,t-S[6])
-            if S[7]<=t<S[7]+JDUR: f=journal(t-S[7])
             fade=min(1,(VEND-t)/0.25)
             put(f,logo,0,0,1.0); f=(f*max(fade,0)).astype(np.uint8); p.stdin.write(f.tobytes()); i+=1
     for j in range(int(OUTRO*FPS)):
@@ -69,7 +67,7 @@ def main(KA,C5,KB,out):
     from patch import bursts, replace, rms
     au=[]
     for n in (1,2,3,4,5,6,7,8):
-        a,_=sf.read(f'/home/claude/short8/T{n}.wav',dtype='float32'); m=int(round(D[n]*SR)); a=np.pad(a,(0,max(0,m-len(a))))[:m]
+        a,_=sf.read(f"/home/claude/{'short9' if n in (2,5,7) else 'short8'}/T{n}.wav",dtype='float32'); m=int(round(D[n]*SR)); a=np.pad(a,(0,max(0,m-len(a))))[:m]
         if n==1:
             nm,_=sf.read('/home/claude/short4/name_p1.wav',dtype='float32'); b=bursts('/home/claude/short8/T1.wav',drop=25,gap=6)
             t0=max(0,b[0][0]-0.04); seg=a[int(b[0][0]*SR):int(b[0][1]*SR)]; nm=nm*min(rms(seg)/rms(nm)*1.15,3.0)
@@ -77,4 +75,4 @@ def main(KA,C5,KB,out):
         au.append(a)
     sf.write('audio.wav',np.concatenate(au)[:int(VEND*SR)],SR)
     subprocess.run(['ffmpeg','-v','error','-y','-i','video_only.mp4','-i','audio.wav','-filter_complex',f'[1:a]apad=pad_dur={OUTRO},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',out],check=True)
-if __name__=="__main__": main(*sys.argv[1:5])
+if __name__=="__main__": main(*sys.argv[1:4])
