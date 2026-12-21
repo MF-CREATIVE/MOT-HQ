@@ -1,0 +1,68 @@
+"""Screen replacement: lay a coded chart onto a flat green monitor in rendered footage.
+Per shot, the screen shape is the union of green seen in that shot; the chart is fitted column by column
+to that shape (so it follows a curved screen); per frame, only pixels that are green right now take the chart,
+so characters in front stay in front."""
+import cv2, numpy as np, subprocess, sys
+def green(f):
+    b,g,r=[f[:,:,i].astype(np.int16) for i in range(3)]
+    return ((g>80)&(g>r*1.45+10)&(g>b*1.45+10)).astype(np.uint8)
+def read(path):
+    cap=cv2.VideoCapture(path); fr=[]
+    while True:
+        ok,f=cap.read()
+        if not ok: break
+        fr.append(f)
+    return fr, cap.get(cv2.CAP_PROP_FPS)
+def shots(fr,thr=28):
+    cuts=[0]
+    for i in range(1,len(fr)):
+        a=cv2.resize(fr[i-1],(64,114)).astype(np.int16); b=cv2.resize(fr[i],(64,114)).astype(np.int16)
+        if np.abs(a-b).mean()>thr: cuts.append(i)
+    return list(zip(cuts,cuts[1:]+[len(fr)]))
+def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print):
+    """make_chart(css_w, css_h, pr) -> object with .frame(t) returning an RGB image of about (css_w*pr, css_h*pr)."""
+    fr,_=read(src); H,W=fr[0].shape[:2]; res=[]
+    for a,b in shots(fr):
+        ms=[green(f) for f in fr[a:b]]; U=np.zeros((H,W),np.uint8)
+        for m in ms: U|=m
+        U=cv2.morphologyEx(U,cv2.MORPH_OPEN,np.ones((5,5),np.uint8))
+        n,lab,st,_=cv2.connectedComponentsWithStats(U)
+        if n<2 or st[1:,cv2.CC_STAT_AREA].max()<0.01*H*W: res+=fr[a:b]; log('shot',a,b,'no screen'); continue
+        k=1+int(np.argmax(st[1:,cv2.CC_STAT_AREA])); U=(lab==k).astype(np.uint8)
+        x0,y0,w,h=[int(st[k,i]) for i in (cv2.CC_STAT_LEFT,cv2.CC_STAT_TOP,cv2.CC_STAT_WIDTH,cv2.CC_STAT_HEIGHT)]
+        cols=np.arange(x0,x0+w); top=np.array([np.argmax(U[:,x]) for x in cols],float); bot=np.array([H-1-np.argmax(U[::-1,x]) for x in cols],float)
+        cut_top=top.min()<=2; cut_bot=bot.max()>=H-3
+        # A screen edge is a gentle curve. Characters standing in front bite into it, always inward,
+        # so fit one-sidedly: keep only the columns that reach the true edge.
+        for arr,sign,cut in ((top,-1,cut_top),(bot,1,cut_bot)):
+            if cut: arr[:]=(0 if sign<0 else H-1); continue
+            keep=np.ones(len(cols),bool)
+            for _ in range(8):
+                p=np.polyfit(cols[keep],arr[keep],2); res_=(arr-np.polyval(p,cols))*sign
+                keep=res_>-1.5
+                if keep.sum()<max(12,len(cols)//8): break
+            fit=np.polyval(p,cols)
+            if abs(fit[-1]-fit[0])>0.10*len(cols) or np.ptp(fit)>0.12*len(cols):   # not a screen edge, just whoever stands in front
+                fit[:]=arr.min() if sign<0 else arr.max()
+            arr[:]=np.clip(fit,0,H-1)
+        vis_h=float(np.median(bot-top))+1
+        full_h=vis_h*(1.0 if not (cut_top or cut_bot) else 1.35)       # part of the screen is out of frame: it is bigger than what we see
+        mag=max(1.0,full_h/ref_h); mag=min(mag,w/230.0) if w/230.0>=1 else 1.0
+        ch=make_chart(w/mag,vis_h/mag,mag); log('shot',a,b,'screen',w,int(vis_h),'mag',round(mag,2),'cut',cut_top,cut_bot)
+        probe=ch.frame(0); ch_h,ch_w=probe.shape[:2]
+        mapx=np.zeros((H,W),np.float32); mapy=np.zeros((H,W),np.float32); ys=np.arange(H)[:,None]
+        mapx[:,x0:x0+w]=((cols-x0+0.5)/w*ch_w-0.5)[None,:]
+        mapy[:,x0:x0+w]=((ys-top[None,:]+0.5)/(bot-top+1)[None,:]*ch_h-0.5)
+        inside=np.zeros((H,W),np.uint8); inside[:,x0:x0+w]=((ys>=np.floor(top)[None,:]-3)&(ys<=np.ceil(bot)[None,:]+3)).astype(np.uint8)
+        for j,f in enumerate(fr[a:b]):
+            cf=cv2.cvtColor(ch.frame(max(0,chart_t0+(a+j)/fps)),cv2.COLOR_RGB2BGR)
+            warped=cv2.remap(cf,mapx,mapy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+            m=cv2.dilate(ms[j],np.ones((3,3),np.uint8)); stray=(m>0)&(inside==0); m=m&inside
+            al=cv2.GaussianBlur(m.astype(np.float32),(0,0),0.8)[:,:,None]
+            g=f.copy(); spill=cv2.dilate(m,np.ones((7,7),np.uint8))>0          # take green fringe off whatever stands in front
+            gg=g[:,:,1]; lim=np.maximum(g[:,:,0],g[:,:,2]); sel=spill&(gg>lim); gg[sel]=lim[sel]
+            g[stray]=(22,12,8)                                           # any green outside the screen becomes dark bezel
+            res.append((warped*al+g*(1-al)).astype(np.uint8))
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-c:v','libx264','-crf','14','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
+    for f in res: p.stdin.write(f.tobytes())
+    p.stdin.close(); p.wait(); return len(res)
