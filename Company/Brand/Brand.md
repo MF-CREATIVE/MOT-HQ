@@ -26,7 +26,7 @@ Blue head in profile with a brain, ascending candlestick bars and a rising arrow
 | --- | --- |
 | `1000057459.png` | Original logo file from the old workspace |
 | `wordmark-on-black.png` | Wordmark on black (supplied 2026-12-20) |
-| `logo-blue-on-white.png` | Blue icon on white (supplied 2026-12-20) |
+| `logo-blue-on-white.png` | Blue icon on a transparent background, despite the file name (supplied 2026-12-20) |
 | `logo-black-on-blue.png` | Black icon on brand blue (supplied 2026-12-20) |
 
 ![wordmark-on-black.png](wordmark-on-black.png)
@@ -53,6 +53,27 @@ Read from the old site's CSS on 2026-10-27.
 | Green | #3EEB24 | Occasional pop for good, safe or profitable |
 
 In past graphics the colors carried meaning: green for good or profitable, red for loss or risk, blue for neutral, white for text.
+
+## Visual style (locked 2026-12-20)
+
+The Founder saw the three images below and said: "Lock this style in for all future content. This is fantastic."
+
+- **Look:** illustrated cartoon character design rendered with a stylized 3D feel, like a modern 3D animated feature with toon shading: soft volumetric shading, gentle gradients, clean dark outlines, glossy highlights.
+- **Background:** near pitch black, with only the subject, the desk and the screen lit.
+- **Lighting:** electric-blue rim light from a glowing screen, tracing hair, shoulders, arms and legs. The rim light is what separates the characters from the dark; there is no grey or white outline, border or halo around them.
+- **Color:** black, electric blue, cherry red, neon green and white, bold and saturated.
+- **Characters:** full bodies with legs and feet when the shot is wide.
+- **Screens:** a sleek curved monitor with a glowing blue bezel; the chart sits fully inside the screen.
+
+What led here: a flat 2D version was called not cartoony or bold enough, and a grey outline drawn around Tick was disliked.
+
+![style-room.png](Style%202026-12-20/style-room.png)
+
+![style-mot.png](Style%202026-12-20/style-mot.png)
+
+![style-tick.png](Style%202026-12-20/style-tick.png)
+
+In Higgsfield these are image jobs `6b4ef2ad-c3c7-4748-985d-89dd1ac78338` (room), `beb7694d-33e4-4868-aabd-02895d97d9d6` (Mot) and `61464abf-fafb-42d8-831c-f4e97bb9928c` (Tick).
 
 ## Typography
 
