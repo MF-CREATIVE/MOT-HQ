@@ -126,3 +126,15 @@ Pipeline that produced v7:
 6. **Assemble** (`build.py`): coded lesson chips (1 Entry, 2 Stop, 3 Target, "No plan, no click."), the journal page insert, logo, end card, and the rebuilt "Mot" for Tick's first word.
 
 Things Intone still did despite the prompt: staged two close shots with the characters behind the desk (cropped out in the edit), and made the green button glow in the last shot.
+
+## First short, v8 (2026-12-21)
+
+Founder's notes on v7: likes the green button glow in the last shot (keep it); pauses are fine as they are; Tick's first word is fine; no sounds or music; remove the journal close-up scene; make the orange price tag on the chart smaller; make Tick more dramatic, in voice pace and intensity and in gesture, when he is alarmed about price moving, without changing the voice, words or script. Everything else was approved and must not change.
+
+What v8 did:
+
+- Only three shots were re-rendered (the "hands off" shot, the reversal, "can I click now?"). The five approved shots were reused from their keyed footage untouched.
+- The two close shots used a room image with the desk painted out, so the model could not stage the characters behind a desk. No cropping needed.
+- Tick's alarmed line was re-recorded as three takes with lower stability and emphasis in the text; the take with the widest pitch and loudness range was used, then raised one semitone as usual.
+- The chart's price tag is now one line, the height of an axis label, with no countdown.
+- The compositor is given exact cut points; automatic cut detection missed a cut between two dark shots.
