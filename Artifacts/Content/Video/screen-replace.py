@@ -31,7 +31,8 @@ def shots(fr,thr=28):
     return list(zip(cuts,cuts[1:]+[len(fr)]))
 def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print,cuts=None):
     """make_chart(css_w, css_h, pr) -> object with .frame(t) returning an RGB image of about (css_w*pr, css_h*pr)."""
-    fr,_=read(src); H,W=fr[0].shape[:2]; res=[]
+    fr,_=read(src); H,W=fr[0].shape[:2]; nout=0
+    pipe=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-c:v','libx264','-crf','10','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
     sh=shots(fr) if not cuts else list(zip([0]+list(np.cumsum(cuts)[:-1]),list(np.cumsum(cuts))))
     for a,b in sh:
         a,b=int(a),int(b)
@@ -39,7 +40,9 @@ def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print,cuts=No
         for m in ms: U|=m
         U=cv2.morphologyEx(U,cv2.MORPH_OPEN,np.ones((5,5),np.uint8))
         n,lab,st,_=cv2.connectedComponentsWithStats(U)
-        if n<2 or st[1:,cv2.CC_STAT_AREA].max()<0.01*H*W: res+=fr[a:b]; log('shot',a,b,'no screen'); continue
+        if n<2 or st[1:,cv2.CC_STAT_AREA].max()<0.01*H*W:
+            for f in fr[a:b]: pipe.stdin.write(f.tobytes()); nout+=1
+            log('shot',a,b,'no screen'); continue
         k=1+int(np.argmax(st[1:,cv2.CC_STAT_AREA])); U=(lab==k).astype(np.uint8)
         x0,y0,w,h=[int(st[k,i]) for i in (cv2.CC_STAT_LEFT,cv2.CC_STAT_TOP,cv2.CC_STAT_WIDTH,cv2.CC_STAT_HEIGHT)]
         cols=np.arange(x0,x0+w); top=np.array([np.argmax(U[:,x]) for x in cols],float); bot=np.array([H-1-np.argmax(U[::-1,x]) for x in cols],float)
@@ -59,7 +62,8 @@ def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print,cuts=No
             arr[:]=np.clip(fit,0,H-1)
         vis_h=float(np.median(bot-top))+1
         full_h=vis_h*(1.0 if not (cut_top or cut_bot) else 1.35)       # part of the screen is out of frame: it is bigger than what we see
-        mag=max(1.0,full_h/ref_h); mag=min(mag,w/230.0) if w/230.0>=1 else 1.0
+        base=H/1280.0                                             # 1.0 at 720p, 1.5 at 1080p: same chart layout, drawn with more pixels
+        mag=max(1.0,full_h/(ref_h*base))*base; mag=min(mag,max(base,w/230.0))
         # Where can the newest candle sit so nobody stands in front of it? Find the right-most stretch of
         # screen columns that stay clear for the whole shot.
         hgt=np.maximum(bot-top+1,1); vis=np.zeros(len(cols))
@@ -81,7 +85,5 @@ def composite(src,make_chart,out,fps=24,chart_t0=0.0,ref_h=278,log=print,cuts=No
             g=f.copy(); spill=cv2.dilate(m,np.ones((7,7),np.uint8))>0          # take green fringe off whatever stands in front
             despill(g,spill)
             g[stray]=(22,12,8)                                           # any green outside the screen becomes dark bezel
-            res.append((warped*al+g*(1-al)).astype(np.uint8))
-    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-c:v','libx264','-crf','14','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
-    for f in res: p.stdin.write(f.tobytes())
-    p.stdin.close(); p.wait(); return len(res)
+            pipe.stdin.write((warped*al+g*(1-al)).astype(np.uint8).tobytes()); nout+=1
+    pipe.stdin.close(); pipe.wait(); return nout
