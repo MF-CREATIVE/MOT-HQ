@@ -59,3 +59,15 @@ One block per subject, in this order, short sentences, the same wording for the 
 ## Tick saying "Mot"
 
 Dylan's voice reads the name with a short vowel that sounds like "Mutt", whatever the spelling, and Intone then pushes it toward "Matt". The name was rebuilt from his own voice: the start of "mop" joined to the end of "pot", which gives the "ah" of bot, trot and pot. That clip is patched over the name in the finished audio.
+
+## Charts that behave like real charts (2026-12-21)
+
+The Founder flagged that the model's own chart animation is wrong: it invented a stray candle and a red arrow. Reference: `live-chart-reference-1min.jpg`, a live 1-minute chart captured from TradingView.
+
+How a live chart actually moves: only the newest candle changes. Its body stretches and shrinks with price and leaves a wick where price has been. When it closes, the next candle opens at that close, one slot to the right. Nothing else on the chart is redrawn, and there are no arrows.
+
+What works: do not ask the model to animate the chart. Paint each chart state onto the room image in code (`chart-states.py`), give each story beat its own render with the matching room image, and tell the model the screen is a fixed picture with only the last candle and price tag twitching. The cut between renders carries the change.
+
+## Writing on screen (2026-12-21)
+
+The model would not write three lines in the journal on request; it scribbled two. Readable text is made as a separate still and cut in as an insert, with the words revealed in time with the voice.
