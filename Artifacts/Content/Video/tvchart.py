@@ -67,7 +67,7 @@ class TVChart:
         img=Image.fromarray(im); d=ImageDraw.Draw(img)
         fmt=lambda p: f"{p:,.2f}"; pad=int(8*pr); asc=self.f.getbbox("0")[3]
         last=cs[-1][3]; yl=round(Y(last)*pr)
-        nxt=min([c for c in self.live.closes if c>t]+[self.live.closes[-1]+self.iv]); left=max(0,math.ceil(nxt-t-1e-6))
+        nxt=min([c for c in self.live.closes if c>t+1e-9]+[self.live.closes[-1]+self.iv]); left=max(0,math.ceil(nxt-t-1e-6))
         th=int(34*pr); t0=yl-int(10*pr)
         step=nice_step((hi-lo)/usable,26); p=math.ceil((lo-(hi-lo)*self.mb/(1-self.mt-self.mb))/step)*step
         while True:
@@ -83,7 +83,7 @@ class TVChart:
         # time axis: a label on every whole minute
         H0,M0,S0=self.clock; base_s=H0*3600+M0*60+S0
         for i in vis:
-            s=base_s+(i-(len(cs)-self.nlive))*self.iv
+            s=base_s+(i-len(self.live.h))*self.iv
             if s%60==0:
                 x=round(X(i)*pr)
                 if int(22*pr)<x<self.pw-int(22*pr): d.text((x,self.ph+self.th//2+b),f"{s//3600:02d}:{s%3600//60:02d}",font=self.f,fill=TXT,anchor="mm")

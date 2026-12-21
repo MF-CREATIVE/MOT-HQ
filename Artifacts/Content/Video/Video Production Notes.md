@@ -99,3 +99,15 @@ Alternative mocked up for free from the same footage: the coded chart sits in it
 - Rendered directly at the output pixel size (never scaled afterwards), so it stays sharp.
 - For the first short the Founder asked for no green or red dashed horizontal lines on the chart.
 - Text is Inter; TradingView's own font is not available here.
+
+## Exact chart on the monitor: the method that works (2026-12-21)
+
+The Founder wants the monitor visible in the room, with an accurate chart on it. Tested in this order:
+
+1. **Intone with a green monitor in the room image: failed.** It removed the screen and staged the characters inside the frame.
+2. **Seedance 2.6 video edit, asked to put the chart on the monitor: failed for accuracy.** The first second matched the reference chart, then it redrew the candles (a falling white line, glowing candles). It did keep the characters, room and lip movement unchanged. It also ignored requests to change acting (button press, finger count). Video edit accepts one video only; the chart can only be given as still images.
+3. **Hybrid: works.** Seedance video edit turns the monitor into flat pure green in footage that already exists, keeping everything else. `screen-replace.py` then finds the green per shot, fits the screen edges, and lays the coded chart (`tvchart.py`, `full.py` for the continuous price path) onto it. Characters stay in front because only pixels that are green in that frame take the chart.
+
+Cost: the Seedance edits ran on the account's unmetered allowance (720p and 1080p, up to 30 seconds a clip, until 2026-12-27), one job at a time, roughly 9 to 18 minutes each. No credits.
+
+Limits: in close-ups part of the screen is out of frame, so how much the chart is magnified there is an estimate. Where a character hides the screen edge all shot, the chart is fitted to the visible part.

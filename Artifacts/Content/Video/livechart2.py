@@ -40,7 +40,7 @@ class Live:
             seg=self.p[i0:i1+1]; c=seg[-1]; hi=max(seg.max(),o); lo=min(seg.min(),o)
             if a==0.0: lo=min(lo,self.O-0.75)                              # it dipped a touch before the scene began
             start=self.t0 if a==0.0 else a
-            end=(b if b is not None else t); vol=min(1.0,0.30+0.14*(end-start)+0.035*(hi-lo))
+            end=(b if b is not None else t); vol=min(1.6,0.12+0.055*(end-start)+0.11*(hi-lo))
             out.append([o,hi,lo,c,vol]); o=c
         return out, self.p[k]
     def frame(self,t):
