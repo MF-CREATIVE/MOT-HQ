@@ -138,3 +138,15 @@ What v8 did:
 - Tick's alarmed line was re-recorded as three takes with lower stability and emphasis in the text; the take with the widest pitch and loudness range was used, then raised one semitone as usual.
 - The chart's price tag is now one line, the height of an axis label, with no countdown.
 - The compositor is given exact cut points; automatic cut detection missed a cut between two dark shots.
+
+## First short, final (2026-12-21)
+
+Founder's notes that shaped the final: Tick was still not dramatic enough and sounded deeper; he chose "Take C" of Tick's opening line by ear from four takes; Tick must point at the monitor, not away from it; final at maximum resolution.
+
+What was learned:
+
+- **Why Tick fell flat:** Intone re-voices each line about a third slower than the recording and adds pauses. It can also flatten the high peaks of a voice.
+- **The recording is the audio** (`warp.py`): for Tick's lines the original recording is used untouched, and the picture is retimed phrase by phrase to match it. His voice can no longer drift, and he moves at his real pace.
+- **Delivery directions work in Eleven v4:** bracketed directions such as "[frantic, shouting]" change the performance and are not spoken. Stability near 0 gives the most expressive takes. Send the Founder several takes to pick by ear.
+- **Pointing:** state the direction explicitly (up and to the right, at the tall candle on the monitor behind him) and forbid the wrong ones.
+- **Full resolution:** the Seedance keying pass can output 1080p on the unmetered allowance, so the 480p Intone shots are keyed and enlarged in one free step. The chart, chips, logo and end card are then drawn natively at 1080 by 1920. Process one shot at a time at this size to stay within memory (`split.py`).
