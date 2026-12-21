@@ -71,3 +71,20 @@ What works: do not ask the model to animate the chart. Paint each chart state on
 ## Writing on screen (2026-12-21)
 
 The model would not write three lines in the journal on request; it scribbled two. Readable text is made as a separate still and cut in as an insert, with the words revealed in time with the voice.
+
+## Production system (Founder approved 2026-12-21, "always")
+
+After five revisions of the first short, the Founder asked for outputs that are physically accurate, informationally accurate and consistent, at a much lower credit cost. He approved these as the standing way of working:
+
+1. **The video model never draws the chart.** Charts are animated in code (`livechart.py`: only the newest candle moves, tick by tick, leaving wicks) and added in the edit.
+2. **Nothing informational is acted.** Counts, lists, numbers and written words are coded inserts or overlays. Characters talk, react and emote; they do not count on fingers or write.
+3. **Scripts avoid precision contact.** No hands a centimetre from a button, no grabbing wrists over props. Block with bodies and distance instead.
+4. **One line, one shot, one action per render.** A failed beat is then cheap to redo.
+5. **Every shot is checked against a checklist before the Founder sees it** (finger counts, prop state, positions, screen), at several frames a second.
+6. **Drafts at the lowest resolution; the final is an upscale of the approved draft**, not a fresh render, because a fresh render is a new performance with new errors.
+
+### Green-screen monitor test (2026-12-21): failed
+
+A room image with the monitor painted flat green was given to Intone for one 9-second beat (27 credits). The model did not keep the green: it turned the screen into a dark opening and staged the characters inside the monitor frame. A green screen inside the location image is not usable with Intone.
+
+Alternative mocked up for free from the same footage: the coded chart sits in its own panel above the characters, so nothing can cover it or redraw it. Awaiting the Founder's decision on that layout.
