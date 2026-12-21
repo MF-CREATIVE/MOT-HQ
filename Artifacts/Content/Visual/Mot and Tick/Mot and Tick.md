@@ -46,6 +46,19 @@ The Founder picked the Higgsfield preset voice **Dylan** (voice id `b847bc29-f18
 
 - **Audition line:** "Mot! MOT! It's going up! It's going UP! We have to buy right now, all of it, everything! ...Wait. Why is it going down? No no no no no! Sell! SELL!"
 
+### Tick's personality (approved 2026-12-20)
+
+The Founder approved the third audition video and said to lock it in.
+
+- **Energy:** scattered, jittery, over-caffeinated. He cannot hold still or hold one thought; his attention snaps between the camera and things off-screen.
+- **Acting:** darting eyes, frequent quick nervous blinks, gestures started and abandoned, a rubbery face with mismatched eyebrows and a wobbly toothy grin that swings from greedy glee to comic panic.
+- **Not like Mot:** the first take was rejected because he was not scattered enough and his expression was too close to Mot's calm half-smile.
+- **Eyes:** white eyes with large solid black pupils, as on his reference sheet. Tiny pinprick or white pupils were rejected.
+- **How it was made:** speaker still on Nano Banana 3, the locked Dylan plus-one-semitone line, then Higgsfield Intone at 720p.
+- **In Higgsfield (MindOverTicks project):** approved video job `35ac9eca-accd-478d-80a9-35071b426664`, speaker still job `433c0500-205f-437b-8e55-cf2051edc874`.
+
+![Tick-approved-speaker-still-2026-12-20.png](Tick-approved-speaker-still-2026-12-20.png)
+
 ## Their relationship
 
 Mot and Tick are friends, with a dynamic like Tom and Jerry. Tick causes the problem; Mot tries to save him or correct the mistake. The relationship is playful, comedic and entertaining, and it carries the serious subjects of trading.
