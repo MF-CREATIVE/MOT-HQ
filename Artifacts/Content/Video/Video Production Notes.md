@@ -165,3 +165,14 @@ What was wrong and what fixed it:
 - Pass exact cut counts to the compositor for single shots; motion inside a shot can be read as a cut.
 
 All Seedance passes were on the unmetered allowance. No credits used.
+
+## Path episode 1 short: "Set Up a Clean TradingView Chart" (2026-12-22)
+
+Hybrid format chosen by the Founder: Mot and Tick open and close on camera, the three steps are real TradingView captures with Mot's voice. Scripts in `ep01-short/`.
+
+- **Character shots:** four single-line Intone shots at 480p (89 credits with the voice lines), retimed or tightened as before, then one free Seedance pass that keys the monitor and enlarges to 1080p. That pass is the "maximum resolution" step; no native 1080p Intone render was made.
+- **Brand chart style in TradingView:** set from the page with `TradingViewApi.activeChart().applyOverrides(...)`: up candles #2962FF, down candles hollow with #DBDBDB border and wick, background gradient #000102 to #09132D, price line #FF9800, volume #2456DF / #530D25. `setTimezone`, `createStudy` and `removeEntity` set each step's state without hunting for buttons.
+- **Capturing the browser pane:** a plain screenshot returned a cropped view once the pane's pixel ratio changed. The `zoom` action over the whole page, with no scale, returned the full page (1211 by 757). Click positions are in page pixels, not capture pixels.
+- **Screen steps (`screens.py`):** captures only, with a moving camera, cursor, click rings, highlights and step chips. Nothing in the app is drawn.
+- **Monitor prop (`wide.py`):** the captured chart re-laid to each monitor's shape by widening only the candle area; legend, price scale, time labels and watermark keep their proportions. Cropping the capture to fit cut off the legend and time axis and the Founder called the fit odd. Tick's nine indicators are computed from the captured candles.
+- **Not shown:** the layout naming box (TradingView was not signed in). Intone swapped the characters' sides in the last shot.
