@@ -176,3 +176,16 @@ Hybrid format chosen by the Founder: Mot and Tick open and close on camera, the 
 - **Screen steps (`screens.py`):** captures only, with a moving camera, cursor, click rings, highlights and step chips. Nothing in the app is drawn.
 - **Monitor prop (`wide.py`):** the captured chart re-laid to each monitor's shape by widening only the candle area; legend, price scale, time labels and watermark keep their proportions. Cropping the capture to fit cut off the legend and time axis and the Founder called the fit odd. Tick's nine indicators are computed from the captured candles.
 - **Not shown:** the layout naming box (TradingView was not signed in). Intone swapped the characters' sides in the last shot.
+
+## Path episode 1 full video (draft v1, 22 Dec 2026)
+
+"How to Start Day Trading: A First-Year Plan for Beginners", 1920×1080, 7:19. Scripts in `ep01-video/`.
+
+- **Shape:** 8 on-camera shots (about 45 s) open, interrupt and close; 12 narrated sections are drawn in code (`lib.py` slide engine, `scenes.py`), and the chart setup (`n10.py`) is real TradingView captures of NQ1! with a moving camera, cursor and highlights.
+- **Build timing:** each on-screen build is timed from a transcript of the narration split at its pauses (`lib.cue_times`), so text appears when it is said.
+- **Cost:** 237 credits (20 voice lines, one 16:9 room image, eight 480p Intone shots). The three Seedance key passes were free.
+- **Fixes found on the way:**
+  - One Intone shot came back with a white background. A free Seedance edit pass repainted the room dark and keyed the monitor in the same pass; a thin pink line it left around the screen was painted out in code.
+  - Intone swapped the characters' sides in the closing shot. The shot was mirrored, and the BUY lettering un-mirrored with a small patch.
+  - Seedance prompt that held: screen "painted flat magenta #FF00FF like a sticker; paint, not light; rim light stays BLUE; everything else identical".
+- **Always NQ1!** for chart captures (needs a signed-in TradingView session for intraday).
