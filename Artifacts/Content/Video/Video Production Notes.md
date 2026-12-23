@@ -201,3 +201,10 @@ Scripts in `ep01-video/v2/`. 1920×1080, 7:17.
 - **Mirroring a shot mirrors the room.** When the lip-sync model swaps the characters' sides in an asymmetric room, crop to a single instead of flipping.
 - **Design system (`ds.py`):** Space Grotesk headings with tight tracking, Inter body, JetBrains Mono labels; 128 px margins; hairline rules instead of boxes; section counter in the footer. On-screen builds are timed from a transcript of the narration.
 - **Ask before rendering when the set is new.** Nine shots (about 190 credits) were sent before Mitch saw the room, and he then asked for a different setup.
+
+## Path episode 1 full video, draft v3 (22 Dec 2026)
+
+- **No glow on the characters.** Mitch does not want the bright blue rim halo. A free Seedance edit pass removed it ("only the normal thin dark ink outline, no glow, halo, aura or bloom"). That pass also erased Tick's blue-gray forehead band; `band.py` puts it back from the pre-pass frames. For new renders, ask for no glow in the shot prompt.
+- **Background music came from the lip-sync model.** Intone's output audio for some of Mot's shots carried music. Never use the shot's own audio: `dtw.direct` plays the clean recording and picks frames by aligning it to the shot's audio.
+- **Graphics restyled from the sites Mitch likes (see Brand):** pure black background, brand blue #1d9bf0, Lexend headings, Manrope body, Sometype Mono labels, square corners, thin rules, and a footer drawn like a chart's time axis with one tick per section. No gradients, glows or pill shapes. Mitch found Inter, Space Grotesk and JetBrains Mono "too commonly used by AI".
+- **Diagram margins:** keep 50–60 px inside every card, right-align numeric columns to their header, and check each diagram at full size before assembly.
