@@ -15,7 +15,7 @@ def n01(k):
         im,d=base(kicker='Start here',sec=0); T(d,(M-3,430),"The hard part isn't",'h',104); T(d,(M-3,548),"finding information.",'h',104); T(d,(M,690),"It's knowing what order to put it in.",'hm',52,LBLUE); return im
     im,d=base("Here's the order",'Start here',0); cols=["What to learn first","What to ignore","How to keep score"]; cw=(W-2*M-2*48)//3
     for i,t in enumerate(cols[:max(0,k-1)]):
-        x=M+i*(cw+48); d.rectangle([x,330,x+cw,334],fill=BLUE); T(d,(x,420),f"{i+1:02d}",'mb',64,LBLUE); y=P(d,(x,490),t,'h',58,WHITE,maxw=cw-10,lh=1.14)
+        x=M+i*(cw+48); d.rectangle([x,330,x+cw,333],fill=EDGE); d.rectangle([x,330,x+72,333],fill=BLUE); T(d,(x,420),f"{i+1:02d}",'mb',64,LBLUE); y=P(d,(x,490),t,'h',58,WHITE,maxw=cw-10,lh=1.14)
     if k>=5: chip(d,(M,760),"SHOWN ON NQ1!  ·  NASDAQ-100 FUTURES",fg=LBLUE)
     if k>=6: T(d,(M,880),"You'll leave with a clean chart and the first three lines of your plan.",'bm',38,ORANGE)
     return im
@@ -57,7 +57,7 @@ def phases(k,sec,title,kick,mode=0,hi=False):
 def n03(k):
     im,d=phases(min(k,4),2,"The plan, in four phases",'The plan')
     if k>=5:
-        x0,x1,y=M,W-M,820; split=x0+int((x1-x0)*0.8); d.rounded_rectangle([x0,y,split-6,y+56],14,fill=BLUE); d.rounded_rectangle([split+6,y,x1,y+56],14,fill=CARD,outline=EDGE,width=2)
+        x0,x1,y=M,W-M,820; split=x0+int((x1-x0)*0.8); d.rounded_rectangle([x0,y,split-6,y+56],6,fill=BLUE); d.rounded_rectangle([split+6,y,x1,y+56],6,fill=CARD,outline=EDGE,width=2)
         T(d,(x0+26,y+28),"LEARNING  ·  BACKTESTING  ·  OBSERVING",'mb',22,WHITE,track=0.12); T(d,((split+6+x1)/2,y+28),"TRADING",'mb',22,MUTE,'m',track=0.12)
         T(d,(M,930),"WHERE YOUR TIME GOES",'m',20,DIM,track=0.16)
     if k>=6: T(d,(M+330,930),"Spend most of your time learning, backtesting and observing." + ("  Not trading." if k>=7 else ""),'bs',32,WHITE)
@@ -73,11 +73,11 @@ S_N04=("N04",["Each one is something","Profit comes from","These phases build"],
 L5=["One market: NQ","One clean chart","How to read a bar","How price moves","How much you can lose","How to keep a record"]
 VB=(X2-60,270,W-M,930)   # picture box
 def candle(d,cx,yo,yc,yh,yl,up,w=120):
-    col=BLUE if up else (219,219,219); d.line([cx,yh,cx,yl],fill=col,width=6); top,bot=min(yo,yc),max(yo,yc)
-    d.rectangle([cx-w//2,top,cx+w//2,bot],fill=BLUE if up else CARD,outline=col,width=6)
+    col=CANDLE if up else (219,219,219); d.line([cx,yh,cx,yl],fill=col,width=6); top,bot=min(yo,yc),max(yo,yc)
+    d.rectangle([cx-w//2,top,cx+w//2,bot],fill=CANDLE if up else CARD,outline=col,width=6)
 def lab(d,x,y,t,side='l'):
-    if side=='l': d.line([x-90,y,x-14,y],fill=DIM,width=2); T(d,(x-104,y),t,'m',26,SOFT,'r',track=0.1)
-    else: d.line([x+14,y,x+90,y],fill=DIM,width=2); T(d,(x+104,y),t,'m',26,SOFT,track=0.1)
+    if side=='l': d.line([x-56,y,x-14,y],fill=DIM,width=2); T(d,(x-68,y),t,'m',24,SOFT,'r',track=0.06)
+    else: d.line([x+14,y,x+56,y],fill=DIM,width=2); T(d,(x+68,y),t,'m',24,SOFT,track=0.06)
 def v5(im,d,i):
     x0,y0,x1,y1=VB; bw,bh=x1-x0,y1-y0
     if i==0:
@@ -86,17 +86,17 @@ def v5(im,d,i):
     elif i==1:
         h=(bw-28)//2; pic(im,clutter(h/(bh-70)),(x0,y0,x0+h,y1-70)); pic(im,CHART,(x1-h,y0,x1,y1-70)); T(d,(x0,y1-28),"BEFORE",'m',22,RED,track=0.16); T(d,(x1-h,y1-28),"AFTER",'m',22,LBLUE,track=0.16)
     elif i==2:
-        card(d,VB); c1=x0+bw*0.30; c2=x0+bw*0.64; candle(d,c1,y0+450,y0+190,y0+110,y0+540,True); candle(d,c2,y0+200,y0+440,y0+120,y0+545,False)
+        card(d,VB); c1=x0+bw*0.33; c2=x0+bw*0.67; candle(d,c1,y0+450,y0+190,y0+110,y0+540,True); candle(d,c2,y0+200,y0+440,y0+120,y0+545,False)
         lab(d,c1-60,y0+110,"HIGH"); lab(d,c1-60,y0+190,"CLOSE"); lab(d,c1-60,y0+450,"OPEN"); lab(d,c1-60,y0+540,"LOW")
         lab(d,c2+60,y0+120,"HIGH",'r'); lab(d,c2+60,y0+200,"OPEN",'r'); lab(d,c2+60,y0+440,"CLOSE",'r'); lab(d,c2+60,y0+545,"LOW",'r')
         T(d,(c1,y1-50),"Closed higher",'bm',26,LBLUE,'m'); T(d,(c2,y1-50),"Closed lower",'bm',26,SOFT,'m')
     elif i==3:
-        card(d,VB); pts=[(0.06,0.78),(0.20,0.50),(0.31,0.64),(0.47,0.33),(0.58,0.49),(0.76,0.17),(0.86,0.30),(0.94,0.22)]; xy=[(x0+bw*a,y0+bh*b*0.86+20) for a,b in pts]
-        for j in (1,3): yy=xy[j][1]; [d.line([x,yy,x+16,yy],fill=DIM,width=2) for x in range(int(xy[j][0]),x1-30,30)]
-        d.line(xy,fill=BLUE,width=7,joint='curve')
+        card(d,VB); pts=[(0.06,0.78),(0.20,0.50),(0.31,0.64),(0.47,0.33),(0.58,0.49),(0.76,0.17),(0.86,0.30),(0.94,0.22)]; xy=[(x0+60+(bw-120)*a,y0+70+(bh-190)*(b-0.17)/0.61) for a,b in pts]
+        for j in (1,3): yy=xy[j][1]; [d.line([x,yy,x+16,yy],fill=DIM,width=2) for x in range(int(xy[j][0]),x1-60,30)]
+        d.line(xy,fill=CANDLE,width=7,joint='curve')
         for j,t in ((1,"HIGH"),(2,"HIGHER LOW"),(3,"HIGHER HIGH"),(4,"HIGHER LOW"),(5,"HIGHER HIGH")):
             px,py=xy[j]; d.ellipse([px-9,py-9,px+9,py+9],fill=WHITE); T(d,(px,py+(-34 if j%2 else 36)),t,'m',20,SOFT,'m',track=0.1)
-        T(d,(x1-36,xy[3][1]+26),"ORDERS REST AT OLD HIGHS",'m',18,ORANGE,'r',track=0.12); T(d,(x0+30,y1-36),"SCHEMATIC  ·  STRUCTURE IN AN UPTREND",'m',18,DIM,track=0.14)
+        T(d,(x1-60,xy[3][1]+26),"RESTING ORDERS",'m',18,ORANGE,'r',track=0.12); T(d,(x0+60,y1-44),"SCHEMATIC  ·  STRUCTURE IN AN UPTREND",'m',18,DIM,track=0.14)
     elif i==4:
         card(d,VB); ye,ys=y0+210,y0+420; d.rectangle([x0+60,ye,x1-60,ys],fill=(40,16,26))
         d.line([x0+60,ye,x1-60,ye],fill=LBLUE,width=4); d.line([x0+60,ys,x1-60,ys],fill=RED,width=4)
@@ -104,13 +104,13 @@ def v5(im,d,i):
         T(d,(x0+80,y1-110),"MICRO (MNQ)",'m',22,DIM,track=0.14); T(d,(x0+80,y1-62),"10 × $2 = $20",'h',40,WHITE); T(d,(x0+bw/2+40,y1-110),"E-MINI (NQ)",'m',22,DIM,track=0.14); T(d,(x0+bw/2+40,y1-62),"10 × $20 = $200",'h',40,WHITE)
         T(d,(x0+80,y0+70),"KNOWN BEFORE THE ORDER GOES IN",'m',22,ORANGE,track=0.14)
     else:
-        card(d,VB); cols=[("DATE",x0+50),("SETUP",x0+170),("PLAN FOLLOWED",x0+350),("RESULT",x1-150)]
-        for t,x in cols: T(d,(x,y0+60),t,'m',20,DIM,track=0.14)
+        card(d,VB); cols=[("DATE",x0+50),("SETUP",x0+170),("PLAN FOLLOWED",x0+350),("RESULT",x1-50)]
+        for t,x in cols: T(d,(x,y0+62),t,'m',20,DIM,'r' if t=="RESULT" else 'l',track=0.14)
         rows=[("Mon","Setup A",True,"+2R"),("Tue","Setup A",True,"\u22121R"),("Tue","Setup A",False,"\u22121R"),("Wed","Setup A",True,"+1.5R"),("Thu","Setup A",True,"\u22121R")]
         for j,(a,b,ok,r) in enumerate(rows):
-            y=y0+140+j*96; d.line([x0+50,y-48,x1-50,y-48],fill=RULE,width=2); T(d,(cols[0][1],y),a,'b',30,SOFT); T(d,(cols[1][1],y),b,'b',30,SOFT); check(d,(cols[2][1],y-17),34,BLUE if ok else RED,ok)
+            y=y0+152+j*104; d.line([x0+50,y-52,x1-50,y-52],fill=RULE,width=2); T(d,(cols[0][1],y),a,'b',30,SOFT); T(d,(cols[1][1],y),b,'b',30,SOFT); check(d,(cols[2][1],y-17),34,BLUE if ok else RED,ok)
             if not ok: T(d,(cols[2][1]+50,y),"moved the stop",'b',24,RED)
-            T(d,(cols[3][1],y),r,'mb',30,LBLUE if r[0]=='+' else SOFT)
+            T(d,(cols[3][1],y),r,'mb',30,LBLUE if r[0]=='+' else SOFT,'r')
 def n05(k):
     im,d=base("What to learn first",'Learn first',4)
     if k==0: T(d,(M,420),"A short list.",'hm',56,MUTE); return im
@@ -157,7 +157,7 @@ def n07(k):
         if k>=1:
             cw=(W-2*M-29*10)/30
             for i,wv in enumerate(SEQ):
-                x=M+(i%30)*(cw+10); y=310+(i//30)*70; d.rounded_rectangle([x,y,x+cw,y+56],9,fill=BLUE if wv else None,outline=None if wv else (219,219,219),width=2)
+                x=M+(i%30)*(cw+10); y=310+(i//30)*70; d.rounded_rectangle([x,y,x+cw,y+56],9,fill=CANDLE if wv else None,outline=None if wv else (219,219,219),width=2)
             run=0
             for i,wv in enumerate(SEQ):
                 run=0 if wv else run+1
@@ -177,14 +177,14 @@ def n07(k):
 S_N07=("N07",["Take a setup","Judge by money","So measure what you control","Trades logged","Rules followed:","Result in R.","And reviews done","R is simple","Watch rules followed first"],n07)
 def n08(k):
     im,d=base("The scoreboard",'The scoreboard',7); board(d,4,hi=1 if k>=1 else None); x=1220; card(d,[x,300,W-M,760])
-    T(d,((x+W-M)/2,470),"$",'h',240,(46,58,96),'m'); d.line([x+130,340,W-M-130,610],fill=RED,width=10); T(d,((x+W-M)/2,690),"No dollar column",'h',40,WHITE,'m')
+    T(d,((x+W-M)/2,470),"$",'h',240,(52,58,72),'m'); d.line([x+130,340,W-M-130,610],fill=RED,width=10); T(d,((x+W-M)/2,690),"No dollar column",'h',40,WHITE,'m')
     if k>=1: T(d,(M,880),"You're winning when rules followed goes up.",'h',48,ORANGE)
     return im
 S_N08=("N08",["You're winning"],n08)
 # ---------- N09 the plan
 P9=[("What and when","NQ1!  ·  9:30 to 11:30 New York"),("The setup","Context  ·  entry  ·  stop  ·  target"),("The risk","The most you can lose on one trade"),("The stop for the day","Trades, or loss, then close the platform"),("The record","What you write down, and when you review")]
 def n09(k):
-    im,d=base("The plan fits on one page",'Your plan',8); x1=1090; card(d,[M,270,x1,930],fill=(13,22,46)); T(d,(M+44,318),"MY TRADING PLAN",'m',20,DIM,track=0.16); today=(0,3,4)
+    im,d=base("The plan fits on one page",'Your plan',8); x1=1090; card(d,[M,270,x1,930],fill=CARD); T(d,(M+44,318),"MY TRADING PLAN",'m',20,DIM,track=0.16); today=(0,3,4)
     for i in range(min(k,5),5): T(d,(M+44,392+i*108),f"{i+1:02d}",'mb',26,RULE)
     for i,(a,b) in enumerate(P9[:min(k,5)]):
         y=392+i*108; hi=(k>=6 and i in today); T(d,(M+44,y),f"{i+1:02d}",'mb',26,LBLUE); T(d,(M+114,y-4),a,'h',40,ORANGE if hi else WHITE); T(d,(M+114,y+38),b,'b',24,MUTE)
@@ -195,7 +195,7 @@ def n09(k):
     if k>=7:
         T(d,(x,540),"EVERY TRADE, BEFORE THE ORDER",'m',20,LBLUE,track=0.14)
         for i,t in enumerate(("Entry","Stop","Target")): y=612+i*72; d.line([x,y-36,W-M,y-36],fill=RULE,width=2); T(d,(x,y),f"{i+1:02d}",'mb',24,LBLUE); T(d,(x+64,y),t,'h',36)
-    if k>=8: d.rounded_rectangle([x,846,W-M,930],18,fill=BLUE); T(d,((x+W-M)/2,888),"No plan, no click.",'h',40,WHITE,'m')
+    if k>=8: d.rounded_rectangle([x,846,W-M,930],6,fill=BLUE); T(d,((x+W-M)/2,888),"No plan, no click.",'h',40,WHITE,'m')
     return im
 S_N09=("N09",["What and when","The setup:","The risk:","The stop for the day:","And the record","Three of those","And every trade","No plan, no click"],n09)
 # ---------- N11 limits
@@ -207,7 +207,7 @@ def n11(k):
         x=1130; T(d,(x,300),"THE USUAL MISTAKE",'m',22,RED,track=0.16); T(d,(x-3,372),"Switching",'h',72); segs=[9,7,11] if k>=5 else [9]
         for i,n in enumerate(segs):
             yy=470+i*96; T(d,(x,yy),f"METHOD {chr(65+i)}",'m',20,MUTE,track=0.14)
-            for j in range(n): d.rounded_rectangle([x+j*34,yy+26,x+j*34+26,yy+52],6,fill=BLUE if j<n-3 else None,outline=None if j<n-3 else (219,219,219),width=2)
+            for j in range(n): d.rounded_rectangle([x+j*34,yy+26,x+j*34+26,yy+52],6,fill=CANDLE if j<n-3 else None,outline=None if j<n-3 else (219,219,219),width=2)
             T(d,(x+n*34+16,yy+39),f"{n} trades, dropped",'b',22,DIM)
         if k>=5: T(d,(x,790),"Every switch resets the count to zero.",'bs',32,ORANGE)
         if k>=6: P(d,(x,840),"Decide the sample size before you start. Judge only when you reach it.",'b',28,SOFT,maxw=W-M-x)
@@ -225,7 +225,7 @@ def n12(k):
         if k>=8: d.line([x,456,W-M,456],fill=RULE,width=2); T(d,(x,506),"Market Wizards",'h',42); T(d,(x,554),"Jack Schwager",'b',26,MUTE)
     if k>=9: d.line([x,604,W-M,604],fill=RULE,width=2); T(d,(x,650),"THE FULL WRITTEN GUIDE",'m',20,LBLUE,track=0.16); T(d,(x,714),"mindoverticks.com",'h',54,ORANGE)
     if k>=10: P(d,(x,770),"MindOverTicks earns a commission if you buy through our links.",'b',22,MUTE,maxw=W-M-x)
-    if k>=11: T(d,(M,950-30),"",'b',10); d.rounded_rectangle([x,850,W-M,930],18,fill=CARD,outline=EDGE,width=2); T(d,(x+30,890),"NEXT",'mb',20,LBLUE,track=0.16); T(d,(x+110,890),"Who's on the other side of every trade?",'bm',26,WHITE)
+    if k>=11: T(d,(M,950-30),"",'b',10); d.rounded_rectangle([x,850,W-M,930],6,fill=CARD,outline=EDGE,width=2); T(d,(x+30,890),"NEXT",'mb',20,LBLUE,track=0.16); T(d,(x+110,890),"Who's on the other side of every trade?",'bm',26,WHITE)
     return im
 S_N12=("N12",["One market","One clean chart",4.3,"A scoreboard","And a one-page plan","Most of your time","Trading in the Zone","and Market Wizards","The full written guide","If you buy","Next time"],n12)
 ALL={s[0]:s for s in (S_N01,S_N02,S_N03,S_N04,S_N05,S_N06,S_N07,S_N08,S_N09,S_N11,S_N12)}

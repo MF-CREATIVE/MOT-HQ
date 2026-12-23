@@ -36,7 +36,7 @@ def card(t):
     x,y=key(CUR,t); px,py=P(x,y); k=max(1.5,sc*1.1); pts=(ARROW*k+np.array([px,py])).astype(np.int32)
     cv2.fillPoly(out,[pts],(255,255,255),cv2.LINE_AA); cv2.polylines(out,[pts],True,(0,0,0),max(1,int(k*0.55)),cv2.LINE_AA)
     return out
-_m=Image.new('L',(CW,CH),0); ImageDraw.Draw(_m).rounded_rectangle([0,0,CW-1,CH-1],20,fill=255); MASK=cv2.merge([np.array(_m)]*3)
+_m=Image.new('L',(CW,CH),0); ImageDraw.Draw(_m).rounded_rectangle([0,0,CW-1,CH-1],8,fill=255); MASK=cv2.merge([np.array(_m)]*3)
 STEPS=[(1.5,"Symbol: NQ1!"),(9.0,"Chart type: Candles"),(12.9,"Remove indicators"),(16.5,"Time zone: New York"),(20.0,"Save the layout")]
 LINES=[(26.25,"Your market and hours"),(27.55,"Your stop for the day"),(28.65,"What you record after each session")]
 _side={}

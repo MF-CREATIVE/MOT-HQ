@@ -77,9 +77,12 @@ In Higgsfield these are image jobs `6b4ef2ad-c3c7-4748-985d-89dd1ac78338` (room)
 
 ## Typography
 
-- **Headlines:** Inter, weight 800 (wordmark 900), tight tracking.
-- **Body:** Inter.
-- **Numbers:** JetBrains Mono.
+Changed 2026-12-22 for video graphics, after the Founder said the earlier fonts looked like generic AI output. The new set comes from the sites he likes (below).
+
+- **Headlines:** Lexend, weight 600, tight tracking.
+- **Body:** Manrope.
+- **Labels and numbers:** Sometype Mono.
+- **Earlier set (old site, first videos):** Inter and JetBrains Mono.
 
 ## Characters
 

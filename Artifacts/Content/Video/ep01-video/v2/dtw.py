@@ -44,3 +44,18 @@ def remap(k,src,raw,inp,out):
     p.stdin.close(); p.wait(); d=np.abs(np.array(idx)-np.arange(n)); return round(so,3),round(sn,3),int(d.max()),round(float(d.mean()),1)
 if __name__=="__main__":
     for k in sys.argv[1:]: print(k,remap(k,f'/home/claude/ep2v/v_{k}.wav',f'/home/claude/ep2v/shots/{k}.wav',f'S{k}.mp4',f'/tmp/dtw_{k}.mp4'),flush=True)
+
+def direct(k,src,ref,inp,out,tail=0.35):
+    """Mot's shots: play the clean recording, and for each moment of it show the frame that went with the matching moment
+    of the shot's own audio (ref, which runs 1:1 with inp's frames). Used because the lip-sync model's audio carries music."""
+    g,ea,eb=path(src,ref); cap=cv2.VideoCapture(inp); fr=[]
+    while True:
+        ok,f=cap.read()
+        if not ok: break
+        fr.append(f)
+    a,sr=sf.read(src); tl=len(a)/sr; n=int(round((tl+tail)*24)); h,w=fr[0].shape[:2]
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{w}x{h}','-r','24','-i','-','-c:v','libx264','-crf','12','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
+    for i in range(n):
+        t=(i+0.5)/24; r=np.interp(t,np.arange(len(g))*HOP,g) if t<len(g)*HOP else g[-1]+(t-len(g)*HOP); p.stdin.write(fr[int(np.clip(r*24,0,len(fr)-1))].tobytes())
+    p.stdin.close(); p.wait(); a=a if a.ndim==1 else a.mean(1); m=int(n/24*sr); sf.write(f'S{k}.wav',np.pad(a,(0,max(0,m-len(a))))[:m].astype('float32'),sr)
+    return n,round(score(g,ea,eb),3)
