@@ -189,3 +189,15 @@ Hybrid format chosen by the Founder: Mot and Tick open and close on camera, the 
   - Intone swapped the characters' sides in the closing shot. The shot was mirrored, and the BUY lettering un-mirrored with a small patch.
   - Seedance prompt that held: screen "painted flat magenta #FF00FF like a sticker; paint, not light; rim light stays BLUE; everything else identical".
 - **Always NQ1!** for chart captures (needs a signed-in TradingView session for intraday).
+
+## Path episode 1 full video, draft v2 (22 Dec 2026)
+
+Scripts in `ep01-video/v2/`. 1920×1080, 7:17.
+
+- **Script:** opens on Tick drowning in fourteen indicators; no calendar anywhere (four phases passed by test, no months); added "Spend most of your time learning, backtesting, and observing. Not trading."; no "Mind over ticks" sign-off.
+- **Set:** Tick's messy bedroom with a cheap wooden PC desk, flat monitor, PC tower. No BUY button. Mitch rejected a TV-and-console version: the screen must be a computer.
+- **Set change without re-rendering:** the shots were rendered in an earlier room; a free Seedance `video_edit` pass with the new room as `image_references` swapped the desk and monitor and keyed the screen in one go, consistently across shots.
+- **Lip sync (Tick):** the phrase-level retime left syllables up to 5 frames off. `dtw.py` aligns the shot's own audio to the approved recording syllable by syllable and re-orders frames; envelope match rose from about 0.74 to about 0.90 on three shots. It is applied only where the score improves.
+- **Mirroring a shot mirrors the room.** When the lip-sync model swaps the characters' sides in an asymmetric room, crop to a single instead of flipping.
+- **Design system (`ds.py`):** Space Grotesk headings with tight tracking, Inter body, JetBrains Mono labels; 128 px margins; hairline rules instead of boxes; section counter in the footer. On-screen builds are timed from a transcript of the narration.
+- **Ask before rendering when the set is new.** Nine shots (about 190 credits) were sent before Mitch saw the room, and he then asked for a different setup.
