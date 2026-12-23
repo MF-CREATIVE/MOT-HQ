@@ -59,3 +59,17 @@ def direct(k,src,ref,inp,out,tail=0.35):
         t=(i+0.5)/24; r=np.interp(t,np.arange(len(g))*HOP,g) if t<len(g)*HOP else g[-1]+(t-len(g)*HOP); p.stdin.write(fr[int(np.clip(r*24,0,len(fr)-1))].tobytes())
     p.stdin.close(); p.wait(); a=a if a.ndim==1 else a.mean(1); m=int(n/24*sr); sf.write(f'S{k}.wav',np.pad(a,(0,max(0,m-len(a))))[:m].astype('float32'),sr)
     return n,round(score(g,ea,eb),3)
+
+def onset(p):
+    a,sr=sf.read(p); a=a if a.ndim==1 else a.mean(1); n=int(0.01*sr); e=np.sqrt(np.array([np.mean(a[i:i+n]**2) for i in range(0,len(a)-n,n)])+1e-12); return float(np.argmax(e>0.2*e.max())*0.01)
+def offset(k,src,ref,inp,out,tail=0.35):
+    """One-word lines: line the word's start in the new recording up with the word's start in the shot."""
+    d=onset(ref)-onset(src); cap=cv2.VideoCapture(inp); fr=[]
+    while True:
+        ok,f=cap.read()
+        if not ok: break
+        fr.append(f)
+    a,sr=sf.read(src); a=a if a.ndim==1 else a.mean(1); n=int(round((len(a)/sr+tail)*24)); h,w=fr[0].shape[:2]
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{w}x{h}','-r','24','-i','-','-c:v','libx264','-crf','12','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
+    for i in range(n): p.stdin.write(fr[int(np.clip(((i+0.5)/24+d)*24,0,len(fr)-1))].tobytes())
+    p.stdin.close(); p.wait(); m=int(n/24*sr); sf.write(f'S{k}.wav',np.pad(a,(0,max(0,m-len(a))))[:m].astype('float32'),sr); return n,round(d,2)
